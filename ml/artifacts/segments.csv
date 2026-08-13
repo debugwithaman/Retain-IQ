@@ -1,0 +1,5001 @@
+customer_id,cluster_id,segment
+C10000,0,Stable / Monitor
+C10001,0,Stable / Monitor
+C10002,2,Loyal High-Value
+C10003,2,Loyal High-Value
+C10004,0,Stable / Monitor
+C10005,4,Frustrated / Service-Impacted
+C10006,4,Frustrated / Service-Impacted
+C10007,3,At-Risk Dormant
+C10008,3,At-Risk Dormant
+C10009,1,Steady Low-Engagement
+C10010,1,Steady Low-Engagement
+C10011,0,Stable / Monitor
+C10012,0,Stable / Monitor
+C10013,3,At-Risk Dormant
+C10014,0,Stable / Monitor
+C10015,1,Steady Low-Engagement
+C10016,1,Steady Low-Engagement
+C10017,1,Steady Low-Engagement
+C10018,0,Stable / Monitor
+C10019,2,Loyal High-Value
+C10020,1,Steady Low-Engagement
+C10021,2,Loyal High-Value
+C10022,4,Frustrated / Service-Impacted
+C10023,1,Steady Low-Engagement
+C10024,1,Steady Low-Engagement
+C10025,4,Frustrated / Service-Impacted
+C10026,0,Stable / Monitor
+C10027,1,Steady Low-Engagement
+C10028,4,Frustrated / Service-Impacted
+C10029,4,Frustrated / Service-Impacted
+C10030,1,Steady Low-Engagement
+C10031,0,Stable / Monitor
+C10032,1,Steady Low-Engagement
+C10033,1,Steady Low-Engagement
+C10034,1,Steady Low-Engagement
+C10035,0,Stable / Monitor
+C10036,3,At-Risk Dormant
+C10037,4,Frustrated / Service-Impacted
+C10038,2,Loyal High-Value
+C10039,3,At-Risk Dormant
+C10040,2,Loyal High-Value
+C10041,0,Stable / Monitor
+C10042,1,Steady Low-Engagement
+C10043,2,Loyal High-Value
+C10044,0,Stable / Monitor
+C10045,4,Frustrated / Service-Impacted
+C10046,4,Frustrated / Service-Impacted
+C10047,1,Steady Low-Engagement
+C10048,2,Loyal High-Value
+C10049,4,Frustrated / Service-Impacted
+C10050,2,Loyal High-Value
+C10051,3,At-Risk Dormant
+C10052,1,Steady Low-Engagement
+C10053,4,Frustrated / Service-Impacted
+C10054,0,Stable / Monitor
+C10055,2,Loyal High-Value
+C10056,4,Frustrated / Service-Impacted
+C10057,1,Steady Low-Engagement
+C10058,2,Loyal High-Value
+C10059,0,Stable / Monitor
+C10060,0,Stable / Monitor
+C10061,1,Steady Low-Engagement
+C10062,3,At-Risk Dormant
+C10063,1,Steady Low-Engagement
+C10064,1,Steady Low-Engagement
+C10065,3,At-Risk Dormant
+C10066,0,Stable / Monitor
+C10067,3,At-Risk Dormant
+C10068,3,At-Risk Dormant
+C10069,0,Stable / Monitor
+C10070,1,Steady Low-Engagement
+C10071,0,Stable / Monitor
+C10072,0,Stable / Monitor
+C10073,3,At-Risk Dormant
+C10074,2,Loyal High-Value
+C10075,2,Loyal High-Value
+C10076,4,Frustrated / Service-Impacted
+C10077,3,At-Risk Dormant
+C10078,2,Loyal High-Value
+C10079,3,At-Risk Dormant
+C10080,1,Steady Low-Engagement
+C10081,3,At-Risk Dormant
+C10082,3,At-Risk Dormant
+C10083,0,Stable / Monitor
+C10084,1,Steady Low-Engagement
+C10085,0,Stable / Monitor
+C10086,0,Stable / Monitor
+C10087,4,Frustrated / Service-Impacted
+C10088,3,At-Risk Dormant
+C10089,3,At-Risk Dormant
+C10090,0,Stable / Monitor
+C10091,3,At-Risk Dormant
+C10092,4,Frustrated / Service-Impacted
+C10093,3,At-Risk Dormant
+C10094,4,Frustrated / Service-Impacted
+C10095,1,Steady Low-Engagement
+C10096,1,Steady Low-Engagement
+C10097,0,Stable / Monitor
+C10098,0,Stable / Monitor
+C10099,1,Steady Low-Engagement
+C10100,1,Steady Low-Engagement
+C10101,2,Loyal High-Value
+C10102,3,At-Risk Dormant
+C10103,2,Loyal High-Value
+C10104,3,At-Risk Dormant
+C10105,0,Stable / Monitor
+C10106,3,At-Risk Dormant
+C10107,1,Steady Low-Engagement
+C10108,0,Stable / Monitor
+C10109,1,Steady Low-Engagement
+C10110,1,Steady Low-Engagement
+C10111,4,Frustrated / Service-Impacted
+C10112,1,Steady Low-Engagement
+C10113,0,Stable / Monitor
+C10114,0,Stable / Monitor
+C10115,2,Loyal High-Value
+C10116,3,At-Risk Dormant
+C10117,1,Steady Low-Engagement
+C10118,0,Stable / Monitor
+C10119,3,At-Risk Dormant
+C10120,0,Stable / Monitor
+C10121,0,Stable / Monitor
+C10122,3,At-Risk Dormant
+C10123,0,Stable / Monitor
+C10124,1,Steady Low-Engagement
+C10125,2,Loyal High-Value
+C10126,1,Steady Low-Engagement
+C10127,3,At-Risk Dormant
+C10128,4,Frustrated / Service-Impacted
+C10129,3,At-Risk Dormant
+C10130,4,Frustrated / Service-Impacted
+C10131,3,At-Risk Dormant
+C10132,2,Loyal High-Value
+C10133,2,Loyal High-Value
+C10134,1,Steady Low-Engagement
+C10135,3,At-Risk Dormant
+C10136,1,Steady Low-Engagement
+C10137,3,At-Risk Dormant
+C10138,0,Stable / Monitor
+C10139,3,At-Risk Dormant
+C10140,1,Steady Low-Engagement
+C10141,1,Steady Low-Engagement
+C10142,1,Steady Low-Engagement
+C10143,4,Frustrated / Service-Impacted
+C10144,0,Stable / Monitor
+C10145,1,Steady Low-Engagement
+C10146,3,At-Risk Dormant
+C10147,0,Stable / Monitor
+C10148,0,Stable / Monitor
+C10149,2,Loyal High-Value
+C10150,2,Loyal High-Value
+C10151,3,At-Risk Dormant
+C10152,1,Steady Low-Engagement
+C10153,2,Loyal High-Value
+C10154,1,Steady Low-Engagement
+C10155,4,Frustrated / Service-Impacted
+C10156,3,At-Risk Dormant
+C10157,3,At-Risk Dormant
+C10158,0,Stable / Monitor
+C10159,1,Steady Low-Engagement
+C10160,1,Steady Low-Engagement
+C10161,2,Loyal High-Value
+C10162,0,Stable / Monitor
+C10163,0,Stable / Monitor
+C10164,0,Stable / Monitor
+C10165,2,Loyal High-Value
+C10166,4,Frustrated / Service-Impacted
+C10167,4,Frustrated / Service-Impacted
+C10168,0,Stable / Monitor
+C10169,3,At-Risk Dormant
+C10170,0,Stable / Monitor
+C10171,3,At-Risk Dormant
+C10172,3,At-Risk Dormant
+C10173,3,At-Risk Dormant
+C10174,2,Loyal High-Value
+C10175,4,Frustrated / Service-Impacted
+C10176,3,At-Risk Dormant
+C10177,3,At-Risk Dormant
+C10178,3,At-Risk Dormant
+C10179,0,Stable / Monitor
+C10180,4,Frustrated / Service-Impacted
+C10181,2,Loyal High-Value
+C10182,3,At-Risk Dormant
+C10183,1,Steady Low-Engagement
+C10184,2,Loyal High-Value
+C10185,0,Stable / Monitor
+C10186,4,Frustrated / Service-Impacted
+C10187,0,Stable / Monitor
+C10188,0,Stable / Monitor
+C10189,1,Steady Low-Engagement
+C10190,0,Stable / Monitor
+C10191,1,Steady Low-Engagement
+C10192,0,Stable / Monitor
+C10193,2,Loyal High-Value
+C10194,3,At-Risk Dormant
+C10195,2,Loyal High-Value
+C10196,3,At-Risk Dormant
+C10197,3,At-Risk Dormant
+C10198,0,Stable / Monitor
+C10199,3,At-Risk Dormant
+C10200,4,Frustrated / Service-Impacted
+C10201,4,Frustrated / Service-Impacted
+C10202,0,Stable / Monitor
+C10203,4,Frustrated / Service-Impacted
+C10204,1,Steady Low-Engagement
+C10205,2,Loyal High-Value
+C10206,3,At-Risk Dormant
+C10207,2,Loyal High-Value
+C10208,2,Loyal High-Value
+C10209,0,Stable / Monitor
+C10210,0,Stable / Monitor
+C10211,3,At-Risk Dormant
+C10212,0,Stable / Monitor
+C10213,2,Loyal High-Value
+C10214,1,Steady Low-Engagement
+C10215,1,Steady Low-Engagement
+C10216,0,Stable / Monitor
+C10217,2,Loyal High-Value
+C10218,3,At-Risk Dormant
+C10219,3,At-Risk Dormant
+C10220,3,At-Risk Dormant
+C10221,1,Steady Low-Engagement
+C10222,3,At-Risk Dormant
+C10223,2,Loyal High-Value
+C10224,3,At-Risk Dormant
+C10225,4,Frustrated / Service-Impacted
+C10226,4,Frustrated / Service-Impacted
+C10227,3,At-Risk Dormant
+C10228,2,Loyal High-Value
+C10229,4,Frustrated / Service-Impacted
+C10230,3,At-Risk Dormant
+C10231,3,At-Risk Dormant
+C10232,4,Frustrated / Service-Impacted
+C10233,1,Steady Low-Engagement
+C10234,1,Steady Low-Engagement
+C10235,3,At-Risk Dormant
+C10236,4,Frustrated / Service-Impacted
+C10237,1,Steady Low-Engagement
+C10238,3,At-Risk Dormant
+C10239,1,Steady Low-Engagement
+C10240,2,Loyal High-Value
+C10241,3,At-Risk Dormant
+C10242,4,Frustrated / Service-Impacted
+C10243,3,At-Risk Dormant
+C10244,4,Frustrated / Service-Impacted
+C10245,3,At-Risk Dormant
+C10246,0,Stable / Monitor
+C10247,1,Steady Low-Engagement
+C10248,3,At-Risk Dormant
+C10249,4,Frustrated / Service-Impacted
+C10250,3,At-Risk Dormant
+C10251,1,Steady Low-Engagement
+C10252,1,Steady Low-Engagement
+C10253,0,Stable / Monitor
+C10254,4,Frustrated / Service-Impacted
+C10255,2,Loyal High-Value
+C10256,3,At-Risk Dormant
+C10257,0,Stable / Monitor
+C10258,0,Stable / Monitor
+C10259,0,Stable / Monitor
+C10260,0,Stable / Monitor
+C10261,0,Stable / Monitor
+C10262,3,At-Risk Dormant
+C10263,2,Loyal High-Value
+C10264,2,Loyal High-Value
+C10265,4,Frustrated / Service-Impacted
+C10266,1,Steady Low-Engagement
+C10267,1,Steady Low-Engagement
+C10268,4,Frustrated / Service-Impacted
+C10269,3,At-Risk Dormant
+C10270,3,At-Risk Dormant
+C10271,4,Frustrated / Service-Impacted
+C10272,1,Steady Low-Engagement
+C10273,0,Stable / Monitor
+C10274,0,Stable / Monitor
+C10275,1,Steady Low-Engagement
+C10276,3,At-Risk Dormant
+C10277,3,At-Risk Dormant
+C10278,1,Steady Low-Engagement
+C10279,3,At-Risk Dormant
+C10280,0,Stable / Monitor
+C10281,3,At-Risk Dormant
+C10282,2,Loyal High-Value
+C10283,3,At-Risk Dormant
+C10284,0,Stable / Monitor
+C10285,0,Stable / Monitor
+C10286,3,At-Risk Dormant
+C10287,1,Steady Low-Engagement
+C10288,1,Steady Low-Engagement
+C10289,4,Frustrated / Service-Impacted
+C10290,0,Stable / Monitor
+C10291,0,Stable / Monitor
+C10292,4,Frustrated / Service-Impacted
+C10293,1,Steady Low-Engagement
+C10294,2,Loyal High-Value
+C10295,3,At-Risk Dormant
+C10296,3,At-Risk Dormant
+C10297,0,Stable / Monitor
+C10298,2,Loyal High-Value
+C10299,3,At-Risk Dormant
+C10300,3,At-Risk Dormant
+C10301,4,Frustrated / Service-Impacted
+C10302,3,At-Risk Dormant
+C10303,3,At-Risk Dormant
+C10304,3,At-Risk Dormant
+C10305,3,At-Risk Dormant
+C10306,2,Loyal High-Value
+C10307,1,Steady Low-Engagement
+C10308,3,At-Risk Dormant
+C10309,3,At-Risk Dormant
+C10310,0,Stable / Monitor
+C10311,0,Stable / Monitor
+C10312,0,Stable / Monitor
+C10313,2,Loyal High-Value
+C10314,4,Frustrated / Service-Impacted
+C10315,4,Frustrated / Service-Impacted
+C10316,4,Frustrated / Service-Impacted
+C10317,2,Loyal High-Value
+C10318,0,Stable / Monitor
+C10319,3,At-Risk Dormant
+C10320,0,Stable / Monitor
+C10321,2,Loyal High-Value
+C10322,0,Stable / Monitor
+C10323,0,Stable / Monitor
+C10324,0,Stable / Monitor
+C10325,4,Frustrated / Service-Impacted
+C10326,2,Loyal High-Value
+C10327,1,Steady Low-Engagement
+C10328,2,Loyal High-Value
+C10329,1,Steady Low-Engagement
+C10330,2,Loyal High-Value
+C10331,2,Loyal High-Value
+C10332,4,Frustrated / Service-Impacted
+C10333,4,Frustrated / Service-Impacted
+C10334,0,Stable / Monitor
+C10335,2,Loyal High-Value
+C10336,3,At-Risk Dormant
+C10337,1,Steady Low-Engagement
+C10338,4,Frustrated / Service-Impacted
+C10339,3,At-Risk Dormant
+C10340,3,At-Risk Dormant
+C10341,1,Steady Low-Engagement
+C10342,2,Loyal High-Value
+C10343,3,At-Risk Dormant
+C10344,1,Steady Low-Engagement
+C10345,1,Steady Low-Engagement
+C10346,1,Steady Low-Engagement
+C10347,0,Stable / Monitor
+C10348,4,Frustrated / Service-Impacted
+C10349,0,Stable / Monitor
+C10350,2,Loyal High-Value
+C10351,0,Stable / Monitor
+C10352,1,Steady Low-Engagement
+C10353,4,Frustrated / Service-Impacted
+C10354,0,Stable / Monitor
+C10355,0,Stable / Monitor
+C10356,1,Steady Low-Engagement
+C10357,3,At-Risk Dormant
+C10358,0,Stable / Monitor
+C10359,1,Steady Low-Engagement
+C10360,2,Loyal High-Value
+C10361,0,Stable / Monitor
+C10362,4,Frustrated / Service-Impacted
+C10363,2,Loyal High-Value
+C10364,3,At-Risk Dormant
+C10365,1,Steady Low-Engagement
+C10366,0,Stable / Monitor
+C10367,4,Frustrated / Service-Impacted
+C10368,3,At-Risk Dormant
+C10369,3,At-Risk Dormant
+C10370,1,Steady Low-Engagement
+C10371,3,At-Risk Dormant
+C10372,4,Frustrated / Service-Impacted
+C10373,0,Stable / Monitor
+C10374,1,Steady Low-Engagement
+C10375,1,Steady Low-Engagement
+C10376,1,Steady Low-Engagement
+C10377,1,Steady Low-Engagement
+C10378,4,Frustrated / Service-Impacted
+C10379,4,Frustrated / Service-Impacted
+C10380,0,Stable / Monitor
+C10381,0,Stable / Monitor
+C10382,2,Loyal High-Value
+C10383,3,At-Risk Dormant
+C10384,1,Steady Low-Engagement
+C10385,2,Loyal High-Value
+C10386,4,Frustrated / Service-Impacted
+C10387,1,Steady Low-Engagement
+C10388,4,Frustrated / Service-Impacted
+C10389,1,Steady Low-Engagement
+C10390,2,Loyal High-Value
+C10391,2,Loyal High-Value
+C10392,2,Loyal High-Value
+C10393,3,At-Risk Dormant
+C10394,2,Loyal High-Value
+C10395,3,At-Risk Dormant
+C10396,2,Loyal High-Value
+C10397,0,Stable / Monitor
+C10398,0,Stable / Monitor
+C10399,4,Frustrated / Service-Impacted
+C10400,2,Loyal High-Value
+C10401,1,Steady Low-Engagement
+C10402,0,Stable / Monitor
+C10403,4,Frustrated / Service-Impacted
+C10404,0,Stable / Monitor
+C10405,1,Steady Low-Engagement
+C10406,4,Frustrated / Service-Impacted
+C10407,2,Loyal High-Value
+C10408,0,Stable / Monitor
+C10409,2,Loyal High-Value
+C10410,3,At-Risk Dormant
+C10411,0,Stable / Monitor
+C10412,0,Stable / Monitor
+C10413,2,Loyal High-Value
+C10414,1,Steady Low-Engagement
+C10415,1,Steady Low-Engagement
+C10416,3,At-Risk Dormant
+C10417,4,Frustrated / Service-Impacted
+C10418,3,At-Risk Dormant
+C10419,4,Frustrated / Service-Impacted
+C10420,1,Steady Low-Engagement
+C10421,1,Steady Low-Engagement
+C10422,2,Loyal High-Value
+C10423,4,Frustrated / Service-Impacted
+C10424,3,At-Risk Dormant
+C10425,1,Steady Low-Engagement
+C10426,1,Steady Low-Engagement
+C10427,0,Stable / Monitor
+C10428,3,At-Risk Dormant
+C10429,1,Steady Low-Engagement
+C10430,1,Steady Low-Engagement
+C10431,3,At-Risk Dormant
+C10432,4,Frustrated / Service-Impacted
+C10433,0,Stable / Monitor
+C10434,1,Steady Low-Engagement
+C10435,4,Frustrated / Service-Impacted
+C10436,1,Steady Low-Engagement
+C10437,0,Stable / Monitor
+C10438,0,Stable / Monitor
+C10439,2,Loyal High-Value
+C10440,4,Frustrated / Service-Impacted
+C10441,3,At-Risk Dormant
+C10442,0,Stable / Monitor
+C10443,4,Frustrated / Service-Impacted
+C10444,1,Steady Low-Engagement
+C10445,1,Steady Low-Engagement
+C10446,3,At-Risk Dormant
+C10447,2,Loyal High-Value
+C10448,2,Loyal High-Value
+C10449,4,Frustrated / Service-Impacted
+C10450,2,Loyal High-Value
+C10451,1,Steady Low-Engagement
+C10452,1,Steady Low-Engagement
+C10453,4,Frustrated / Service-Impacted
+C10454,1,Steady Low-Engagement
+C10455,0,Stable / Monitor
+C10456,2,Loyal High-Value
+C10457,2,Loyal High-Value
+C10458,1,Steady Low-Engagement
+C10459,0,Stable / Monitor
+C10460,1,Steady Low-Engagement
+C10461,0,Stable / Monitor
+C10462,3,At-Risk Dormant
+C10463,1,Steady Low-Engagement
+C10464,3,At-Risk Dormant
+C10465,2,Loyal High-Value
+C10466,4,Frustrated / Service-Impacted
+C10467,0,Stable / Monitor
+C10468,2,Loyal High-Value
+C10469,2,Loyal High-Value
+C10470,4,Frustrated / Service-Impacted
+C10471,3,At-Risk Dormant
+C10472,2,Loyal High-Value
+C10473,3,At-Risk Dormant
+C10474,0,Stable / Monitor
+C10475,0,Stable / Monitor
+C10476,0,Stable / Monitor
+C10477,0,Stable / Monitor
+C10478,3,At-Risk Dormant
+C10479,2,Loyal High-Value
+C10480,0,Stable / Monitor
+C10481,0,Stable / Monitor
+C10482,3,At-Risk Dormant
+C10483,0,Stable / Monitor
+C10484,2,Loyal High-Value
+C10485,1,Steady Low-Engagement
+C10486,2,Loyal High-Value
+C10487,2,Loyal High-Value
+C10488,3,At-Risk Dormant
+C10489,1,Steady Low-Engagement
+C10490,4,Frustrated / Service-Impacted
+C10491,1,Steady Low-Engagement
+C10492,4,Frustrated / Service-Impacted
+C10493,3,At-Risk Dormant
+C10494,3,At-Risk Dormant
+C10495,4,Frustrated / Service-Impacted
+C10496,3,At-Risk Dormant
+C10497,4,Frustrated / Service-Impacted
+C10498,1,Steady Low-Engagement
+C10499,1,Steady Low-Engagement
+C10500,0,Stable / Monitor
+C10501,1,Steady Low-Engagement
+C10502,4,Frustrated / Service-Impacted
+C10503,0,Stable / Monitor
+C10504,4,Frustrated / Service-Impacted
+C10505,0,Stable / Monitor
+C10506,0,Stable / Monitor
+C10507,0,Stable / Monitor
+C10508,0,Stable / Monitor
+C10509,2,Loyal High-Value
+C10510,4,Frustrated / Service-Impacted
+C10511,1,Steady Low-Engagement
+C10512,0,Stable / Monitor
+C10513,2,Loyal High-Value
+C10514,3,At-Risk Dormant
+C10515,1,Steady Low-Engagement
+C10516,1,Steady Low-Engagement
+C10517,3,At-Risk Dormant
+C10518,0,Stable / Monitor
+C10519,0,Stable / Monitor
+C10520,1,Steady Low-Engagement
+C10521,2,Loyal High-Value
+C10522,2,Loyal High-Value
+C10523,1,Steady Low-Engagement
+C10524,4,Frustrated / Service-Impacted
+C10525,2,Loyal High-Value
+C10526,3,At-Risk Dormant
+C10527,4,Frustrated / Service-Impacted
+C10528,1,Steady Low-Engagement
+C10529,1,Steady Low-Engagement
+C10530,4,Frustrated / Service-Impacted
+C10531,4,Frustrated / Service-Impacted
+C10532,1,Steady Low-Engagement
+C10533,4,Frustrated / Service-Impacted
+C10534,2,Loyal High-Value
+C10535,1,Steady Low-Engagement
+C10536,3,At-Risk Dormant
+C10537,3,At-Risk Dormant
+C10538,0,Stable / Monitor
+C10539,3,At-Risk Dormant
+C10540,2,Loyal High-Value
+C10541,0,Stable / Monitor
+C10542,3,At-Risk Dormant
+C10543,1,Steady Low-Engagement
+C10544,4,Frustrated / Service-Impacted
+C10545,1,Steady Low-Engagement
+C10546,1,Steady Low-Engagement
+C10547,0,Stable / Monitor
+C10548,3,At-Risk Dormant
+C10549,4,Frustrated / Service-Impacted
+C10550,1,Steady Low-Engagement
+C10551,2,Loyal High-Value
+C10552,1,Steady Low-Engagement
+C10553,2,Loyal High-Value
+C10554,3,At-Risk Dormant
+C10555,1,Steady Low-Engagement
+C10556,2,Loyal High-Value
+C10557,1,Steady Low-Engagement
+C10558,1,Steady Low-Engagement
+C10559,1,Steady Low-Engagement
+C10560,3,At-Risk Dormant
+C10561,1,Steady Low-Engagement
+C10562,0,Stable / Monitor
+C10563,3,At-Risk Dormant
+C10564,1,Steady Low-Engagement
+C10565,3,At-Risk Dormant
+C10566,4,Frustrated / Service-Impacted
+C10567,4,Frustrated / Service-Impacted
+C10568,1,Steady Low-Engagement
+C10569,1,Steady Low-Engagement
+C10570,3,At-Risk Dormant
+C10571,4,Frustrated / Service-Impacted
+C10572,3,At-Risk Dormant
+C10573,1,Steady Low-Engagement
+C10574,3,At-Risk Dormant
+C10575,4,Frustrated / Service-Impacted
+C10576,0,Stable / Monitor
+C10577,3,At-Risk Dormant
+C10578,0,Stable / Monitor
+C10579,4,Frustrated / Service-Impacted
+C10580,0,Stable / Monitor
+C10581,2,Loyal High-Value
+C10582,2,Loyal High-Value
+C10583,0,Stable / Monitor
+C10584,0,Stable / Monitor
+C10585,3,At-Risk Dormant
+C10586,3,At-Risk Dormant
+C10587,1,Steady Low-Engagement
+C10588,4,Frustrated / Service-Impacted
+C10589,2,Loyal High-Value
+C10590,4,Frustrated / Service-Impacted
+C10591,1,Steady Low-Engagement
+C10592,3,At-Risk Dormant
+C10593,2,Loyal High-Value
+C10594,3,At-Risk Dormant
+C10595,2,Loyal High-Value
+C10596,3,At-Risk Dormant
+C10597,3,At-Risk Dormant
+C10598,3,At-Risk Dormant
+C10599,3,At-Risk Dormant
+C10600,1,Steady Low-Engagement
+C10601,1,Steady Low-Engagement
+C10602,1,Steady Low-Engagement
+C10603,3,At-Risk Dormant
+C10604,0,Stable / Monitor
+C10605,0,Stable / Monitor
+C10606,3,At-Risk Dormant
+C10607,2,Loyal High-Value
+C10608,1,Steady Low-Engagement
+C10609,0,Stable / Monitor
+C10610,1,Steady Low-Engagement
+C10611,4,Frustrated / Service-Impacted
+C10612,1,Steady Low-Engagement
+C10613,0,Stable / Monitor
+C10614,2,Loyal High-Value
+C10615,2,Loyal High-Value
+C10616,1,Steady Low-Engagement
+C10617,3,At-Risk Dormant
+C10618,3,At-Risk Dormant
+C10619,0,Stable / Monitor
+C10620,2,Loyal High-Value
+C10621,3,At-Risk Dormant
+C10622,3,At-Risk Dormant
+C10623,1,Steady Low-Engagement
+C10624,2,Loyal High-Value
+C10625,1,Steady Low-Engagement
+C10626,0,Stable / Monitor
+C10627,1,Steady Low-Engagement
+C10628,3,At-Risk Dormant
+C10629,2,Loyal High-Value
+C10630,2,Loyal High-Value
+C10631,3,At-Risk Dormant
+C10632,4,Frustrated / Service-Impacted
+C10633,4,Frustrated / Service-Impacted
+C10634,0,Stable / Monitor
+C10635,1,Steady Low-Engagement
+C10636,4,Frustrated / Service-Impacted
+C10637,3,At-Risk Dormant
+C10638,1,Steady Low-Engagement
+C10639,1,Steady Low-Engagement
+C10640,1,Steady Low-Engagement
+C10641,0,Stable / Monitor
+C10642,0,Stable / Monitor
+C10643,2,Loyal High-Value
+C10644,3,At-Risk Dormant
+C10645,4,Frustrated / Service-Impacted
+C10646,2,Loyal High-Value
+C10647,1,Steady Low-Engagement
+C10648,1,Steady Low-Engagement
+C10649,3,At-Risk Dormant
+C10650,1,Steady Low-Engagement
+C10651,1,Steady Low-Engagement
+C10652,4,Frustrated / Service-Impacted
+C10653,3,At-Risk Dormant
+C10654,4,Frustrated / Service-Impacted
+C10655,0,Stable / Monitor
+C10656,1,Steady Low-Engagement
+C10657,3,At-Risk Dormant
+C10658,3,At-Risk Dormant
+C10659,3,At-Risk Dormant
+C10660,0,Stable / Monitor
+C10661,3,At-Risk Dormant
+C10662,4,Frustrated / Service-Impacted
+C10663,0,Stable / Monitor
+C10664,2,Loyal High-Value
+C10665,2,Loyal High-Value
+C10666,1,Steady Low-Engagement
+C10667,3,At-Risk Dormant
+C10668,2,Loyal High-Value
+C10669,0,Stable / Monitor
+C10670,0,Stable / Monitor
+C10671,0,Stable / Monitor
+C10672,2,Loyal High-Value
+C10673,4,Frustrated / Service-Impacted
+C10674,0,Stable / Monitor
+C10675,2,Loyal High-Value
+C10676,2,Loyal High-Value
+C10677,3,At-Risk Dormant
+C10678,3,At-Risk Dormant
+C10679,2,Loyal High-Value
+C10680,0,Stable / Monitor
+C10681,2,Loyal High-Value
+C10682,4,Frustrated / Service-Impacted
+C10683,1,Steady Low-Engagement
+C10684,1,Steady Low-Engagement
+C10685,2,Loyal High-Value
+C10686,3,At-Risk Dormant
+C10687,1,Steady Low-Engagement
+C10688,4,Frustrated / Service-Impacted
+C10689,3,At-Risk Dormant
+C10690,3,At-Risk Dormant
+C10691,0,Stable / Monitor
+C10692,3,At-Risk Dormant
+C10693,0,Stable / Monitor
+C10694,2,Loyal High-Value
+C10695,1,Steady Low-Engagement
+C10696,2,Loyal High-Value
+C10697,0,Stable / Monitor
+C10698,3,At-Risk Dormant
+C10699,2,Loyal High-Value
+C10700,2,Loyal High-Value
+C10701,1,Steady Low-Engagement
+C10702,0,Stable / Monitor
+C10703,3,At-Risk Dormant
+C10704,2,Loyal High-Value
+C10705,2,Loyal High-Value
+C10706,0,Stable / Monitor
+C10707,1,Steady Low-Engagement
+C10708,1,Steady Low-Engagement
+C10709,4,Frustrated / Service-Impacted
+C10710,2,Loyal High-Value
+C10711,1,Steady Low-Engagement
+C10712,1,Steady Low-Engagement
+C10713,1,Steady Low-Engagement
+C10714,0,Stable / Monitor
+C10715,0,Stable / Monitor
+C10716,1,Steady Low-Engagement
+C10717,4,Frustrated / Service-Impacted
+C10718,2,Loyal High-Value
+C10719,1,Steady Low-Engagement
+C10720,4,Frustrated / Service-Impacted
+C10721,0,Stable / Monitor
+C10722,1,Steady Low-Engagement
+C10723,0,Stable / Monitor
+C10724,2,Loyal High-Value
+C10725,0,Stable / Monitor
+C10726,1,Steady Low-Engagement
+C10727,1,Steady Low-Engagement
+C10728,3,At-Risk Dormant
+C10729,1,Steady Low-Engagement
+C10730,1,Steady Low-Engagement
+C10731,0,Stable / Monitor
+C10732,0,Stable / Monitor
+C10733,2,Loyal High-Value
+C10734,2,Loyal High-Value
+C10735,0,Stable / Monitor
+C10736,3,At-Risk Dormant
+C10737,3,At-Risk Dormant
+C10738,1,Steady Low-Engagement
+C10739,1,Steady Low-Engagement
+C10740,0,Stable / Monitor
+C10741,2,Loyal High-Value
+C10742,2,Loyal High-Value
+C10743,1,Steady Low-Engagement
+C10744,0,Stable / Monitor
+C10745,1,Steady Low-Engagement
+C10746,4,Frustrated / Service-Impacted
+C10747,4,Frustrated / Service-Impacted
+C10748,2,Loyal High-Value
+C10749,4,Frustrated / Service-Impacted
+C10750,0,Stable / Monitor
+C10751,0,Stable / Monitor
+C10752,3,At-Risk Dormant
+C10753,2,Loyal High-Value
+C10754,4,Frustrated / Service-Impacted
+C10755,1,Steady Low-Engagement
+C10756,1,Steady Low-Engagement
+C10757,3,At-Risk Dormant
+C10758,3,At-Risk Dormant
+C10759,0,Stable / Monitor
+C10760,4,Frustrated / Service-Impacted
+C10761,1,Steady Low-Engagement
+C10762,2,Loyal High-Value
+C10763,1,Steady Low-Engagement
+C10764,4,Frustrated / Service-Impacted
+C10765,0,Stable / Monitor
+C10766,1,Steady Low-Engagement
+C10767,3,At-Risk Dormant
+C10768,3,At-Risk Dormant
+C10769,0,Stable / Monitor
+C10770,3,At-Risk Dormant
+C10771,2,Loyal High-Value
+C10772,0,Stable / Monitor
+C10773,2,Loyal High-Value
+C10774,3,At-Risk Dormant
+C10775,1,Steady Low-Engagement
+C10776,2,Loyal High-Value
+C10777,0,Stable / Monitor
+C10778,3,At-Risk Dormant
+C10779,1,Steady Low-Engagement
+C10780,0,Stable / Monitor
+C10781,0,Stable / Monitor
+C10782,2,Loyal High-Value
+C10783,4,Frustrated / Service-Impacted
+C10784,0,Stable / Monitor
+C10785,2,Loyal High-Value
+C10786,3,At-Risk Dormant
+C10787,0,Stable / Monitor
+C10788,4,Frustrated / Service-Impacted
+C10789,4,Frustrated / Service-Impacted
+C10790,1,Steady Low-Engagement
+C10791,3,At-Risk Dormant
+C10792,4,Frustrated / Service-Impacted
+C10793,4,Frustrated / Service-Impacted
+C10794,1,Steady Low-Engagement
+C10795,2,Loyal High-Value
+C10796,1,Steady Low-Engagement
+C10797,1,Steady Low-Engagement
+C10798,1,Steady Low-Engagement
+C10799,1,Steady Low-Engagement
+C10800,0,Stable / Monitor
+C10801,3,At-Risk Dormant
+C10802,3,At-Risk Dormant
+C10803,0,Stable / Monitor
+C10804,0,Stable / Monitor
+C10805,3,At-Risk Dormant
+C10806,3,At-Risk Dormant
+C10807,0,Stable / Monitor
+C10808,1,Steady Low-Engagement
+C10809,4,Frustrated / Service-Impacted
+C10810,3,At-Risk Dormant
+C10811,3,At-Risk Dormant
+C10812,3,At-Risk Dormant
+C10813,3,At-Risk Dormant
+C10814,0,Stable / Monitor
+C10815,1,Steady Low-Engagement
+C10816,1,Steady Low-Engagement
+C10817,2,Loyal High-Value
+C10818,0,Stable / Monitor
+C10819,2,Loyal High-Value
+C10820,1,Steady Low-Engagement
+C10821,1,Steady Low-Engagement
+C10822,1,Steady Low-Engagement
+C10823,0,Stable / Monitor
+C10824,1,Steady Low-Engagement
+C10825,4,Frustrated / Service-Impacted
+C10826,3,At-Risk Dormant
+C10827,0,Stable / Monitor
+C10828,3,At-Risk Dormant
+C10829,1,Steady Low-Engagement
+C10830,3,At-Risk Dormant
+C10831,1,Steady Low-Engagement
+C10832,2,Loyal High-Value
+C10833,1,Steady Low-Engagement
+C10834,3,At-Risk Dormant
+C10835,2,Loyal High-Value
+C10836,1,Steady Low-Engagement
+C10837,2,Loyal High-Value
+C10838,1,Steady Low-Engagement
+C10839,2,Loyal High-Value
+C10840,3,At-Risk Dormant
+C10841,3,At-Risk Dormant
+C10842,0,Stable / Monitor
+C10843,0,Stable / Monitor
+C10844,0,Stable / Monitor
+C10845,4,Frustrated / Service-Impacted
+C10846,3,At-Risk Dormant
+C10847,2,Loyal High-Value
+C10848,4,Frustrated / Service-Impacted
+C10849,1,Steady Low-Engagement
+C10850,0,Stable / Monitor
+C10851,3,At-Risk Dormant
+C10852,4,Frustrated / Service-Impacted
+C10853,2,Loyal High-Value
+C10854,1,Steady Low-Engagement
+C10855,3,At-Risk Dormant
+C10856,1,Steady Low-Engagement
+C10857,1,Steady Low-Engagement
+C10858,2,Loyal High-Value
+C10859,4,Frustrated / Service-Impacted
+C10860,1,Steady Low-Engagement
+C10861,2,Loyal High-Value
+C10862,2,Loyal High-Value
+C10863,3,At-Risk Dormant
+C10864,2,Loyal High-Value
+C10865,1,Steady Low-Engagement
+C10866,3,At-Risk Dormant
+C10867,4,Frustrated / Service-Impacted
+C10868,2,Loyal High-Value
+C10869,2,Loyal High-Value
+C10870,2,Loyal High-Value
+C10871,4,Frustrated / Service-Impacted
+C10872,3,At-Risk Dormant
+C10873,4,Frustrated / Service-Impacted
+C10874,0,Stable / Monitor
+C10875,4,Frustrated / Service-Impacted
+C10876,3,At-Risk Dormant
+C10877,2,Loyal High-Value
+C10878,2,Loyal High-Value
+C10879,0,Stable / Monitor
+C10880,3,At-Risk Dormant
+C10881,0,Stable / Monitor
+C10882,3,At-Risk Dormant
+C10883,0,Stable / Monitor
+C10884,1,Steady Low-Engagement
+C10885,1,Steady Low-Engagement
+C10886,2,Loyal High-Value
+C10887,0,Stable / Monitor
+C10888,0,Stable / Monitor
+C10889,3,At-Risk Dormant
+C10890,1,Steady Low-Engagement
+C10891,3,At-Risk Dormant
+C10892,3,At-Risk Dormant
+C10893,2,Loyal High-Value
+C10894,0,Stable / Monitor
+C10895,3,At-Risk Dormant
+C10896,3,At-Risk Dormant
+C10897,0,Stable / Monitor
+C10898,3,At-Risk Dormant
+C10899,3,At-Risk Dormant
+C10900,4,Frustrated / Service-Impacted
+C10901,0,Stable / Monitor
+C10902,1,Steady Low-Engagement
+C10903,3,At-Risk Dormant
+C10904,0,Stable / Monitor
+C10905,4,Frustrated / Service-Impacted
+C10906,3,At-Risk Dormant
+C10907,4,Frustrated / Service-Impacted
+C10908,3,At-Risk Dormant
+C10909,0,Stable / Monitor
+C10910,0,Stable / Monitor
+C10911,3,At-Risk Dormant
+C10912,4,Frustrated / Service-Impacted
+C10913,1,Steady Low-Engagement
+C10914,0,Stable / Monitor
+C10915,4,Frustrated / Service-Impacted
+C10916,3,At-Risk Dormant
+C10917,4,Frustrated / Service-Impacted
+C10918,2,Loyal High-Value
+C10919,0,Stable / Monitor
+C10920,3,At-Risk Dormant
+C10921,3,At-Risk Dormant
+C10922,0,Stable / Monitor
+C10923,4,Frustrated / Service-Impacted
+C10924,2,Loyal High-Value
+C10925,0,Stable / Monitor
+C10926,3,At-Risk Dormant
+C10927,3,At-Risk Dormant
+C10928,3,At-Risk Dormant
+C10929,2,Loyal High-Value
+C10930,2,Loyal High-Value
+C10931,2,Loyal High-Value
+C10932,3,At-Risk Dormant
+C10933,1,Steady Low-Engagement
+C10934,1,Steady Low-Engagement
+C10935,4,Frustrated / Service-Impacted
+C10936,1,Steady Low-Engagement
+C10937,3,At-Risk Dormant
+C10938,0,Stable / Monitor
+C10939,0,Stable / Monitor
+C10940,4,Frustrated / Service-Impacted
+C10941,1,Steady Low-Engagement
+C10942,3,At-Risk Dormant
+C10943,3,At-Risk Dormant
+C10944,1,Steady Low-Engagement
+C10945,3,At-Risk Dormant
+C10946,1,Steady Low-Engagement
+C10947,3,At-Risk Dormant
+C10948,2,Loyal High-Value
+C10949,3,At-Risk Dormant
+C10950,1,Steady Low-Engagement
+C10951,2,Loyal High-Value
+C10952,3,At-Risk Dormant
+C10953,2,Loyal High-Value
+C10954,3,At-Risk Dormant
+C10955,1,Steady Low-Engagement
+C10956,0,Stable / Monitor
+C10957,1,Steady Low-Engagement
+C10958,1,Steady Low-Engagement
+C10959,4,Frustrated / Service-Impacted
+C10960,3,At-Risk Dormant
+C10961,3,At-Risk Dormant
+C10962,2,Loyal High-Value
+C10963,2,Loyal High-Value
+C10964,2,Loyal High-Value
+C10965,0,Stable / Monitor
+C10966,3,At-Risk Dormant
+C10967,0,Stable / Monitor
+C10968,0,Stable / Monitor
+C10969,0,Stable / Monitor
+C10970,1,Steady Low-Engagement
+C10971,3,At-Risk Dormant
+C10972,1,Steady Low-Engagement
+C10973,0,Stable / Monitor
+C10974,2,Loyal High-Value
+C10975,4,Frustrated / Service-Impacted
+C10976,0,Stable / Monitor
+C10977,2,Loyal High-Value
+C10978,1,Steady Low-Engagement
+C10979,4,Frustrated / Service-Impacted
+C10980,4,Frustrated / Service-Impacted
+C10981,0,Stable / Monitor
+C10982,3,At-Risk Dormant
+C10983,3,At-Risk Dormant
+C10984,2,Loyal High-Value
+C10985,4,Frustrated / Service-Impacted
+C10986,2,Loyal High-Value
+C10987,0,Stable / Monitor
+C10988,3,At-Risk Dormant
+C10989,0,Stable / Monitor
+C10990,0,Stable / Monitor
+C10991,0,Stable / Monitor
+C10992,2,Loyal High-Value
+C10993,3,At-Risk Dormant
+C10994,3,At-Risk Dormant
+C10995,3,At-Risk Dormant
+C10996,0,Stable / Monitor
+C10997,1,Steady Low-Engagement
+C10998,0,Stable / Monitor
+C10999,3,At-Risk Dormant
+C11000,0,Stable / Monitor
+C11001,4,Frustrated / Service-Impacted
+C11002,0,Stable / Monitor
+C11003,1,Steady Low-Engagement
+C11004,4,Frustrated / Service-Impacted
+C11005,1,Steady Low-Engagement
+C11006,3,At-Risk Dormant
+C11007,0,Stable / Monitor
+C11008,1,Steady Low-Engagement
+C11009,2,Loyal High-Value
+C11010,0,Stable / Monitor
+C11011,1,Steady Low-Engagement
+C11012,1,Steady Low-Engagement
+C11013,0,Stable / Monitor
+C11014,4,Frustrated / Service-Impacted
+C11015,1,Steady Low-Engagement
+C11016,4,Frustrated / Service-Impacted
+C11017,3,At-Risk Dormant
+C11018,1,Steady Low-Engagement
+C11019,2,Loyal High-Value
+C11020,1,Steady Low-Engagement
+C11021,0,Stable / Monitor
+C11022,1,Steady Low-Engagement
+C11023,0,Stable / Monitor
+C11024,1,Steady Low-Engagement
+C11025,3,At-Risk Dormant
+C11026,0,Stable / Monitor
+C11027,4,Frustrated / Service-Impacted
+C11028,1,Steady Low-Engagement
+C11029,3,At-Risk Dormant
+C11030,2,Loyal High-Value
+C11031,3,At-Risk Dormant
+C11032,1,Steady Low-Engagement
+C11033,1,Steady Low-Engagement
+C11034,3,At-Risk Dormant
+C11035,3,At-Risk Dormant
+C11036,3,At-Risk Dormant
+C11037,3,At-Risk Dormant
+C11038,1,Steady Low-Engagement
+C11039,2,Loyal High-Value
+C11040,1,Steady Low-Engagement
+C11041,4,Frustrated / Service-Impacted
+C11042,4,Frustrated / Service-Impacted
+C11043,0,Stable / Monitor
+C11044,1,Steady Low-Engagement
+C11045,2,Loyal High-Value
+C11046,1,Steady Low-Engagement
+C11047,0,Stable / Monitor
+C11048,2,Loyal High-Value
+C11049,3,At-Risk Dormant
+C11050,0,Stable / Monitor
+C11051,2,Loyal High-Value
+C11052,2,Loyal High-Value
+C11053,4,Frustrated / Service-Impacted
+C11054,4,Frustrated / Service-Impacted
+C11055,4,Frustrated / Service-Impacted
+C11056,3,At-Risk Dormant
+C11057,2,Loyal High-Value
+C11058,1,Steady Low-Engagement
+C11059,1,Steady Low-Engagement
+C11060,1,Steady Low-Engagement
+C11061,0,Stable / Monitor
+C11062,3,At-Risk Dormant
+C11063,2,Loyal High-Value
+C11064,4,Frustrated / Service-Impacted
+C11065,0,Stable / Monitor
+C11066,3,At-Risk Dormant
+C11067,2,Loyal High-Value
+C11068,1,Steady Low-Engagement
+C11069,0,Stable / Monitor
+C11070,1,Steady Low-Engagement
+C11071,3,At-Risk Dormant
+C11072,4,Frustrated / Service-Impacted
+C11073,4,Frustrated / Service-Impacted
+C11074,1,Steady Low-Engagement
+C11075,1,Steady Low-Engagement
+C11076,4,Frustrated / Service-Impacted
+C11077,3,At-Risk Dormant
+C11078,0,Stable / Monitor
+C11079,2,Loyal High-Value
+C11080,3,At-Risk Dormant
+C11081,2,Loyal High-Value
+C11082,4,Frustrated / Service-Impacted
+C11083,2,Loyal High-Value
+C11084,4,Frustrated / Service-Impacted
+C11085,1,Steady Low-Engagement
+C11086,2,Loyal High-Value
+C11087,0,Stable / Monitor
+C11088,3,At-Risk Dormant
+C11089,0,Stable / Monitor
+C11090,0,Stable / Monitor
+C11091,1,Steady Low-Engagement
+C11092,0,Stable / Monitor
+C11093,0,Stable / Monitor
+C11094,2,Loyal High-Value
+C11095,2,Loyal High-Value
+C11096,3,At-Risk Dormant
+C11097,1,Steady Low-Engagement
+C11098,3,At-Risk Dormant
+C11099,2,Loyal High-Value
+C11100,1,Steady Low-Engagement
+C11101,0,Stable / Monitor
+C11102,0,Stable / Monitor
+C11103,0,Stable / Monitor
+C11104,2,Loyal High-Value
+C11105,2,Loyal High-Value
+C11106,0,Stable / Monitor
+C11107,1,Steady Low-Engagement
+C11108,0,Stable / Monitor
+C11109,0,Stable / Monitor
+C11110,2,Loyal High-Value
+C11111,3,At-Risk Dormant
+C11112,1,Steady Low-Engagement
+C11113,1,Steady Low-Engagement
+C11114,3,At-Risk Dormant
+C11115,3,At-Risk Dormant
+C11116,4,Frustrated / Service-Impacted
+C11117,0,Stable / Monitor
+C11118,3,At-Risk Dormant
+C11119,1,Steady Low-Engagement
+C11120,4,Frustrated / Service-Impacted
+C11121,2,Loyal High-Value
+C11122,1,Steady Low-Engagement
+C11123,4,Frustrated / Service-Impacted
+C11124,3,At-Risk Dormant
+C11125,0,Stable / Monitor
+C11126,0,Stable / Monitor
+C11127,1,Steady Low-Engagement
+C11128,2,Loyal High-Value
+C11129,3,At-Risk Dormant
+C11130,2,Loyal High-Value
+C11131,1,Steady Low-Engagement
+C11132,3,At-Risk Dormant
+C11133,2,Loyal High-Value
+C11134,2,Loyal High-Value
+C11135,2,Loyal High-Value
+C11136,0,Stable / Monitor
+C11137,1,Steady Low-Engagement
+C11138,0,Stable / Monitor
+C11139,1,Steady Low-Engagement
+C11140,3,At-Risk Dormant
+C11141,3,At-Risk Dormant
+C11142,3,At-Risk Dormant
+C11143,3,At-Risk Dormant
+C11144,2,Loyal High-Value
+C11145,4,Frustrated / Service-Impacted
+C11146,2,Loyal High-Value
+C11147,3,At-Risk Dormant
+C11148,2,Loyal High-Value
+C11149,0,Stable / Monitor
+C11150,3,At-Risk Dormant
+C11151,4,Frustrated / Service-Impacted
+C11152,2,Loyal High-Value
+C11153,2,Loyal High-Value
+C11154,2,Loyal High-Value
+C11155,4,Frustrated / Service-Impacted
+C11156,2,Loyal High-Value
+C11157,3,At-Risk Dormant
+C11158,2,Loyal High-Value
+C11159,1,Steady Low-Engagement
+C11160,2,Loyal High-Value
+C11161,1,Steady Low-Engagement
+C11162,2,Loyal High-Value
+C11163,3,At-Risk Dormant
+C11164,2,Loyal High-Value
+C11165,2,Loyal High-Value
+C11166,3,At-Risk Dormant
+C11167,0,Stable / Monitor
+C11168,0,Stable / Monitor
+C11169,2,Loyal High-Value
+C11170,2,Loyal High-Value
+C11171,2,Loyal High-Value
+C11172,2,Loyal High-Value
+C11173,0,Stable / Monitor
+C11174,1,Steady Low-Engagement
+C11175,4,Frustrated / Service-Impacted
+C11176,0,Stable / Monitor
+C11177,2,Loyal High-Value
+C11178,1,Steady Low-Engagement
+C11179,4,Frustrated / Service-Impacted
+C11180,2,Loyal High-Value
+C11181,4,Frustrated / Service-Impacted
+C11182,3,At-Risk Dormant
+C11183,0,Stable / Monitor
+C11184,2,Loyal High-Value
+C11185,3,At-Risk Dormant
+C11186,2,Loyal High-Value
+C11187,2,Loyal High-Value
+C11188,4,Frustrated / Service-Impacted
+C11189,1,Steady Low-Engagement
+C11190,1,Steady Low-Engagement
+C11191,3,At-Risk Dormant
+C11192,0,Stable / Monitor
+C11193,0,Stable / Monitor
+C11194,1,Steady Low-Engagement
+C11195,2,Loyal High-Value
+C11196,3,At-Risk Dormant
+C11197,4,Frustrated / Service-Impacted
+C11198,1,Steady Low-Engagement
+C11199,3,At-Risk Dormant
+C11200,2,Loyal High-Value
+C11201,0,Stable / Monitor
+C11202,0,Stable / Monitor
+C11203,3,At-Risk Dormant
+C11204,3,At-Risk Dormant
+C11205,4,Frustrated / Service-Impacted
+C11206,1,Steady Low-Engagement
+C11207,2,Loyal High-Value
+C11208,3,At-Risk Dormant
+C11209,0,Stable / Monitor
+C11210,0,Stable / Monitor
+C11211,2,Loyal High-Value
+C11212,3,At-Risk Dormant
+C11213,2,Loyal High-Value
+C11214,0,Stable / Monitor
+C11215,1,Steady Low-Engagement
+C11216,4,Frustrated / Service-Impacted
+C11217,4,Frustrated / Service-Impacted
+C11218,4,Frustrated / Service-Impacted
+C11219,2,Loyal High-Value
+C11220,1,Steady Low-Engagement
+C11221,1,Steady Low-Engagement
+C11222,0,Stable / Monitor
+C11223,2,Loyal High-Value
+C11224,2,Loyal High-Value
+C11225,2,Loyal High-Value
+C11226,1,Steady Low-Engagement
+C11227,3,At-Risk Dormant
+C11228,0,Stable / Monitor
+C11229,2,Loyal High-Value
+C11230,0,Stable / Monitor
+C11231,1,Steady Low-Engagement
+C11232,2,Loyal High-Value
+C11233,3,At-Risk Dormant
+C11234,1,Steady Low-Engagement
+C11235,4,Frustrated / Service-Impacted
+C11236,1,Steady Low-Engagement
+C11237,1,Steady Low-Engagement
+C11238,2,Loyal High-Value
+C11239,1,Steady Low-Engagement
+C11240,0,Stable / Monitor
+C11241,2,Loyal High-Value
+C11242,1,Steady Low-Engagement
+C11243,1,Steady Low-Engagement
+C11244,0,Stable / Monitor
+C11245,2,Loyal High-Value
+C11246,1,Steady Low-Engagement
+C11247,2,Loyal High-Value
+C11248,4,Frustrated / Service-Impacted
+C11249,3,At-Risk Dormant
+C11250,4,Frustrated / Service-Impacted
+C11251,1,Steady Low-Engagement
+C11252,1,Steady Low-Engagement
+C11253,1,Steady Low-Engagement
+C11254,0,Stable / Monitor
+C11255,3,At-Risk Dormant
+C11256,2,Loyal High-Value
+C11257,2,Loyal High-Value
+C11258,2,Loyal High-Value
+C11259,1,Steady Low-Engagement
+C11260,3,At-Risk Dormant
+C11261,2,Loyal High-Value
+C11262,2,Loyal High-Value
+C11263,4,Frustrated / Service-Impacted
+C11264,0,Stable / Monitor
+C11265,3,At-Risk Dormant
+C11266,3,At-Risk Dormant
+C11267,0,Stable / Monitor
+C11268,1,Steady Low-Engagement
+C11269,1,Steady Low-Engagement
+C11270,0,Stable / Monitor
+C11271,2,Loyal High-Value
+C11272,2,Loyal High-Value
+C11273,1,Steady Low-Engagement
+C11274,0,Stable / Monitor
+C11275,1,Steady Low-Engagement
+C11276,2,Loyal High-Value
+C11277,4,Frustrated / Service-Impacted
+C11278,0,Stable / Monitor
+C11279,2,Loyal High-Value
+C11280,0,Stable / Monitor
+C11281,3,At-Risk Dormant
+C11282,2,Loyal High-Value
+C11283,0,Stable / Monitor
+C11284,2,Loyal High-Value
+C11285,1,Steady Low-Engagement
+C11286,0,Stable / Monitor
+C11287,4,Frustrated / Service-Impacted
+C11288,4,Frustrated / Service-Impacted
+C11289,2,Loyal High-Value
+C11290,1,Steady Low-Engagement
+C11291,0,Stable / Monitor
+C11292,2,Loyal High-Value
+C11293,4,Frustrated / Service-Impacted
+C11294,0,Stable / Monitor
+C11295,0,Stable / Monitor
+C11296,1,Steady Low-Engagement
+C11297,1,Steady Low-Engagement
+C11298,1,Steady Low-Engagement
+C11299,3,At-Risk Dormant
+C11300,1,Steady Low-Engagement
+C11301,0,Stable / Monitor
+C11302,4,Frustrated / Service-Impacted
+C11303,2,Loyal High-Value
+C11304,4,Frustrated / Service-Impacted
+C11305,1,Steady Low-Engagement
+C11306,2,Loyal High-Value
+C11307,0,Stable / Monitor
+C11308,1,Steady Low-Engagement
+C11309,1,Steady Low-Engagement
+C11310,3,At-Risk Dormant
+C11311,1,Steady Low-Engagement
+C11312,0,Stable / Monitor
+C11313,2,Loyal High-Value
+C11314,4,Frustrated / Service-Impacted
+C11315,3,At-Risk Dormant
+C11316,0,Stable / Monitor
+C11317,1,Steady Low-Engagement
+C11318,0,Stable / Monitor
+C11319,3,At-Risk Dormant
+C11320,1,Steady Low-Engagement
+C11321,1,Steady Low-Engagement
+C11322,0,Stable / Monitor
+C11323,1,Steady Low-Engagement
+C11324,2,Loyal High-Value
+C11325,3,At-Risk Dormant
+C11326,0,Stable / Monitor
+C11327,2,Loyal High-Value
+C11328,1,Steady Low-Engagement
+C11329,1,Steady Low-Engagement
+C11330,3,At-Risk Dormant
+C11331,4,Frustrated / Service-Impacted
+C11332,1,Steady Low-Engagement
+C11333,2,Loyal High-Value
+C11334,0,Stable / Monitor
+C11335,3,At-Risk Dormant
+C11336,2,Loyal High-Value
+C11337,1,Steady Low-Engagement
+C11338,2,Loyal High-Value
+C11339,0,Stable / Monitor
+C11340,0,Stable / Monitor
+C11341,1,Steady Low-Engagement
+C11342,3,At-Risk Dormant
+C11343,3,At-Risk Dormant
+C11344,2,Loyal High-Value
+C11345,2,Loyal High-Value
+C11346,3,At-Risk Dormant
+C11347,4,Frustrated / Service-Impacted
+C11348,0,Stable / Monitor
+C11349,2,Loyal High-Value
+C11350,1,Steady Low-Engagement
+C11351,1,Steady Low-Engagement
+C11352,3,At-Risk Dormant
+C11353,2,Loyal High-Value
+C11354,2,Loyal High-Value
+C11355,3,At-Risk Dormant
+C11356,1,Steady Low-Engagement
+C11357,2,Loyal High-Value
+C11358,1,Steady Low-Engagement
+C11359,0,Stable / Monitor
+C11360,4,Frustrated / Service-Impacted
+C11361,4,Frustrated / Service-Impacted
+C11362,0,Stable / Monitor
+C11363,1,Steady Low-Engagement
+C11364,3,At-Risk Dormant
+C11365,3,At-Risk Dormant
+C11366,4,Frustrated / Service-Impacted
+C11367,4,Frustrated / Service-Impacted
+C11368,4,Frustrated / Service-Impacted
+C11369,1,Steady Low-Engagement
+C11370,4,Frustrated / Service-Impacted
+C11371,1,Steady Low-Engagement
+C11372,4,Frustrated / Service-Impacted
+C11373,3,At-Risk Dormant
+C11374,3,At-Risk Dormant
+C11375,3,At-Risk Dormant
+C11376,1,Steady Low-Engagement
+C11377,0,Stable / Monitor
+C11378,2,Loyal High-Value
+C11379,3,At-Risk Dormant
+C11380,3,At-Risk Dormant
+C11381,3,At-Risk Dormant
+C11382,3,At-Risk Dormant
+C11383,3,At-Risk Dormant
+C11384,0,Stable / Monitor
+C11385,1,Steady Low-Engagement
+C11386,3,At-Risk Dormant
+C11387,3,At-Risk Dormant
+C11388,0,Stable / Monitor
+C11389,2,Loyal High-Value
+C11390,4,Frustrated / Service-Impacted
+C11391,1,Steady Low-Engagement
+C11392,0,Stable / Monitor
+C11393,1,Steady Low-Engagement
+C11394,4,Frustrated / Service-Impacted
+C11395,4,Frustrated / Service-Impacted
+C11396,3,At-Risk Dormant
+C11397,3,At-Risk Dormant
+C11398,3,At-Risk Dormant
+C11399,2,Loyal High-Value
+C11400,3,At-Risk Dormant
+C11401,3,At-Risk Dormant
+C11402,0,Stable / Monitor
+C11403,4,Frustrated / Service-Impacted
+C11404,3,At-Risk Dormant
+C11405,1,Steady Low-Engagement
+C11406,0,Stable / Monitor
+C11407,3,At-Risk Dormant
+C11408,0,Stable / Monitor
+C11409,2,Loyal High-Value
+C11410,0,Stable / Monitor
+C11411,0,Stable / Monitor
+C11412,3,At-Risk Dormant
+C11413,1,Steady Low-Engagement
+C11414,1,Steady Low-Engagement
+C11415,2,Loyal High-Value
+C11416,2,Loyal High-Value
+C11417,3,At-Risk Dormant
+C11418,1,Steady Low-Engagement
+C11419,3,At-Risk Dormant
+C11420,0,Stable / Monitor
+C11421,2,Loyal High-Value
+C11422,2,Loyal High-Value
+C11423,0,Stable / Monitor
+C11424,3,At-Risk Dormant
+C11425,1,Steady Low-Engagement
+C11426,3,At-Risk Dormant
+C11427,1,Steady Low-Engagement
+C11428,0,Stable / Monitor
+C11429,0,Stable / Monitor
+C11430,0,Stable / Monitor
+C11431,2,Loyal High-Value
+C11432,4,Frustrated / Service-Impacted
+C11433,3,At-Risk Dormant
+C11434,0,Stable / Monitor
+C11435,2,Loyal High-Value
+C11436,3,At-Risk Dormant
+C11437,4,Frustrated / Service-Impacted
+C11438,1,Steady Low-Engagement
+C11439,3,At-Risk Dormant
+C11440,2,Loyal High-Value
+C11441,0,Stable / Monitor
+C11442,2,Loyal High-Value
+C11443,3,At-Risk Dormant
+C11444,3,At-Risk Dormant
+C11445,4,Frustrated / Service-Impacted
+C11446,1,Steady Low-Engagement
+C11447,3,At-Risk Dormant
+C11448,4,Frustrated / Service-Impacted
+C11449,3,At-Risk Dormant
+C11450,1,Steady Low-Engagement
+C11451,1,Steady Low-Engagement
+C11452,3,At-Risk Dormant
+C11453,2,Loyal High-Value
+C11454,3,At-Risk Dormant
+C11455,3,At-Risk Dormant
+C11456,3,At-Risk Dormant
+C11457,2,Loyal High-Value
+C11458,1,Steady Low-Engagement
+C11459,2,Loyal High-Value
+C11460,4,Frustrated / Service-Impacted
+C11461,1,Steady Low-Engagement
+C11462,1,Steady Low-Engagement
+C11463,3,At-Risk Dormant
+C11464,3,At-Risk Dormant
+C11465,0,Stable / Monitor
+C11466,0,Stable / Monitor
+C11467,1,Steady Low-Engagement
+C11468,0,Stable / Monitor
+C11469,2,Loyal High-Value
+C11470,3,At-Risk Dormant
+C11471,4,Frustrated / Service-Impacted
+C11472,4,Frustrated / Service-Impacted
+C11473,0,Stable / Monitor
+C11474,3,At-Risk Dormant
+C11475,1,Steady Low-Engagement
+C11476,0,Stable / Monitor
+C11477,3,At-Risk Dormant
+C11478,3,At-Risk Dormant
+C11479,4,Frustrated / Service-Impacted
+C11480,0,Stable / Monitor
+C11481,2,Loyal High-Value
+C11482,1,Steady Low-Engagement
+C11483,2,Loyal High-Value
+C11484,2,Loyal High-Value
+C11485,3,At-Risk Dormant
+C11486,3,At-Risk Dormant
+C11487,0,Stable / Monitor
+C11488,3,At-Risk Dormant
+C11489,0,Stable / Monitor
+C11490,1,Steady Low-Engagement
+C11491,1,Steady Low-Engagement
+C11492,1,Steady Low-Engagement
+C11493,4,Frustrated / Service-Impacted
+C11494,3,At-Risk Dormant
+C11495,1,Steady Low-Engagement
+C11496,2,Loyal High-Value
+C11497,1,Steady Low-Engagement
+C11498,4,Frustrated / Service-Impacted
+C11499,2,Loyal High-Value
+C11500,2,Loyal High-Value
+C11501,0,Stable / Monitor
+C11502,3,At-Risk Dormant
+C11503,4,Frustrated / Service-Impacted
+C11504,2,Loyal High-Value
+C11505,0,Stable / Monitor
+C11506,1,Steady Low-Engagement
+C11507,4,Frustrated / Service-Impacted
+C11508,3,At-Risk Dormant
+C11509,0,Stable / Monitor
+C11510,1,Steady Low-Engagement
+C11511,0,Stable / Monitor
+C11512,2,Loyal High-Value
+C11513,1,Steady Low-Engagement
+C11514,0,Stable / Monitor
+C11515,1,Steady Low-Engagement
+C11516,0,Stable / Monitor
+C11517,4,Frustrated / Service-Impacted
+C11518,4,Frustrated / Service-Impacted
+C11519,2,Loyal High-Value
+C11520,3,At-Risk Dormant
+C11521,4,Frustrated / Service-Impacted
+C11522,1,Steady Low-Engagement
+C11523,0,Stable / Monitor
+C11524,1,Steady Low-Engagement
+C11525,0,Stable / Monitor
+C11526,3,At-Risk Dormant
+C11527,0,Stable / Monitor
+C11528,1,Steady Low-Engagement
+C11529,1,Steady Low-Engagement
+C11530,2,Loyal High-Value
+C11531,1,Steady Low-Engagement
+C11532,2,Loyal High-Value
+C11533,3,At-Risk Dormant
+C11534,3,At-Risk Dormant
+C11535,1,Steady Low-Engagement
+C11536,4,Frustrated / Service-Impacted
+C11537,2,Loyal High-Value
+C11538,3,At-Risk Dormant
+C11539,2,Loyal High-Value
+C11540,3,At-Risk Dormant
+C11541,1,Steady Low-Engagement
+C11542,3,At-Risk Dormant
+C11543,3,At-Risk Dormant
+C11544,1,Steady Low-Engagement
+C11545,1,Steady Low-Engagement
+C11546,4,Frustrated / Service-Impacted
+C11547,4,Frustrated / Service-Impacted
+C11548,2,Loyal High-Value
+C11549,4,Frustrated / Service-Impacted
+C11550,3,At-Risk Dormant
+C11551,3,At-Risk Dormant
+C11552,0,Stable / Monitor
+C11553,4,Frustrated / Service-Impacted
+C11554,1,Steady Low-Engagement
+C11555,2,Loyal High-Value
+C11556,1,Steady Low-Engagement
+C11557,3,At-Risk Dormant
+C11558,0,Stable / Monitor
+C11559,4,Frustrated / Service-Impacted
+C11560,1,Steady Low-Engagement
+C11561,1,Steady Low-Engagement
+C11562,3,At-Risk Dormant
+C11563,0,Stable / Monitor
+C11564,2,Loyal High-Value
+C11565,3,At-Risk Dormant
+C11566,3,At-Risk Dormant
+C11567,0,Stable / Monitor
+C11568,3,At-Risk Dormant
+C11569,3,At-Risk Dormant
+C11570,1,Steady Low-Engagement
+C11571,4,Frustrated / Service-Impacted
+C11572,0,Stable / Monitor
+C11573,1,Steady Low-Engagement
+C11574,4,Frustrated / Service-Impacted
+C11575,3,At-Risk Dormant
+C11576,0,Stable / Monitor
+C11577,3,At-Risk Dormant
+C11578,1,Steady Low-Engagement
+C11579,4,Frustrated / Service-Impacted
+C11580,1,Steady Low-Engagement
+C11581,0,Stable / Monitor
+C11582,1,Steady Low-Engagement
+C11583,0,Stable / Monitor
+C11584,1,Steady Low-Engagement
+C11585,3,At-Risk Dormant
+C11586,0,Stable / Monitor
+C11587,1,Steady Low-Engagement
+C11588,1,Steady Low-Engagement
+C11589,1,Steady Low-Engagement
+C11590,1,Steady Low-Engagement
+C11591,3,At-Risk Dormant
+C11592,0,Stable / Monitor
+C11593,2,Loyal High-Value
+C11594,1,Steady Low-Engagement
+C11595,2,Loyal High-Value
+C11596,1,Steady Low-Engagement
+C11597,4,Frustrated / Service-Impacted
+C11598,3,At-Risk Dormant
+C11599,1,Steady Low-Engagement
+C11600,3,At-Risk Dormant
+C11601,2,Loyal High-Value
+C11602,3,At-Risk Dormant
+C11603,4,Frustrated / Service-Impacted
+C11604,0,Stable / Monitor
+C11605,4,Frustrated / Service-Impacted
+C11606,2,Loyal High-Value
+C11607,0,Stable / Monitor
+C11608,1,Steady Low-Engagement
+C11609,1,Steady Low-Engagement
+C11610,1,Steady Low-Engagement
+C11611,1,Steady Low-Engagement
+C11612,0,Stable / Monitor
+C11613,0,Stable / Monitor
+C11614,3,At-Risk Dormant
+C11615,0,Stable / Monitor
+C11616,2,Loyal High-Value
+C11617,0,Stable / Monitor
+C11618,3,At-Risk Dormant
+C11619,1,Steady Low-Engagement
+C11620,1,Steady Low-Engagement
+C11621,1,Steady Low-Engagement
+C11622,0,Stable / Monitor
+C11623,2,Loyal High-Value
+C11624,2,Loyal High-Value
+C11625,0,Stable / Monitor
+C11626,0,Stable / Monitor
+C11627,0,Stable / Monitor
+C11628,2,Loyal High-Value
+C11629,1,Steady Low-Engagement
+C11630,4,Frustrated / Service-Impacted
+C11631,3,At-Risk Dormant
+C11632,0,Stable / Monitor
+C11633,3,At-Risk Dormant
+C11634,2,Loyal High-Value
+C11635,3,At-Risk Dormant
+C11636,0,Stable / Monitor
+C11637,3,At-Risk Dormant
+C11638,2,Loyal High-Value
+C11639,3,At-Risk Dormant
+C11640,0,Stable / Monitor
+C11641,0,Stable / Monitor
+C11642,3,At-Risk Dormant
+C11643,0,Stable / Monitor
+C11644,3,At-Risk Dormant
+C11645,2,Loyal High-Value
+C11646,0,Stable / Monitor
+C11647,2,Loyal High-Value
+C11648,2,Loyal High-Value
+C11649,3,At-Risk Dormant
+C11650,3,At-Risk Dormant
+C11651,0,Stable / Monitor
+C11652,2,Loyal High-Value
+C11653,0,Stable / Monitor
+C11654,3,At-Risk Dormant
+C11655,4,Frustrated / Service-Impacted
+C11656,3,At-Risk Dormant
+C11657,4,Frustrated / Service-Impacted
+C11658,2,Loyal High-Value
+C11659,1,Steady Low-Engagement
+C11660,2,Loyal High-Value
+C11661,0,Stable / Monitor
+C11662,3,At-Risk Dormant
+C11663,0,Stable / Monitor
+C11664,0,Stable / Monitor
+C11665,4,Frustrated / Service-Impacted
+C11666,1,Steady Low-Engagement
+C11667,3,At-Risk Dormant
+C11668,0,Stable / Monitor
+C11669,2,Loyal High-Value
+C11670,2,Loyal High-Value
+C11671,3,At-Risk Dormant
+C11672,1,Steady Low-Engagement
+C11673,4,Frustrated / Service-Impacted
+C11674,1,Steady Low-Engagement
+C11675,3,At-Risk Dormant
+C11676,2,Loyal High-Value
+C11677,3,At-Risk Dormant
+C11678,3,At-Risk Dormant
+C11679,1,Steady Low-Engagement
+C11680,2,Loyal High-Value
+C11681,3,At-Risk Dormant
+C11682,4,Frustrated / Service-Impacted
+C11683,1,Steady Low-Engagement
+C11684,0,Stable / Monitor
+C11685,4,Frustrated / Service-Impacted
+C11686,1,Steady Low-Engagement
+C11687,3,At-Risk Dormant
+C11688,2,Loyal High-Value
+C11689,0,Stable / Monitor
+C11690,2,Loyal High-Value
+C11691,4,Frustrated / Service-Impacted
+C11692,3,At-Risk Dormant
+C11693,1,Steady Low-Engagement
+C11694,2,Loyal High-Value
+C11695,4,Frustrated / Service-Impacted
+C11696,0,Stable / Monitor
+C11697,1,Steady Low-Engagement
+C11698,0,Stable / Monitor
+C11699,4,Frustrated / Service-Impacted
+C11700,0,Stable / Monitor
+C11701,2,Loyal High-Value
+C11702,2,Loyal High-Value
+C11703,4,Frustrated / Service-Impacted
+C11704,3,At-Risk Dormant
+C11705,4,Frustrated / Service-Impacted
+C11706,0,Stable / Monitor
+C11707,3,At-Risk Dormant
+C11708,0,Stable / Monitor
+C11709,3,At-Risk Dormant
+C11710,1,Steady Low-Engagement
+C11711,1,Steady Low-Engagement
+C11712,3,At-Risk Dormant
+C11713,4,Frustrated / Service-Impacted
+C11714,0,Stable / Monitor
+C11715,2,Loyal High-Value
+C11716,3,At-Risk Dormant
+C11717,0,Stable / Monitor
+C11718,3,At-Risk Dormant
+C11719,1,Steady Low-Engagement
+C11720,3,At-Risk Dormant
+C11721,3,At-Risk Dormant
+C11722,0,Stable / Monitor
+C11723,1,Steady Low-Engagement
+C11724,2,Loyal High-Value
+C11725,0,Stable / Monitor
+C11726,1,Steady Low-Engagement
+C11727,2,Loyal High-Value
+C11728,1,Steady Low-Engagement
+C11729,3,At-Risk Dormant
+C11730,2,Loyal High-Value
+C11731,1,Steady Low-Engagement
+C11732,0,Stable / Monitor
+C11733,3,At-Risk Dormant
+C11734,0,Stable / Monitor
+C11735,2,Loyal High-Value
+C11736,3,At-Risk Dormant
+C11737,3,At-Risk Dormant
+C11738,1,Steady Low-Engagement
+C11739,1,Steady Low-Engagement
+C11740,0,Stable / Monitor
+C11741,4,Frustrated / Service-Impacted
+C11742,3,At-Risk Dormant
+C11743,1,Steady Low-Engagement
+C11744,1,Steady Low-Engagement
+C11745,2,Loyal High-Value
+C11746,2,Loyal High-Value
+C11747,1,Steady Low-Engagement
+C11748,4,Frustrated / Service-Impacted
+C11749,4,Frustrated / Service-Impacted
+C11750,0,Stable / Monitor
+C11751,1,Steady Low-Engagement
+C11752,2,Loyal High-Value
+C11753,4,Frustrated / Service-Impacted
+C11754,0,Stable / Monitor
+C11755,3,At-Risk Dormant
+C11756,3,At-Risk Dormant
+C11757,3,At-Risk Dormant
+C11758,2,Loyal High-Value
+C11759,3,At-Risk Dormant
+C11760,4,Frustrated / Service-Impacted
+C11761,2,Loyal High-Value
+C11762,0,Stable / Monitor
+C11763,3,At-Risk Dormant
+C11764,3,At-Risk Dormant
+C11765,3,At-Risk Dormant
+C11766,3,At-Risk Dormant
+C11767,2,Loyal High-Value
+C11768,1,Steady Low-Engagement
+C11769,4,Frustrated / Service-Impacted
+C11770,4,Frustrated / Service-Impacted
+C11771,2,Loyal High-Value
+C11772,3,At-Risk Dormant
+C11773,2,Loyal High-Value
+C11774,0,Stable / Monitor
+C11775,3,At-Risk Dormant
+C11776,3,At-Risk Dormant
+C11777,3,At-Risk Dormant
+C11778,2,Loyal High-Value
+C11779,0,Stable / Monitor
+C11780,0,Stable / Monitor
+C11781,2,Loyal High-Value
+C11782,4,Frustrated / Service-Impacted
+C11783,1,Steady Low-Engagement
+C11784,3,At-Risk Dormant
+C11785,4,Frustrated / Service-Impacted
+C11786,2,Loyal High-Value
+C11787,1,Steady Low-Engagement
+C11788,3,At-Risk Dormant
+C11789,1,Steady Low-Engagement
+C11790,3,At-Risk Dormant
+C11791,2,Loyal High-Value
+C11792,4,Frustrated / Service-Impacted
+C11793,0,Stable / Monitor
+C11794,4,Frustrated / Service-Impacted
+C11795,1,Steady Low-Engagement
+C11796,0,Stable / Monitor
+C11797,1,Steady Low-Engagement
+C11798,3,At-Risk Dormant
+C11799,1,Steady Low-Engagement
+C11800,4,Frustrated / Service-Impacted
+C11801,1,Steady Low-Engagement
+C11802,1,Steady Low-Engagement
+C11803,1,Steady Low-Engagement
+C11804,1,Steady Low-Engagement
+C11805,1,Steady Low-Engagement
+C11806,2,Loyal High-Value
+C11807,3,At-Risk Dormant
+C11808,3,At-Risk Dormant
+C11809,0,Stable / Monitor
+C11810,2,Loyal High-Value
+C11811,2,Loyal High-Value
+C11812,3,At-Risk Dormant
+C11813,0,Stable / Monitor
+C11814,3,At-Risk Dormant
+C11815,0,Stable / Monitor
+C11816,1,Steady Low-Engagement
+C11817,3,At-Risk Dormant
+C11818,2,Loyal High-Value
+C11819,4,Frustrated / Service-Impacted
+C11820,3,At-Risk Dormant
+C11821,1,Steady Low-Engagement
+C11822,0,Stable / Monitor
+C11823,2,Loyal High-Value
+C11824,3,At-Risk Dormant
+C11825,4,Frustrated / Service-Impacted
+C11826,0,Stable / Monitor
+C11827,4,Frustrated / Service-Impacted
+C11828,0,Stable / Monitor
+C11829,1,Steady Low-Engagement
+C11830,1,Steady Low-Engagement
+C11831,4,Frustrated / Service-Impacted
+C11832,3,At-Risk Dormant
+C11833,3,At-Risk Dormant
+C11834,1,Steady Low-Engagement
+C11835,1,Steady Low-Engagement
+C11836,3,At-Risk Dormant
+C11837,2,Loyal High-Value
+C11838,2,Loyal High-Value
+C11839,3,At-Risk Dormant
+C11840,0,Stable / Monitor
+C11841,1,Steady Low-Engagement
+C11842,2,Loyal High-Value
+C11843,2,Loyal High-Value
+C11844,4,Frustrated / Service-Impacted
+C11845,4,Frustrated / Service-Impacted
+C11846,4,Frustrated / Service-Impacted
+C11847,1,Steady Low-Engagement
+C11848,3,At-Risk Dormant
+C11849,2,Loyal High-Value
+C11850,1,Steady Low-Engagement
+C11851,2,Loyal High-Value
+C11852,0,Stable / Monitor
+C11853,4,Frustrated / Service-Impacted
+C11854,1,Steady Low-Engagement
+C11855,1,Steady Low-Engagement
+C11856,0,Stable / Monitor
+C11857,2,Loyal High-Value
+C11858,4,Frustrated / Service-Impacted
+C11859,3,At-Risk Dormant
+C11860,0,Stable / Monitor
+C11861,1,Steady Low-Engagement
+C11862,0,Stable / Monitor
+C11863,3,At-Risk Dormant
+C11864,2,Loyal High-Value
+C11865,4,Frustrated / Service-Impacted
+C11866,1,Steady Low-Engagement
+C11867,0,Stable / Monitor
+C11868,1,Steady Low-Engagement
+C11869,1,Steady Low-Engagement
+C11870,4,Frustrated / Service-Impacted
+C11871,1,Steady Low-Engagement
+C11872,1,Steady Low-Engagement
+C11873,4,Frustrated / Service-Impacted
+C11874,4,Frustrated / Service-Impacted
+C11875,2,Loyal High-Value
+C11876,0,Stable / Monitor
+C11877,1,Steady Low-Engagement
+C11878,1,Steady Low-Engagement
+C11879,4,Frustrated / Service-Impacted
+C11880,0,Stable / Monitor
+C11881,3,At-Risk Dormant
+C11882,0,Stable / Monitor
+C11883,0,Stable / Monitor
+C11884,2,Loyal High-Value
+C11885,3,At-Risk Dormant
+C11886,1,Steady Low-Engagement
+C11887,1,Steady Low-Engagement
+C11888,3,At-Risk Dormant
+C11889,0,Stable / Monitor
+C11890,4,Frustrated / Service-Impacted
+C11891,2,Loyal High-Value
+C11892,3,At-Risk Dormant
+C11893,2,Loyal High-Value
+C11894,0,Stable / Monitor
+C11895,1,Steady Low-Engagement
+C11896,3,At-Risk Dormant
+C11897,2,Loyal High-Value
+C11898,1,Steady Low-Engagement
+C11899,3,At-Risk Dormant
+C11900,0,Stable / Monitor
+C11901,2,Loyal High-Value
+C11902,3,At-Risk Dormant
+C11903,1,Steady Low-Engagement
+C11904,3,At-Risk Dormant
+C11905,0,Stable / Monitor
+C11906,3,At-Risk Dormant
+C11907,4,Frustrated / Service-Impacted
+C11908,2,Loyal High-Value
+C11909,2,Loyal High-Value
+C11910,0,Stable / Monitor
+C11911,0,Stable / Monitor
+C11912,4,Frustrated / Service-Impacted
+C11913,3,At-Risk Dormant
+C11914,0,Stable / Monitor
+C11915,1,Steady Low-Engagement
+C11916,1,Steady Low-Engagement
+C11917,1,Steady Low-Engagement
+C11918,1,Steady Low-Engagement
+C11919,2,Loyal High-Value
+C11920,0,Stable / Monitor
+C11921,0,Stable / Monitor
+C11922,1,Steady Low-Engagement
+C11923,1,Steady Low-Engagement
+C11924,1,Steady Low-Engagement
+C11925,3,At-Risk Dormant
+C11926,0,Stable / Monitor
+C11927,1,Steady Low-Engagement
+C11928,0,Stable / Monitor
+C11929,0,Stable / Monitor
+C11930,1,Steady Low-Engagement
+C11931,4,Frustrated / Service-Impacted
+C11932,0,Stable / Monitor
+C11933,3,At-Risk Dormant
+C11934,0,Stable / Monitor
+C11935,1,Steady Low-Engagement
+C11936,3,At-Risk Dormant
+C11937,1,Steady Low-Engagement
+C11938,3,At-Risk Dormant
+C11939,3,At-Risk Dormant
+C11940,3,At-Risk Dormant
+C11941,1,Steady Low-Engagement
+C11942,4,Frustrated / Service-Impacted
+C11943,0,Stable / Monitor
+C11944,3,At-Risk Dormant
+C11945,1,Steady Low-Engagement
+C11946,4,Frustrated / Service-Impacted
+C11947,2,Loyal High-Value
+C11948,3,At-Risk Dormant
+C11949,0,Stable / Monitor
+C11950,4,Frustrated / Service-Impacted
+C11951,1,Steady Low-Engagement
+C11952,0,Stable / Monitor
+C11953,0,Stable / Monitor
+C11954,3,At-Risk Dormant
+C11955,0,Stable / Monitor
+C11956,3,At-Risk Dormant
+C11957,2,Loyal High-Value
+C11958,2,Loyal High-Value
+C11959,2,Loyal High-Value
+C11960,0,Stable / Monitor
+C11961,2,Loyal High-Value
+C11962,4,Frustrated / Service-Impacted
+C11963,3,At-Risk Dormant
+C11964,1,Steady Low-Engagement
+C11965,2,Loyal High-Value
+C11966,0,Stable / Monitor
+C11967,3,At-Risk Dormant
+C11968,3,At-Risk Dormant
+C11969,1,Steady Low-Engagement
+C11970,1,Steady Low-Engagement
+C11971,3,At-Risk Dormant
+C11972,0,Stable / Monitor
+C11973,0,Stable / Monitor
+C11974,1,Steady Low-Engagement
+C11975,1,Steady Low-Engagement
+C11976,1,Steady Low-Engagement
+C11977,1,Steady Low-Engagement
+C11978,4,Frustrated / Service-Impacted
+C11979,3,At-Risk Dormant
+C11980,1,Steady Low-Engagement
+C11981,1,Steady Low-Engagement
+C11982,0,Stable / Monitor
+C11983,0,Stable / Monitor
+C11984,3,At-Risk Dormant
+C11985,1,Steady Low-Engagement
+C11986,1,Steady Low-Engagement
+C11987,1,Steady Low-Engagement
+C11988,3,At-Risk Dormant
+C11989,2,Loyal High-Value
+C11990,0,Stable / Monitor
+C11991,4,Frustrated / Service-Impacted
+C11992,1,Steady Low-Engagement
+C11993,0,Stable / Monitor
+C11994,1,Steady Low-Engagement
+C11995,3,At-Risk Dormant
+C11996,1,Steady Low-Engagement
+C11997,1,Steady Low-Engagement
+C11998,0,Stable / Monitor
+C11999,4,Frustrated / Service-Impacted
+C12000,1,Steady Low-Engagement
+C12001,1,Steady Low-Engagement
+C12002,3,At-Risk Dormant
+C12003,4,Frustrated / Service-Impacted
+C12004,2,Loyal High-Value
+C12005,2,Loyal High-Value
+C12006,0,Stable / Monitor
+C12007,3,At-Risk Dormant
+C12008,2,Loyal High-Value
+C12009,3,At-Risk Dormant
+C12010,3,At-Risk Dormant
+C12011,1,Steady Low-Engagement
+C12012,1,Steady Low-Engagement
+C12013,0,Stable / Monitor
+C12014,2,Loyal High-Value
+C12015,0,Stable / Monitor
+C12016,3,At-Risk Dormant
+C12017,2,Loyal High-Value
+C12018,2,Loyal High-Value
+C12019,3,At-Risk Dormant
+C12020,2,Loyal High-Value
+C12021,1,Steady Low-Engagement
+C12022,3,At-Risk Dormant
+C12023,0,Stable / Monitor
+C12024,2,Loyal High-Value
+C12025,0,Stable / Monitor
+C12026,1,Steady Low-Engagement
+C12027,0,Stable / Monitor
+C12028,1,Steady Low-Engagement
+C12029,1,Steady Low-Engagement
+C12030,2,Loyal High-Value
+C12031,0,Stable / Monitor
+C12032,0,Stable / Monitor
+C12033,4,Frustrated / Service-Impacted
+C12034,4,Frustrated / Service-Impacted
+C12035,3,At-Risk Dormant
+C12036,4,Frustrated / Service-Impacted
+C12037,1,Steady Low-Engagement
+C12038,0,Stable / Monitor
+C12039,1,Steady Low-Engagement
+C12040,2,Loyal High-Value
+C12041,3,At-Risk Dormant
+C12042,3,At-Risk Dormant
+C12043,0,Stable / Monitor
+C12044,2,Loyal High-Value
+C12045,3,At-Risk Dormant
+C12046,0,Stable / Monitor
+C12047,2,Loyal High-Value
+C12048,0,Stable / Monitor
+C12049,1,Steady Low-Engagement
+C12050,3,At-Risk Dormant
+C12051,3,At-Risk Dormant
+C12052,0,Stable / Monitor
+C12053,0,Stable / Monitor
+C12054,4,Frustrated / Service-Impacted
+C12055,1,Steady Low-Engagement
+C12056,2,Loyal High-Value
+C12057,1,Steady Low-Engagement
+C12058,4,Frustrated / Service-Impacted
+C12059,0,Stable / Monitor
+C12060,4,Frustrated / Service-Impacted
+C12061,1,Steady Low-Engagement
+C12062,4,Frustrated / Service-Impacted
+C12063,0,Stable / Monitor
+C12064,1,Steady Low-Engagement
+C12065,1,Steady Low-Engagement
+C12066,1,Steady Low-Engagement
+C12067,3,At-Risk Dormant
+C12068,4,Frustrated / Service-Impacted
+C12069,0,Stable / Monitor
+C12070,1,Steady Low-Engagement
+C12071,0,Stable / Monitor
+C12072,0,Stable / Monitor
+C12073,4,Frustrated / Service-Impacted
+C12074,2,Loyal High-Value
+C12075,4,Frustrated / Service-Impacted
+C12076,3,At-Risk Dormant
+C12077,3,At-Risk Dormant
+C12078,2,Loyal High-Value
+C12079,1,Steady Low-Engagement
+C12080,3,At-Risk Dormant
+C12081,2,Loyal High-Value
+C12082,1,Steady Low-Engagement
+C12083,3,At-Risk Dormant
+C12084,1,Steady Low-Engagement
+C12085,1,Steady Low-Engagement
+C12086,0,Stable / Monitor
+C12087,1,Steady Low-Engagement
+C12088,3,At-Risk Dormant
+C12089,1,Steady Low-Engagement
+C12090,1,Steady Low-Engagement
+C12091,4,Frustrated / Service-Impacted
+C12092,1,Steady Low-Engagement
+C12093,0,Stable / Monitor
+C12094,3,At-Risk Dormant
+C12095,4,Frustrated / Service-Impacted
+C12096,0,Stable / Monitor
+C12097,1,Steady Low-Engagement
+C12098,0,Stable / Monitor
+C12099,1,Steady Low-Engagement
+C12100,2,Loyal High-Value
+C12101,0,Stable / Monitor
+C12102,4,Frustrated / Service-Impacted
+C12103,1,Steady Low-Engagement
+C12104,1,Steady Low-Engagement
+C12105,3,At-Risk Dormant
+C12106,0,Stable / Monitor
+C12107,0,Stable / Monitor
+C12108,3,At-Risk Dormant
+C12109,1,Steady Low-Engagement
+C12110,0,Stable / Monitor
+C12111,0,Stable / Monitor
+C12112,3,At-Risk Dormant
+C12113,1,Steady Low-Engagement
+C12114,2,Loyal High-Value
+C12115,4,Frustrated / Service-Impacted
+C12116,3,At-Risk Dormant
+C12117,0,Stable / Monitor
+C12118,2,Loyal High-Value
+C12119,2,Loyal High-Value
+C12120,1,Steady Low-Engagement
+C12121,3,At-Risk Dormant
+C12122,2,Loyal High-Value
+C12123,3,At-Risk Dormant
+C12124,2,Loyal High-Value
+C12125,0,Stable / Monitor
+C12126,1,Steady Low-Engagement
+C12127,3,At-Risk Dormant
+C12128,0,Stable / Monitor
+C12129,4,Frustrated / Service-Impacted
+C12130,1,Steady Low-Engagement
+C12131,1,Steady Low-Engagement
+C12132,0,Stable / Monitor
+C12133,0,Stable / Monitor
+C12134,4,Frustrated / Service-Impacted
+C12135,2,Loyal High-Value
+C12136,1,Steady Low-Engagement
+C12137,3,At-Risk Dormant
+C12138,1,Steady Low-Engagement
+C12139,1,Steady Low-Engagement
+C12140,3,At-Risk Dormant
+C12141,4,Frustrated / Service-Impacted
+C12142,1,Steady Low-Engagement
+C12143,3,At-Risk Dormant
+C12144,2,Loyal High-Value
+C12145,2,Loyal High-Value
+C12146,3,At-Risk Dormant
+C12147,2,Loyal High-Value
+C12148,3,At-Risk Dormant
+C12149,0,Stable / Monitor
+C12150,1,Steady Low-Engagement
+C12151,2,Loyal High-Value
+C12152,0,Stable / Monitor
+C12153,4,Frustrated / Service-Impacted
+C12154,3,At-Risk Dormant
+C12155,1,Steady Low-Engagement
+C12156,0,Stable / Monitor
+C12157,0,Stable / Monitor
+C12158,1,Steady Low-Engagement
+C12159,0,Stable / Monitor
+C12160,2,Loyal High-Value
+C12161,0,Stable / Monitor
+C12162,3,At-Risk Dormant
+C12163,4,Frustrated / Service-Impacted
+C12164,0,Stable / Monitor
+C12165,2,Loyal High-Value
+C12166,3,At-Risk Dormant
+C12167,3,At-Risk Dormant
+C12168,1,Steady Low-Engagement
+C12169,3,At-Risk Dormant
+C12170,4,Frustrated / Service-Impacted
+C12171,3,At-Risk Dormant
+C12172,0,Stable / Monitor
+C12173,0,Stable / Monitor
+C12174,0,Stable / Monitor
+C12175,3,At-Risk Dormant
+C12176,3,At-Risk Dormant
+C12177,4,Frustrated / Service-Impacted
+C12178,0,Stable / Monitor
+C12179,3,At-Risk Dormant
+C12180,0,Stable / Monitor
+C12181,2,Loyal High-Value
+C12182,3,At-Risk Dormant
+C12183,4,Frustrated / Service-Impacted
+C12184,3,At-Risk Dormant
+C12185,4,Frustrated / Service-Impacted
+C12186,0,Stable / Monitor
+C12187,4,Frustrated / Service-Impacted
+C12188,3,At-Risk Dormant
+C12189,4,Frustrated / Service-Impacted
+C12190,0,Stable / Monitor
+C12191,0,Stable / Monitor
+C12192,4,Frustrated / Service-Impacted
+C12193,0,Stable / Monitor
+C12194,1,Steady Low-Engagement
+C12195,3,At-Risk Dormant
+C12196,1,Steady Low-Engagement
+C12197,4,Frustrated / Service-Impacted
+C12198,2,Loyal High-Value
+C12199,4,Frustrated / Service-Impacted
+C12200,3,At-Risk Dormant
+C12201,0,Stable / Monitor
+C12202,4,Frustrated / Service-Impacted
+C12203,0,Stable / Monitor
+C12204,3,At-Risk Dormant
+C12205,1,Steady Low-Engagement
+C12206,1,Steady Low-Engagement
+C12207,1,Steady Low-Engagement
+C12208,2,Loyal High-Value
+C12209,4,Frustrated / Service-Impacted
+C12210,2,Loyal High-Value
+C12211,2,Loyal High-Value
+C12212,3,At-Risk Dormant
+C12213,3,At-Risk Dormant
+C12214,2,Loyal High-Value
+C12215,2,Loyal High-Value
+C12216,0,Stable / Monitor
+C12217,0,Stable / Monitor
+C12218,2,Loyal High-Value
+C12219,3,At-Risk Dormant
+C12220,3,At-Risk Dormant
+C12221,2,Loyal High-Value
+C12222,2,Loyal High-Value
+C12223,1,Steady Low-Engagement
+C12224,1,Steady Low-Engagement
+C12225,2,Loyal High-Value
+C12226,0,Stable / Monitor
+C12227,4,Frustrated / Service-Impacted
+C12228,4,Frustrated / Service-Impacted
+C12229,2,Loyal High-Value
+C12230,2,Loyal High-Value
+C12231,0,Stable / Monitor
+C12232,0,Stable / Monitor
+C12233,0,Stable / Monitor
+C12234,0,Stable / Monitor
+C12235,3,At-Risk Dormant
+C12236,0,Stable / Monitor
+C12237,2,Loyal High-Value
+C12238,4,Frustrated / Service-Impacted
+C12239,0,Stable / Monitor
+C12240,1,Steady Low-Engagement
+C12241,2,Loyal High-Value
+C12242,3,At-Risk Dormant
+C12243,2,Loyal High-Value
+C12244,4,Frustrated / Service-Impacted
+C12245,0,Stable / Monitor
+C12246,0,Stable / Monitor
+C12247,2,Loyal High-Value
+C12248,2,Loyal High-Value
+C12249,0,Stable / Monitor
+C12250,1,Steady Low-Engagement
+C12251,2,Loyal High-Value
+C12252,0,Stable / Monitor
+C12253,3,At-Risk Dormant
+C12254,0,Stable / Monitor
+C12255,3,At-Risk Dormant
+C12256,1,Steady Low-Engagement
+C12257,2,Loyal High-Value
+C12258,2,Loyal High-Value
+C12259,0,Stable / Monitor
+C12260,3,At-Risk Dormant
+C12261,3,At-Risk Dormant
+C12262,2,Loyal High-Value
+C12263,2,Loyal High-Value
+C12264,3,At-Risk Dormant
+C12265,0,Stable / Monitor
+C12266,3,At-Risk Dormant
+C12267,4,Frustrated / Service-Impacted
+C12268,3,At-Risk Dormant
+C12269,4,Frustrated / Service-Impacted
+C12270,3,At-Risk Dormant
+C12271,2,Loyal High-Value
+C12272,0,Stable / Monitor
+C12273,0,Stable / Monitor
+C12274,1,Steady Low-Engagement
+C12275,2,Loyal High-Value
+C12276,2,Loyal High-Value
+C12277,3,At-Risk Dormant
+C12278,2,Loyal High-Value
+C12279,3,At-Risk Dormant
+C12280,1,Steady Low-Engagement
+C12281,1,Steady Low-Engagement
+C12282,3,At-Risk Dormant
+C12283,0,Stable / Monitor
+C12284,0,Stable / Monitor
+C12285,0,Stable / Monitor
+C12286,2,Loyal High-Value
+C12287,3,At-Risk Dormant
+C12288,2,Loyal High-Value
+C12289,0,Stable / Monitor
+C12290,1,Steady Low-Engagement
+C12291,4,Frustrated / Service-Impacted
+C12292,3,At-Risk Dormant
+C12293,0,Stable / Monitor
+C12294,1,Steady Low-Engagement
+C12295,3,At-Risk Dormant
+C12296,3,At-Risk Dormant
+C12297,2,Loyal High-Value
+C12298,3,At-Risk Dormant
+C12299,2,Loyal High-Value
+C12300,1,Steady Low-Engagement
+C12301,3,At-Risk Dormant
+C12302,0,Stable / Monitor
+C12303,0,Stable / Monitor
+C12304,2,Loyal High-Value
+C12305,4,Frustrated / Service-Impacted
+C12306,3,At-Risk Dormant
+C12307,2,Loyal High-Value
+C12308,4,Frustrated / Service-Impacted
+C12309,4,Frustrated / Service-Impacted
+C12310,2,Loyal High-Value
+C12311,0,Stable / Monitor
+C12312,3,At-Risk Dormant
+C12313,2,Loyal High-Value
+C12314,0,Stable / Monitor
+C12315,3,At-Risk Dormant
+C12316,4,Frustrated / Service-Impacted
+C12317,1,Steady Low-Engagement
+C12318,0,Stable / Monitor
+C12319,3,At-Risk Dormant
+C12320,1,Steady Low-Engagement
+C12321,3,At-Risk Dormant
+C12322,3,At-Risk Dormant
+C12323,0,Stable / Monitor
+C12324,2,Loyal High-Value
+C12325,0,Stable / Monitor
+C12326,4,Frustrated / Service-Impacted
+C12327,2,Loyal High-Value
+C12328,3,At-Risk Dormant
+C12329,3,At-Risk Dormant
+C12330,4,Frustrated / Service-Impacted
+C12331,3,At-Risk Dormant
+C12332,1,Steady Low-Engagement
+C12333,3,At-Risk Dormant
+C12334,3,At-Risk Dormant
+C12335,4,Frustrated / Service-Impacted
+C12336,3,At-Risk Dormant
+C12337,3,At-Risk Dormant
+C12338,3,At-Risk Dormant
+C12339,0,Stable / Monitor
+C12340,3,At-Risk Dormant
+C12341,0,Stable / Monitor
+C12342,2,Loyal High-Value
+C12343,3,At-Risk Dormant
+C12344,0,Stable / Monitor
+C12345,0,Stable / Monitor
+C12346,0,Stable / Monitor
+C12347,3,At-Risk Dormant
+C12348,1,Steady Low-Engagement
+C12349,1,Steady Low-Engagement
+C12350,0,Stable / Monitor
+C12351,2,Loyal High-Value
+C12352,0,Stable / Monitor
+C12353,2,Loyal High-Value
+C12354,3,At-Risk Dormant
+C12355,4,Frustrated / Service-Impacted
+C12356,1,Steady Low-Engagement
+C12357,3,At-Risk Dormant
+C12358,3,At-Risk Dormant
+C12359,0,Stable / Monitor
+C12360,1,Steady Low-Engagement
+C12361,3,At-Risk Dormant
+C12362,3,At-Risk Dormant
+C12363,4,Frustrated / Service-Impacted
+C12364,3,At-Risk Dormant
+C12365,1,Steady Low-Engagement
+C12366,0,Stable / Monitor
+C12367,0,Stable / Monitor
+C12368,3,At-Risk Dormant
+C12369,0,Stable / Monitor
+C12370,1,Steady Low-Engagement
+C12371,0,Stable / Monitor
+C12372,0,Stable / Monitor
+C12373,0,Stable / Monitor
+C12374,2,Loyal High-Value
+C12375,0,Stable / Monitor
+C12376,0,Stable / Monitor
+C12377,3,At-Risk Dormant
+C12378,4,Frustrated / Service-Impacted
+C12379,2,Loyal High-Value
+C12380,0,Stable / Monitor
+C12381,1,Steady Low-Engagement
+C12382,3,At-Risk Dormant
+C12383,2,Loyal High-Value
+C12384,3,At-Risk Dormant
+C12385,0,Stable / Monitor
+C12386,2,Loyal High-Value
+C12387,1,Steady Low-Engagement
+C12388,1,Steady Low-Engagement
+C12389,4,Frustrated / Service-Impacted
+C12390,2,Loyal High-Value
+C12391,1,Steady Low-Engagement
+C12392,4,Frustrated / Service-Impacted
+C12393,0,Stable / Monitor
+C12394,1,Steady Low-Engagement
+C12395,3,At-Risk Dormant
+C12396,3,At-Risk Dormant
+C12397,2,Loyal High-Value
+C12398,4,Frustrated / Service-Impacted
+C12399,0,Stable / Monitor
+C12400,2,Loyal High-Value
+C12401,0,Stable / Monitor
+C12402,3,At-Risk Dormant
+C12403,3,At-Risk Dormant
+C12404,2,Loyal High-Value
+C12405,4,Frustrated / Service-Impacted
+C12406,0,Stable / Monitor
+C12407,3,At-Risk Dormant
+C12408,0,Stable / Monitor
+C12409,2,Loyal High-Value
+C12410,1,Steady Low-Engagement
+C12411,1,Steady Low-Engagement
+C12412,3,At-Risk Dormant
+C12413,3,At-Risk Dormant
+C12414,0,Stable / Monitor
+C12415,3,At-Risk Dormant
+C12416,4,Frustrated / Service-Impacted
+C12417,3,At-Risk Dormant
+C12418,0,Stable / Monitor
+C12419,2,Loyal High-Value
+C12420,3,At-Risk Dormant
+C12421,0,Stable / Monitor
+C12422,1,Steady Low-Engagement
+C12423,3,At-Risk Dormant
+C12424,0,Stable / Monitor
+C12425,0,Stable / Monitor
+C12426,4,Frustrated / Service-Impacted
+C12427,0,Stable / Monitor
+C12428,3,At-Risk Dormant
+C12429,1,Steady Low-Engagement
+C12430,2,Loyal High-Value
+C12431,0,Stable / Monitor
+C12432,2,Loyal High-Value
+C12433,1,Steady Low-Engagement
+C12434,3,At-Risk Dormant
+C12435,2,Loyal High-Value
+C12436,4,Frustrated / Service-Impacted
+C12437,3,At-Risk Dormant
+C12438,4,Frustrated / Service-Impacted
+C12439,3,At-Risk Dormant
+C12440,4,Frustrated / Service-Impacted
+C12441,4,Frustrated / Service-Impacted
+C12442,1,Steady Low-Engagement
+C12443,0,Stable / Monitor
+C12444,3,At-Risk Dormant
+C12445,4,Frustrated / Service-Impacted
+C12446,1,Steady Low-Engagement
+C12447,2,Loyal High-Value
+C12448,1,Steady Low-Engagement
+C12449,2,Loyal High-Value
+C12450,0,Stable / Monitor
+C12451,2,Loyal High-Value
+C12452,3,At-Risk Dormant
+C12453,3,At-Risk Dormant
+C12454,3,At-Risk Dormant
+C12455,4,Frustrated / Service-Impacted
+C12456,1,Steady Low-Engagement
+C12457,0,Stable / Monitor
+C12458,0,Stable / Monitor
+C12459,3,At-Risk Dormant
+C12460,2,Loyal High-Value
+C12461,2,Loyal High-Value
+C12462,3,At-Risk Dormant
+C12463,1,Steady Low-Engagement
+C12464,0,Stable / Monitor
+C12465,4,Frustrated / Service-Impacted
+C12466,3,At-Risk Dormant
+C12467,3,At-Risk Dormant
+C12468,0,Stable / Monitor
+C12469,1,Steady Low-Engagement
+C12470,3,At-Risk Dormant
+C12471,3,At-Risk Dormant
+C12472,1,Steady Low-Engagement
+C12473,2,Loyal High-Value
+C12474,1,Steady Low-Engagement
+C12475,0,Stable / Monitor
+C12476,0,Stable / Monitor
+C12477,1,Steady Low-Engagement
+C12478,1,Steady Low-Engagement
+C12479,0,Stable / Monitor
+C12480,3,At-Risk Dormant
+C12481,4,Frustrated / Service-Impacted
+C12482,1,Steady Low-Engagement
+C12483,0,Stable / Monitor
+C12484,0,Stable / Monitor
+C12485,0,Stable / Monitor
+C12486,4,Frustrated / Service-Impacted
+C12487,4,Frustrated / Service-Impacted
+C12488,1,Steady Low-Engagement
+C12489,0,Stable / Monitor
+C12490,3,At-Risk Dormant
+C12491,0,Stable / Monitor
+C12492,0,Stable / Monitor
+C12493,1,Steady Low-Engagement
+C12494,3,At-Risk Dormant
+C12495,4,Frustrated / Service-Impacted
+C12496,4,Frustrated / Service-Impacted
+C12497,4,Frustrated / Service-Impacted
+C12498,2,Loyal High-Value
+C12499,0,Stable / Monitor
+C12500,1,Steady Low-Engagement
+C12501,2,Loyal High-Value
+C12502,3,At-Risk Dormant
+C12503,0,Stable / Monitor
+C12504,3,At-Risk Dormant
+C12505,1,Steady Low-Engagement
+C12506,2,Loyal High-Value
+C12507,2,Loyal High-Value
+C12508,3,At-Risk Dormant
+C12509,3,At-Risk Dormant
+C12510,1,Steady Low-Engagement
+C12511,1,Steady Low-Engagement
+C12512,1,Steady Low-Engagement
+C12513,2,Loyal High-Value
+C12514,3,At-Risk Dormant
+C12515,3,At-Risk Dormant
+C12516,3,At-Risk Dormant
+C12517,0,Stable / Monitor
+C12518,4,Frustrated / Service-Impacted
+C12519,4,Frustrated / Service-Impacted
+C12520,0,Stable / Monitor
+C12521,3,At-Risk Dormant
+C12522,1,Steady Low-Engagement
+C12523,0,Stable / Monitor
+C12524,0,Stable / Monitor
+C12525,0,Stable / Monitor
+C12526,2,Loyal High-Value
+C12527,0,Stable / Monitor
+C12528,0,Stable / Monitor
+C12529,4,Frustrated / Service-Impacted
+C12530,0,Stable / Monitor
+C12531,4,Frustrated / Service-Impacted
+C12532,3,At-Risk Dormant
+C12533,2,Loyal High-Value
+C12534,1,Steady Low-Engagement
+C12535,2,Loyal High-Value
+C12536,2,Loyal High-Value
+C12537,3,At-Risk Dormant
+C12538,2,Loyal High-Value
+C12539,3,At-Risk Dormant
+C12540,1,Steady Low-Engagement
+C12541,1,Steady Low-Engagement
+C12542,2,Loyal High-Value
+C12543,2,Loyal High-Value
+C12544,1,Steady Low-Engagement
+C12545,0,Stable / Monitor
+C12546,2,Loyal High-Value
+C12547,2,Loyal High-Value
+C12548,2,Loyal High-Value
+C12549,1,Steady Low-Engagement
+C12550,0,Stable / Monitor
+C12551,0,Stable / Monitor
+C12552,4,Frustrated / Service-Impacted
+C12553,3,At-Risk Dormant
+C12554,1,Steady Low-Engagement
+C12555,1,Steady Low-Engagement
+C12556,2,Loyal High-Value
+C12557,0,Stable / Monitor
+C12558,0,Stable / Monitor
+C12559,3,At-Risk Dormant
+C12560,3,At-Risk Dormant
+C12561,1,Steady Low-Engagement
+C12562,3,At-Risk Dormant
+C12563,3,At-Risk Dormant
+C12564,3,At-Risk Dormant
+C12565,0,Stable / Monitor
+C12566,4,Frustrated / Service-Impacted
+C12567,0,Stable / Monitor
+C12568,2,Loyal High-Value
+C12569,0,Stable / Monitor
+C12570,3,At-Risk Dormant
+C12571,1,Steady Low-Engagement
+C12572,0,Stable / Monitor
+C12573,0,Stable / Monitor
+C12574,3,At-Risk Dormant
+C12575,1,Steady Low-Engagement
+C12576,4,Frustrated / Service-Impacted
+C12577,0,Stable / Monitor
+C12578,3,At-Risk Dormant
+C12579,4,Frustrated / Service-Impacted
+C12580,0,Stable / Monitor
+C12581,1,Steady Low-Engagement
+C12582,2,Loyal High-Value
+C12583,0,Stable / Monitor
+C12584,0,Stable / Monitor
+C12585,0,Stable / Monitor
+C12586,4,Frustrated / Service-Impacted
+C12587,2,Loyal High-Value
+C12588,1,Steady Low-Engagement
+C12589,1,Steady Low-Engagement
+C12590,0,Stable / Monitor
+C12591,2,Loyal High-Value
+C12592,2,Loyal High-Value
+C12593,0,Stable / Monitor
+C12594,2,Loyal High-Value
+C12595,3,At-Risk Dormant
+C12596,3,At-Risk Dormant
+C12597,1,Steady Low-Engagement
+C12598,0,Stable / Monitor
+C12599,0,Stable / Monitor
+C12600,1,Steady Low-Engagement
+C12601,4,Frustrated / Service-Impacted
+C12602,1,Steady Low-Engagement
+C12603,1,Steady Low-Engagement
+C12604,2,Loyal High-Value
+C12605,1,Steady Low-Engagement
+C12606,2,Loyal High-Value
+C12607,0,Stable / Monitor
+C12608,3,At-Risk Dormant
+C12609,1,Steady Low-Engagement
+C12610,1,Steady Low-Engagement
+C12611,0,Stable / Monitor
+C12612,2,Loyal High-Value
+C12613,2,Loyal High-Value
+C12614,1,Steady Low-Engagement
+C12615,3,At-Risk Dormant
+C12616,4,Frustrated / Service-Impacted
+C12617,0,Stable / Monitor
+C12618,1,Steady Low-Engagement
+C12619,3,At-Risk Dormant
+C12620,2,Loyal High-Value
+C12621,4,Frustrated / Service-Impacted
+C12622,1,Steady Low-Engagement
+C12623,1,Steady Low-Engagement
+C12624,0,Stable / Monitor
+C12625,3,At-Risk Dormant
+C12626,3,At-Risk Dormant
+C12627,0,Stable / Monitor
+C12628,1,Steady Low-Engagement
+C12629,0,Stable / Monitor
+C12630,2,Loyal High-Value
+C12631,2,Loyal High-Value
+C12632,0,Stable / Monitor
+C12633,0,Stable / Monitor
+C12634,3,At-Risk Dormant
+C12635,2,Loyal High-Value
+C12636,1,Steady Low-Engagement
+C12637,1,Steady Low-Engagement
+C12638,2,Loyal High-Value
+C12639,3,At-Risk Dormant
+C12640,3,At-Risk Dormant
+C12641,2,Loyal High-Value
+C12642,1,Steady Low-Engagement
+C12643,4,Frustrated / Service-Impacted
+C12644,2,Loyal High-Value
+C12645,1,Steady Low-Engagement
+C12646,3,At-Risk Dormant
+C12647,4,Frustrated / Service-Impacted
+C12648,2,Loyal High-Value
+C12649,0,Stable / Monitor
+C12650,0,Stable / Monitor
+C12651,1,Steady Low-Engagement
+C12652,3,At-Risk Dormant
+C12653,2,Loyal High-Value
+C12654,1,Steady Low-Engagement
+C12655,3,At-Risk Dormant
+C12656,1,Steady Low-Engagement
+C12657,2,Loyal High-Value
+C12658,1,Steady Low-Engagement
+C12659,2,Loyal High-Value
+C12660,3,At-Risk Dormant
+C12661,4,Frustrated / Service-Impacted
+C12662,0,Stable / Monitor
+C12663,2,Loyal High-Value
+C12664,3,At-Risk Dormant
+C12665,3,At-Risk Dormant
+C12666,1,Steady Low-Engagement
+C12667,2,Loyal High-Value
+C12668,1,Steady Low-Engagement
+C12669,2,Loyal High-Value
+C12670,0,Stable / Monitor
+C12671,0,Stable / Monitor
+C12672,0,Stable / Monitor
+C12673,4,Frustrated / Service-Impacted
+C12674,3,At-Risk Dormant
+C12675,3,At-Risk Dormant
+C12676,3,At-Risk Dormant
+C12677,2,Loyal High-Value
+C12678,0,Stable / Monitor
+C12679,1,Steady Low-Engagement
+C12680,1,Steady Low-Engagement
+C12681,0,Stable / Monitor
+C12682,1,Steady Low-Engagement
+C12683,3,At-Risk Dormant
+C12684,2,Loyal High-Value
+C12685,4,Frustrated / Service-Impacted
+C12686,0,Stable / Monitor
+C12687,1,Steady Low-Engagement
+C12688,0,Stable / Monitor
+C12689,2,Loyal High-Value
+C12690,2,Loyal High-Value
+C12691,2,Loyal High-Value
+C12692,3,At-Risk Dormant
+C12693,3,At-Risk Dormant
+C12694,1,Steady Low-Engagement
+C12695,4,Frustrated / Service-Impacted
+C12696,1,Steady Low-Engagement
+C12697,0,Stable / Monitor
+C12698,2,Loyal High-Value
+C12699,4,Frustrated / Service-Impacted
+C12700,3,At-Risk Dormant
+C12701,1,Steady Low-Engagement
+C12702,2,Loyal High-Value
+C12703,1,Steady Low-Engagement
+C12704,0,Stable / Monitor
+C12705,1,Steady Low-Engagement
+C12706,0,Stable / Monitor
+C12707,0,Stable / Monitor
+C12708,1,Steady Low-Engagement
+C12709,1,Steady Low-Engagement
+C12710,3,At-Risk Dormant
+C12711,4,Frustrated / Service-Impacted
+C12712,2,Loyal High-Value
+C12713,3,At-Risk Dormant
+C12714,2,Loyal High-Value
+C12715,3,At-Risk Dormant
+C12716,3,At-Risk Dormant
+C12717,3,At-Risk Dormant
+C12718,3,At-Risk Dormant
+C12719,1,Steady Low-Engagement
+C12720,0,Stable / Monitor
+C12721,0,Stable / Monitor
+C12722,3,At-Risk Dormant
+C12723,3,At-Risk Dormant
+C12724,3,At-Risk Dormant
+C12725,3,At-Risk Dormant
+C12726,1,Steady Low-Engagement
+C12727,1,Steady Low-Engagement
+C12728,3,At-Risk Dormant
+C12729,1,Steady Low-Engagement
+C12730,2,Loyal High-Value
+C12731,1,Steady Low-Engagement
+C12732,3,At-Risk Dormant
+C12733,3,At-Risk Dormant
+C12734,1,Steady Low-Engagement
+C12735,2,Loyal High-Value
+C12736,0,Stable / Monitor
+C12737,1,Steady Low-Engagement
+C12738,1,Steady Low-Engagement
+C12739,0,Stable / Monitor
+C12740,0,Stable / Monitor
+C12741,0,Stable / Monitor
+C12742,1,Steady Low-Engagement
+C12743,1,Steady Low-Engagement
+C12744,4,Frustrated / Service-Impacted
+C12745,3,At-Risk Dormant
+C12746,3,At-Risk Dormant
+C12747,1,Steady Low-Engagement
+C12748,1,Steady Low-Engagement
+C12749,2,Loyal High-Value
+C12750,0,Stable / Monitor
+C12751,4,Frustrated / Service-Impacted
+C12752,1,Steady Low-Engagement
+C12753,3,At-Risk Dormant
+C12754,0,Stable / Monitor
+C12755,4,Frustrated / Service-Impacted
+C12756,2,Loyal High-Value
+C12757,1,Steady Low-Engagement
+C12758,2,Loyal High-Value
+C12759,0,Stable / Monitor
+C12760,0,Stable / Monitor
+C12761,0,Stable / Monitor
+C12762,0,Stable / Monitor
+C12763,0,Stable / Monitor
+C12764,0,Stable / Monitor
+C12765,0,Stable / Monitor
+C12766,2,Loyal High-Value
+C12767,0,Stable / Monitor
+C12768,3,At-Risk Dormant
+C12769,3,At-Risk Dormant
+C12770,3,At-Risk Dormant
+C12771,0,Stable / Monitor
+C12772,0,Stable / Monitor
+C12773,2,Loyal High-Value
+C12774,4,Frustrated / Service-Impacted
+C12775,4,Frustrated / Service-Impacted
+C12776,0,Stable / Monitor
+C12777,3,At-Risk Dormant
+C12778,2,Loyal High-Value
+C12779,4,Frustrated / Service-Impacted
+C12780,0,Stable / Monitor
+C12781,3,At-Risk Dormant
+C12782,0,Stable / Monitor
+C12783,0,Stable / Monitor
+C12784,0,Stable / Monitor
+C12785,1,Steady Low-Engagement
+C12786,4,Frustrated / Service-Impacted
+C12787,0,Stable / Monitor
+C12788,0,Stable / Monitor
+C12789,1,Steady Low-Engagement
+C12790,0,Stable / Monitor
+C12791,3,At-Risk Dormant
+C12792,0,Stable / Monitor
+C12793,2,Loyal High-Value
+C12794,3,At-Risk Dormant
+C12795,3,At-Risk Dormant
+C12796,3,At-Risk Dormant
+C12797,2,Loyal High-Value
+C12798,4,Frustrated / Service-Impacted
+C12799,1,Steady Low-Engagement
+C12800,0,Stable / Monitor
+C12801,1,Steady Low-Engagement
+C12802,0,Stable / Monitor
+C12803,1,Steady Low-Engagement
+C12804,3,At-Risk Dormant
+C12805,3,At-Risk Dormant
+C12806,2,Loyal High-Value
+C12807,4,Frustrated / Service-Impacted
+C12808,2,Loyal High-Value
+C12809,0,Stable / Monitor
+C12810,1,Steady Low-Engagement
+C12811,4,Frustrated / Service-Impacted
+C12812,3,At-Risk Dormant
+C12813,0,Stable / Monitor
+C12814,1,Steady Low-Engagement
+C12815,3,At-Risk Dormant
+C12816,3,At-Risk Dormant
+C12817,3,At-Risk Dormant
+C12818,0,Stable / Monitor
+C12819,0,Stable / Monitor
+C12820,2,Loyal High-Value
+C12821,3,At-Risk Dormant
+C12822,0,Stable / Monitor
+C12823,0,Stable / Monitor
+C12824,1,Steady Low-Engagement
+C12825,1,Steady Low-Engagement
+C12826,0,Stable / Monitor
+C12827,3,At-Risk Dormant
+C12828,4,Frustrated / Service-Impacted
+C12829,2,Loyal High-Value
+C12830,0,Stable / Monitor
+C12831,2,Loyal High-Value
+C12832,1,Steady Low-Engagement
+C12833,2,Loyal High-Value
+C12834,2,Loyal High-Value
+C12835,2,Loyal High-Value
+C12836,3,At-Risk Dormant
+C12837,1,Steady Low-Engagement
+C12838,1,Steady Low-Engagement
+C12839,3,At-Risk Dormant
+C12840,3,At-Risk Dormant
+C12841,3,At-Risk Dormant
+C12842,0,Stable / Monitor
+C12843,0,Stable / Monitor
+C12844,1,Steady Low-Engagement
+C12845,3,At-Risk Dormant
+C12846,0,Stable / Monitor
+C12847,3,At-Risk Dormant
+C12848,1,Steady Low-Engagement
+C12849,2,Loyal High-Value
+C12850,4,Frustrated / Service-Impacted
+C12851,1,Steady Low-Engagement
+C12852,1,Steady Low-Engagement
+C12853,4,Frustrated / Service-Impacted
+C12854,0,Stable / Monitor
+C12855,2,Loyal High-Value
+C12856,2,Loyal High-Value
+C12857,3,At-Risk Dormant
+C12858,0,Stable / Monitor
+C12859,2,Loyal High-Value
+C12860,3,At-Risk Dormant
+C12861,3,At-Risk Dormant
+C12862,0,Stable / Monitor
+C12863,2,Loyal High-Value
+C12864,3,At-Risk Dormant
+C12865,1,Steady Low-Engagement
+C12866,3,At-Risk Dormant
+C12867,2,Loyal High-Value
+C12868,1,Steady Low-Engagement
+C12869,0,Stable / Monitor
+C12870,3,At-Risk Dormant
+C12871,4,Frustrated / Service-Impacted
+C12872,3,At-Risk Dormant
+C12873,2,Loyal High-Value
+C12874,0,Stable / Monitor
+C12875,4,Frustrated / Service-Impacted
+C12876,3,At-Risk Dormant
+C12877,0,Stable / Monitor
+C12878,3,At-Risk Dormant
+C12879,0,Stable / Monitor
+C12880,3,At-Risk Dormant
+C12881,4,Frustrated / Service-Impacted
+C12882,2,Loyal High-Value
+C12883,2,Loyal High-Value
+C12884,3,At-Risk Dormant
+C12885,2,Loyal High-Value
+C12886,0,Stable / Monitor
+C12887,2,Loyal High-Value
+C12888,4,Frustrated / Service-Impacted
+C12889,3,At-Risk Dormant
+C12890,2,Loyal High-Value
+C12891,4,Frustrated / Service-Impacted
+C12892,4,Frustrated / Service-Impacted
+C12893,4,Frustrated / Service-Impacted
+C12894,0,Stable / Monitor
+C12895,1,Steady Low-Engagement
+C12896,1,Steady Low-Engagement
+C12897,1,Steady Low-Engagement
+C12898,2,Loyal High-Value
+C12899,0,Stable / Monitor
+C12900,1,Steady Low-Engagement
+C12901,0,Stable / Monitor
+C12902,3,At-Risk Dormant
+C12903,2,Loyal High-Value
+C12904,2,Loyal High-Value
+C12905,1,Steady Low-Engagement
+C12906,1,Steady Low-Engagement
+C12907,2,Loyal High-Value
+C12908,3,At-Risk Dormant
+C12909,2,Loyal High-Value
+C12910,1,Steady Low-Engagement
+C12911,2,Loyal High-Value
+C12912,3,At-Risk Dormant
+C12913,1,Steady Low-Engagement
+C12914,0,Stable / Monitor
+C12915,3,At-Risk Dormant
+C12916,2,Loyal High-Value
+C12917,2,Loyal High-Value
+C12918,3,At-Risk Dormant
+C12919,3,At-Risk Dormant
+C12920,4,Frustrated / Service-Impacted
+C12921,1,Steady Low-Engagement
+C12922,0,Stable / Monitor
+C12923,0,Stable / Monitor
+C12924,3,At-Risk Dormant
+C12925,0,Stable / Monitor
+C12926,3,At-Risk Dormant
+C12927,2,Loyal High-Value
+C12928,0,Stable / Monitor
+C12929,4,Frustrated / Service-Impacted
+C12930,1,Steady Low-Engagement
+C12931,3,At-Risk Dormant
+C12932,0,Stable / Monitor
+C12933,4,Frustrated / Service-Impacted
+C12934,3,At-Risk Dormant
+C12935,3,At-Risk Dormant
+C12936,0,Stable / Monitor
+C12937,0,Stable / Monitor
+C12938,0,Stable / Monitor
+C12939,1,Steady Low-Engagement
+C12940,3,At-Risk Dormant
+C12941,0,Stable / Monitor
+C12942,2,Loyal High-Value
+C12943,2,Loyal High-Value
+C12944,1,Steady Low-Engagement
+C12945,1,Steady Low-Engagement
+C12946,0,Stable / Monitor
+C12947,0,Stable / Monitor
+C12948,1,Steady Low-Engagement
+C12949,0,Stable / Monitor
+C12950,1,Steady Low-Engagement
+C12951,0,Stable / Monitor
+C12952,0,Stable / Monitor
+C12953,2,Loyal High-Value
+C12954,4,Frustrated / Service-Impacted
+C12955,2,Loyal High-Value
+C12956,1,Steady Low-Engagement
+C12957,0,Stable / Monitor
+C12958,1,Steady Low-Engagement
+C12959,3,At-Risk Dormant
+C12960,1,Steady Low-Engagement
+C12961,1,Steady Low-Engagement
+C12962,0,Stable / Monitor
+C12963,0,Stable / Monitor
+C12964,4,Frustrated / Service-Impacted
+C12965,1,Steady Low-Engagement
+C12966,0,Stable / Monitor
+C12967,0,Stable / Monitor
+C12968,1,Steady Low-Engagement
+C12969,1,Steady Low-Engagement
+C12970,3,At-Risk Dormant
+C12971,4,Frustrated / Service-Impacted
+C12972,2,Loyal High-Value
+C12973,0,Stable / Monitor
+C12974,1,Steady Low-Engagement
+C12975,2,Loyal High-Value
+C12976,3,At-Risk Dormant
+C12977,0,Stable / Monitor
+C12978,4,Frustrated / Service-Impacted
+C12979,3,At-Risk Dormant
+C12980,3,At-Risk Dormant
+C12981,3,At-Risk Dormant
+C12982,3,At-Risk Dormant
+C12983,1,Steady Low-Engagement
+C12984,0,Stable / Monitor
+C12985,2,Loyal High-Value
+C12986,0,Stable / Monitor
+C12987,3,At-Risk Dormant
+C12988,1,Steady Low-Engagement
+C12989,2,Loyal High-Value
+C12990,3,At-Risk Dormant
+C12991,2,Loyal High-Value
+C12992,4,Frustrated / Service-Impacted
+C12993,0,Stable / Monitor
+C12994,0,Stable / Monitor
+C12995,4,Frustrated / Service-Impacted
+C12996,1,Steady Low-Engagement
+C12997,3,At-Risk Dormant
+C12998,2,Loyal High-Value
+C12999,1,Steady Low-Engagement
+C13000,3,At-Risk Dormant
+C13001,3,At-Risk Dormant
+C13002,2,Loyal High-Value
+C13003,0,Stable / Monitor
+C13004,1,Steady Low-Engagement
+C13005,4,Frustrated / Service-Impacted
+C13006,1,Steady Low-Engagement
+C13007,0,Stable / Monitor
+C13008,2,Loyal High-Value
+C13009,3,At-Risk Dormant
+C13010,2,Loyal High-Value
+C13011,1,Steady Low-Engagement
+C13012,2,Loyal High-Value
+C13013,0,Stable / Monitor
+C13014,1,Steady Low-Engagement
+C13015,2,Loyal High-Value
+C13016,1,Steady Low-Engagement
+C13017,3,At-Risk Dormant
+C13018,0,Stable / Monitor
+C13019,3,At-Risk Dormant
+C13020,0,Stable / Monitor
+C13021,3,At-Risk Dormant
+C13022,3,At-Risk Dormant
+C13023,0,Stable / Monitor
+C13024,0,Stable / Monitor
+C13025,3,At-Risk Dormant
+C13026,3,At-Risk Dormant
+C13027,3,At-Risk Dormant
+C13028,1,Steady Low-Engagement
+C13029,4,Frustrated / Service-Impacted
+C13030,3,At-Risk Dormant
+C13031,1,Steady Low-Engagement
+C13032,2,Loyal High-Value
+C13033,1,Steady Low-Engagement
+C13034,3,At-Risk Dormant
+C13035,4,Frustrated / Service-Impacted
+C13036,3,At-Risk Dormant
+C13037,1,Steady Low-Engagement
+C13038,0,Stable / Monitor
+C13039,0,Stable / Monitor
+C13040,4,Frustrated / Service-Impacted
+C13041,2,Loyal High-Value
+C13042,1,Steady Low-Engagement
+C13043,4,Frustrated / Service-Impacted
+C13044,0,Stable / Monitor
+C13045,0,Stable / Monitor
+C13046,3,At-Risk Dormant
+C13047,0,Stable / Monitor
+C13048,3,At-Risk Dormant
+C13049,1,Steady Low-Engagement
+C13050,1,Steady Low-Engagement
+C13051,1,Steady Low-Engagement
+C13052,3,At-Risk Dormant
+C13053,0,Stable / Monitor
+C13054,3,At-Risk Dormant
+C13055,3,At-Risk Dormant
+C13056,3,At-Risk Dormant
+C13057,0,Stable / Monitor
+C13058,3,At-Risk Dormant
+C13059,1,Steady Low-Engagement
+C13060,3,At-Risk Dormant
+C13061,0,Stable / Monitor
+C13062,1,Steady Low-Engagement
+C13063,0,Stable / Monitor
+C13064,3,At-Risk Dormant
+C13065,0,Stable / Monitor
+C13066,2,Loyal High-Value
+C13067,0,Stable / Monitor
+C13068,1,Steady Low-Engagement
+C13069,0,Stable / Monitor
+C13070,0,Stable / Monitor
+C13071,1,Steady Low-Engagement
+C13072,2,Loyal High-Value
+C13073,0,Stable / Monitor
+C13074,2,Loyal High-Value
+C13075,4,Frustrated / Service-Impacted
+C13076,0,Stable / Monitor
+C13077,1,Steady Low-Engagement
+C13078,4,Frustrated / Service-Impacted
+C13079,3,At-Risk Dormant
+C13080,4,Frustrated / Service-Impacted
+C13081,0,Stable / Monitor
+C13082,3,At-Risk Dormant
+C13083,1,Steady Low-Engagement
+C13084,0,Stable / Monitor
+C13085,0,Stable / Monitor
+C13086,2,Loyal High-Value
+C13087,3,At-Risk Dormant
+C13088,0,Stable / Monitor
+C13089,2,Loyal High-Value
+C13090,4,Frustrated / Service-Impacted
+C13091,0,Stable / Monitor
+C13092,2,Loyal High-Value
+C13093,1,Steady Low-Engagement
+C13094,2,Loyal High-Value
+C13095,0,Stable / Monitor
+C13096,3,At-Risk Dormant
+C13097,1,Steady Low-Engagement
+C13098,0,Stable / Monitor
+C13099,3,At-Risk Dormant
+C13100,3,At-Risk Dormant
+C13101,3,At-Risk Dormant
+C13102,4,Frustrated / Service-Impacted
+C13103,2,Loyal High-Value
+C13104,0,Stable / Monitor
+C13105,0,Stable / Monitor
+C13106,3,At-Risk Dormant
+C13107,1,Steady Low-Engagement
+C13108,2,Loyal High-Value
+C13109,3,At-Risk Dormant
+C13110,0,Stable / Monitor
+C13111,0,Stable / Monitor
+C13112,2,Loyal High-Value
+C13113,3,At-Risk Dormant
+C13114,3,At-Risk Dormant
+C13115,2,Loyal High-Value
+C13116,3,At-Risk Dormant
+C13117,3,At-Risk Dormant
+C13118,2,Loyal High-Value
+C13119,1,Steady Low-Engagement
+C13120,3,At-Risk Dormant
+C13121,1,Steady Low-Engagement
+C13122,4,Frustrated / Service-Impacted
+C13123,0,Stable / Monitor
+C13124,2,Loyal High-Value
+C13125,4,Frustrated / Service-Impacted
+C13126,3,At-Risk Dormant
+C13127,1,Steady Low-Engagement
+C13128,0,Stable / Monitor
+C13129,0,Stable / Monitor
+C13130,0,Stable / Monitor
+C13131,3,At-Risk Dormant
+C13132,0,Stable / Monitor
+C13133,1,Steady Low-Engagement
+C13134,0,Stable / Monitor
+C13135,1,Steady Low-Engagement
+C13136,1,Steady Low-Engagement
+C13137,3,At-Risk Dormant
+C13138,0,Stable / Monitor
+C13139,1,Steady Low-Engagement
+C13140,0,Stable / Monitor
+C13141,2,Loyal High-Value
+C13142,1,Steady Low-Engagement
+C13143,0,Stable / Monitor
+C13144,1,Steady Low-Engagement
+C13145,4,Frustrated / Service-Impacted
+C13146,3,At-Risk Dormant
+C13147,2,Loyal High-Value
+C13148,3,At-Risk Dormant
+C13149,0,Stable / Monitor
+C13150,0,Stable / Monitor
+C13151,0,Stable / Monitor
+C13152,4,Frustrated / Service-Impacted
+C13153,4,Frustrated / Service-Impacted
+C13154,1,Steady Low-Engagement
+C13155,0,Stable / Monitor
+C13156,0,Stable / Monitor
+C13157,2,Loyal High-Value
+C13158,0,Stable / Monitor
+C13159,3,At-Risk Dormant
+C13160,0,Stable / Monitor
+C13161,0,Stable / Monitor
+C13162,4,Frustrated / Service-Impacted
+C13163,1,Steady Low-Engagement
+C13164,2,Loyal High-Value
+C13165,2,Loyal High-Value
+C13166,0,Stable / Monitor
+C13167,3,At-Risk Dormant
+C13168,1,Steady Low-Engagement
+C13169,1,Steady Low-Engagement
+C13170,0,Stable / Monitor
+C13171,0,Stable / Monitor
+C13172,0,Stable / Monitor
+C13173,3,At-Risk Dormant
+C13174,2,Loyal High-Value
+C13175,4,Frustrated / Service-Impacted
+C13176,4,Frustrated / Service-Impacted
+C13177,2,Loyal High-Value
+C13178,4,Frustrated / Service-Impacted
+C13179,1,Steady Low-Engagement
+C13180,0,Stable / Monitor
+C13181,0,Stable / Monitor
+C13182,3,At-Risk Dormant
+C13183,1,Steady Low-Engagement
+C13184,3,At-Risk Dormant
+C13185,0,Stable / Monitor
+C13186,0,Stable / Monitor
+C13187,4,Frustrated / Service-Impacted
+C13188,2,Loyal High-Value
+C13189,1,Steady Low-Engagement
+C13190,2,Loyal High-Value
+C13191,4,Frustrated / Service-Impacted
+C13192,2,Loyal High-Value
+C13193,3,At-Risk Dormant
+C13194,0,Stable / Monitor
+C13195,4,Frustrated / Service-Impacted
+C13196,0,Stable / Monitor
+C13197,3,At-Risk Dormant
+C13198,2,Loyal High-Value
+C13199,0,Stable / Monitor
+C13200,3,At-Risk Dormant
+C13201,0,Stable / Monitor
+C13202,3,At-Risk Dormant
+C13203,2,Loyal High-Value
+C13204,4,Frustrated / Service-Impacted
+C13205,0,Stable / Monitor
+C13206,2,Loyal High-Value
+C13207,0,Stable / Monitor
+C13208,3,At-Risk Dormant
+C13209,1,Steady Low-Engagement
+C13210,3,At-Risk Dormant
+C13211,2,Loyal High-Value
+C13212,4,Frustrated / Service-Impacted
+C13213,1,Steady Low-Engagement
+C13214,2,Loyal High-Value
+C13215,0,Stable / Monitor
+C13216,3,At-Risk Dormant
+C13217,3,At-Risk Dormant
+C13218,0,Stable / Monitor
+C13219,0,Stable / Monitor
+C13220,0,Stable / Monitor
+C13221,3,At-Risk Dormant
+C13222,1,Steady Low-Engagement
+C13223,4,Frustrated / Service-Impacted
+C13224,4,Frustrated / Service-Impacted
+C13225,1,Steady Low-Engagement
+C13226,0,Stable / Monitor
+C13227,2,Loyal High-Value
+C13228,2,Loyal High-Value
+C13229,2,Loyal High-Value
+C13230,0,Stable / Monitor
+C13231,0,Stable / Monitor
+C13232,4,Frustrated / Service-Impacted
+C13233,3,At-Risk Dormant
+C13234,1,Steady Low-Engagement
+C13235,0,Stable / Monitor
+C13236,1,Steady Low-Engagement
+C13237,1,Steady Low-Engagement
+C13238,1,Steady Low-Engagement
+C13239,1,Steady Low-Engagement
+C13240,3,At-Risk Dormant
+C13241,3,At-Risk Dormant
+C13242,4,Frustrated / Service-Impacted
+C13243,1,Steady Low-Engagement
+C13244,2,Loyal High-Value
+C13245,4,Frustrated / Service-Impacted
+C13246,2,Loyal High-Value
+C13247,0,Stable / Monitor
+C13248,0,Stable / Monitor
+C13249,0,Stable / Monitor
+C13250,0,Stable / Monitor
+C13251,2,Loyal High-Value
+C13252,0,Stable / Monitor
+C13253,1,Steady Low-Engagement
+C13254,3,At-Risk Dormant
+C13255,2,Loyal High-Value
+C13256,2,Loyal High-Value
+C13257,2,Loyal High-Value
+C13258,3,At-Risk Dormant
+C13259,1,Steady Low-Engagement
+C13260,0,Stable / Monitor
+C13261,2,Loyal High-Value
+C13262,3,At-Risk Dormant
+C13263,4,Frustrated / Service-Impacted
+C13264,0,Stable / Monitor
+C13265,4,Frustrated / Service-Impacted
+C13266,0,Stable / Monitor
+C13267,2,Loyal High-Value
+C13268,2,Loyal High-Value
+C13269,2,Loyal High-Value
+C13270,2,Loyal High-Value
+C13271,3,At-Risk Dormant
+C13272,2,Loyal High-Value
+C13273,0,Stable / Monitor
+C13274,0,Stable / Monitor
+C13275,3,At-Risk Dormant
+C13276,3,At-Risk Dormant
+C13277,1,Steady Low-Engagement
+C13278,4,Frustrated / Service-Impacted
+C13279,3,At-Risk Dormant
+C13280,4,Frustrated / Service-Impacted
+C13281,3,At-Risk Dormant
+C13282,2,Loyal High-Value
+C13283,2,Loyal High-Value
+C13284,1,Steady Low-Engagement
+C13285,1,Steady Low-Engagement
+C13286,4,Frustrated / Service-Impacted
+C13287,1,Steady Low-Engagement
+C13288,4,Frustrated / Service-Impacted
+C13289,1,Steady Low-Engagement
+C13290,0,Stable / Monitor
+C13291,0,Stable / Monitor
+C13292,2,Loyal High-Value
+C13293,0,Stable / Monitor
+C13294,4,Frustrated / Service-Impacted
+C13295,3,At-Risk Dormant
+C13296,1,Steady Low-Engagement
+C13297,1,Steady Low-Engagement
+C13298,3,At-Risk Dormant
+C13299,0,Stable / Monitor
+C13300,2,Loyal High-Value
+C13301,1,Steady Low-Engagement
+C13302,2,Loyal High-Value
+C13303,0,Stable / Monitor
+C13304,2,Loyal High-Value
+C13305,3,At-Risk Dormant
+C13306,3,At-Risk Dormant
+C13307,3,At-Risk Dormant
+C13308,2,Loyal High-Value
+C13309,2,Loyal High-Value
+C13310,3,At-Risk Dormant
+C13311,0,Stable / Monitor
+C13312,0,Stable / Monitor
+C13313,4,Frustrated / Service-Impacted
+C13314,4,Frustrated / Service-Impacted
+C13315,4,Frustrated / Service-Impacted
+C13316,3,At-Risk Dormant
+C13317,0,Stable / Monitor
+C13318,3,At-Risk Dormant
+C13319,3,At-Risk Dormant
+C13320,1,Steady Low-Engagement
+C13321,4,Frustrated / Service-Impacted
+C13322,3,At-Risk Dormant
+C13323,1,Steady Low-Engagement
+C13324,3,At-Risk Dormant
+C13325,1,Steady Low-Engagement
+C13326,1,Steady Low-Engagement
+C13327,1,Steady Low-Engagement
+C13328,3,At-Risk Dormant
+C13329,4,Frustrated / Service-Impacted
+C13330,1,Steady Low-Engagement
+C13331,3,At-Risk Dormant
+C13332,1,Steady Low-Engagement
+C13333,2,Loyal High-Value
+C13334,3,At-Risk Dormant
+C13335,2,Loyal High-Value
+C13336,1,Steady Low-Engagement
+C13337,1,Steady Low-Engagement
+C13338,0,Stable / Monitor
+C13339,0,Stable / Monitor
+C13340,3,At-Risk Dormant
+C13341,1,Steady Low-Engagement
+C13342,4,Frustrated / Service-Impacted
+C13343,2,Loyal High-Value
+C13344,2,Loyal High-Value
+C13345,3,At-Risk Dormant
+C13346,2,Loyal High-Value
+C13347,0,Stable / Monitor
+C13348,0,Stable / Monitor
+C13349,4,Frustrated / Service-Impacted
+C13350,1,Steady Low-Engagement
+C13351,3,At-Risk Dormant
+C13352,2,Loyal High-Value
+C13353,2,Loyal High-Value
+C13354,4,Frustrated / Service-Impacted
+C13355,0,Stable / Monitor
+C13356,3,At-Risk Dormant
+C13357,3,At-Risk Dormant
+C13358,4,Frustrated / Service-Impacted
+C13359,4,Frustrated / Service-Impacted
+C13360,3,At-Risk Dormant
+C13361,2,Loyal High-Value
+C13362,3,At-Risk Dormant
+C13363,2,Loyal High-Value
+C13364,0,Stable / Monitor
+C13365,1,Steady Low-Engagement
+C13366,0,Stable / Monitor
+C13367,3,At-Risk Dormant
+C13368,1,Steady Low-Engagement
+C13369,4,Frustrated / Service-Impacted
+C13370,3,At-Risk Dormant
+C13371,2,Loyal High-Value
+C13372,0,Stable / Monitor
+C13373,3,At-Risk Dormant
+C13374,0,Stable / Monitor
+C13375,1,Steady Low-Engagement
+C13376,3,At-Risk Dormant
+C13377,4,Frustrated / Service-Impacted
+C13378,2,Loyal High-Value
+C13379,2,Loyal High-Value
+C13380,3,At-Risk Dormant
+C13381,0,Stable / Monitor
+C13382,3,At-Risk Dormant
+C13383,3,At-Risk Dormant
+C13384,2,Loyal High-Value
+C13385,3,At-Risk Dormant
+C13386,1,Steady Low-Engagement
+C13387,2,Loyal High-Value
+C13388,1,Steady Low-Engagement
+C13389,0,Stable / Monitor
+C13390,3,At-Risk Dormant
+C13391,4,Frustrated / Service-Impacted
+C13392,0,Stable / Monitor
+C13393,4,Frustrated / Service-Impacted
+C13394,2,Loyal High-Value
+C13395,0,Stable / Monitor
+C13396,1,Steady Low-Engagement
+C13397,0,Stable / Monitor
+C13398,1,Steady Low-Engagement
+C13399,4,Frustrated / Service-Impacted
+C13400,3,At-Risk Dormant
+C13401,4,Frustrated / Service-Impacted
+C13402,2,Loyal High-Value
+C13403,1,Steady Low-Engagement
+C13404,3,At-Risk Dormant
+C13405,2,Loyal High-Value
+C13406,0,Stable / Monitor
+C13407,0,Stable / Monitor
+C13408,3,At-Risk Dormant
+C13409,0,Stable / Monitor
+C13410,3,At-Risk Dormant
+C13411,1,Steady Low-Engagement
+C13412,1,Steady Low-Engagement
+C13413,3,At-Risk Dormant
+C13414,3,At-Risk Dormant
+C13415,1,Steady Low-Engagement
+C13416,2,Loyal High-Value
+C13417,3,At-Risk Dormant
+C13418,2,Loyal High-Value
+C13419,0,Stable / Monitor
+C13420,1,Steady Low-Engagement
+C13421,1,Steady Low-Engagement
+C13422,1,Steady Low-Engagement
+C13423,0,Stable / Monitor
+C13424,3,At-Risk Dormant
+C13425,1,Steady Low-Engagement
+C13426,1,Steady Low-Engagement
+C13427,3,At-Risk Dormant
+C13428,0,Stable / Monitor
+C13429,3,At-Risk Dormant
+C13430,1,Steady Low-Engagement
+C13431,1,Steady Low-Engagement
+C13432,3,At-Risk Dormant
+C13433,3,At-Risk Dormant
+C13434,3,At-Risk Dormant
+C13435,1,Steady Low-Engagement
+C13436,1,Steady Low-Engagement
+C13437,4,Frustrated / Service-Impacted
+C13438,0,Stable / Monitor
+C13439,2,Loyal High-Value
+C13440,4,Frustrated / Service-Impacted
+C13441,1,Steady Low-Engagement
+C13442,0,Stable / Monitor
+C13443,0,Stable / Monitor
+C13444,4,Frustrated / Service-Impacted
+C13445,3,At-Risk Dormant
+C13446,0,Stable / Monitor
+C13447,3,At-Risk Dormant
+C13448,1,Steady Low-Engagement
+C13449,2,Loyal High-Value
+C13450,2,Loyal High-Value
+C13451,3,At-Risk Dormant
+C13452,3,At-Risk Dormant
+C13453,1,Steady Low-Engagement
+C13454,3,At-Risk Dormant
+C13455,1,Steady Low-Engagement
+C13456,3,At-Risk Dormant
+C13457,1,Steady Low-Engagement
+C13458,3,At-Risk Dormant
+C13459,1,Steady Low-Engagement
+C13460,0,Stable / Monitor
+C13461,0,Stable / Monitor
+C13462,2,Loyal High-Value
+C13463,2,Loyal High-Value
+C13464,0,Stable / Monitor
+C13465,2,Loyal High-Value
+C13466,3,At-Risk Dormant
+C13467,4,Frustrated / Service-Impacted
+C13468,3,At-Risk Dormant
+C13469,1,Steady Low-Engagement
+C13470,1,Steady Low-Engagement
+C13471,3,At-Risk Dormant
+C13472,1,Steady Low-Engagement
+C13473,3,At-Risk Dormant
+C13474,2,Loyal High-Value
+C13475,1,Steady Low-Engagement
+C13476,1,Steady Low-Engagement
+C13477,4,Frustrated / Service-Impacted
+C13478,1,Steady Low-Engagement
+C13479,3,At-Risk Dormant
+C13480,3,At-Risk Dormant
+C13481,2,Loyal High-Value
+C13482,4,Frustrated / Service-Impacted
+C13483,3,At-Risk Dormant
+C13484,4,Frustrated / Service-Impacted
+C13485,2,Loyal High-Value
+C13486,1,Steady Low-Engagement
+C13487,4,Frustrated / Service-Impacted
+C13488,4,Frustrated / Service-Impacted
+C13489,3,At-Risk Dormant
+C13490,0,Stable / Monitor
+C13491,0,Stable / Monitor
+C13492,1,Steady Low-Engagement
+C13493,3,At-Risk Dormant
+C13494,2,Loyal High-Value
+C13495,1,Steady Low-Engagement
+C13496,0,Stable / Monitor
+C13497,0,Stable / Monitor
+C13498,2,Loyal High-Value
+C13499,3,At-Risk Dormant
+C13500,2,Loyal High-Value
+C13501,1,Steady Low-Engagement
+C13502,4,Frustrated / Service-Impacted
+C13503,0,Stable / Monitor
+C13504,0,Stable / Monitor
+C13505,1,Steady Low-Engagement
+C13506,4,Frustrated / Service-Impacted
+C13507,1,Steady Low-Engagement
+C13508,1,Steady Low-Engagement
+C13509,2,Loyal High-Value
+C13510,2,Loyal High-Value
+C13511,1,Steady Low-Engagement
+C13512,3,At-Risk Dormant
+C13513,0,Stable / Monitor
+C13514,1,Steady Low-Engagement
+C13515,2,Loyal High-Value
+C13516,0,Stable / Monitor
+C13517,1,Steady Low-Engagement
+C13518,1,Steady Low-Engagement
+C13519,4,Frustrated / Service-Impacted
+C13520,0,Stable / Monitor
+C13521,4,Frustrated / Service-Impacted
+C13522,3,At-Risk Dormant
+C13523,1,Steady Low-Engagement
+C13524,2,Loyal High-Value
+C13525,0,Stable / Monitor
+C13526,3,At-Risk Dormant
+C13527,0,Stable / Monitor
+C13528,1,Steady Low-Engagement
+C13529,0,Stable / Monitor
+C13530,0,Stable / Monitor
+C13531,1,Steady Low-Engagement
+C13532,1,Steady Low-Engagement
+C13533,1,Steady Low-Engagement
+C13534,0,Stable / Monitor
+C13535,3,At-Risk Dormant
+C13536,1,Steady Low-Engagement
+C13537,2,Loyal High-Value
+C13538,3,At-Risk Dormant
+C13539,3,At-Risk Dormant
+C13540,4,Frustrated / Service-Impacted
+C13541,2,Loyal High-Value
+C13542,2,Loyal High-Value
+C13543,0,Stable / Monitor
+C13544,1,Steady Low-Engagement
+C13545,0,Stable / Monitor
+C13546,0,Stable / Monitor
+C13547,0,Stable / Monitor
+C13548,0,Stable / Monitor
+C13549,4,Frustrated / Service-Impacted
+C13550,0,Stable / Monitor
+C13551,1,Steady Low-Engagement
+C13552,3,At-Risk Dormant
+C13553,3,At-Risk Dormant
+C13554,1,Steady Low-Engagement
+C13555,1,Steady Low-Engagement
+C13556,3,At-Risk Dormant
+C13557,2,Loyal High-Value
+C13558,2,Loyal High-Value
+C13559,0,Stable / Monitor
+C13560,2,Loyal High-Value
+C13561,0,Stable / Monitor
+C13562,0,Stable / Monitor
+C13563,0,Stable / Monitor
+C13564,0,Stable / Monitor
+C13565,2,Loyal High-Value
+C13566,0,Stable / Monitor
+C13567,1,Steady Low-Engagement
+C13568,3,At-Risk Dormant
+C13569,1,Steady Low-Engagement
+C13570,0,Stable / Monitor
+C13571,0,Stable / Monitor
+C13572,1,Steady Low-Engagement
+C13573,1,Steady Low-Engagement
+C13574,3,At-Risk Dormant
+C13575,3,At-Risk Dormant
+C13576,1,Steady Low-Engagement
+C13577,1,Steady Low-Engagement
+C13578,0,Stable / Monitor
+C13579,2,Loyal High-Value
+C13580,2,Loyal High-Value
+C13581,1,Steady Low-Engagement
+C13582,2,Loyal High-Value
+C13583,1,Steady Low-Engagement
+C13584,3,At-Risk Dormant
+C13585,4,Frustrated / Service-Impacted
+C13586,2,Loyal High-Value
+C13587,4,Frustrated / Service-Impacted
+C13588,3,At-Risk Dormant
+C13589,1,Steady Low-Engagement
+C13590,3,At-Risk Dormant
+C13591,4,Frustrated / Service-Impacted
+C13592,3,At-Risk Dormant
+C13593,1,Steady Low-Engagement
+C13594,1,Steady Low-Engagement
+C13595,0,Stable / Monitor
+C13596,2,Loyal High-Value
+C13597,0,Stable / Monitor
+C13598,3,At-Risk Dormant
+C13599,1,Steady Low-Engagement
+C13600,3,At-Risk Dormant
+C13601,0,Stable / Monitor
+C13602,2,Loyal High-Value
+C13603,3,At-Risk Dormant
+C13604,3,At-Risk Dormant
+C13605,2,Loyal High-Value
+C13606,3,At-Risk Dormant
+C13607,0,Stable / Monitor
+C13608,2,Loyal High-Value
+C13609,3,At-Risk Dormant
+C13610,1,Steady Low-Engagement
+C13611,3,At-Risk Dormant
+C13612,2,Loyal High-Value
+C13613,1,Steady Low-Engagement
+C13614,0,Stable / Monitor
+C13615,4,Frustrated / Service-Impacted
+C13616,2,Loyal High-Value
+C13617,2,Loyal High-Value
+C13618,3,At-Risk Dormant
+C13619,3,At-Risk Dormant
+C13620,2,Loyal High-Value
+C13621,1,Steady Low-Engagement
+C13622,0,Stable / Monitor
+C13623,2,Loyal High-Value
+C13624,1,Steady Low-Engagement
+C13625,3,At-Risk Dormant
+C13626,0,Stable / Monitor
+C13627,3,At-Risk Dormant
+C13628,3,At-Risk Dormant
+C13629,0,Stable / Monitor
+C13630,0,Stable / Monitor
+C13631,0,Stable / Monitor
+C13632,3,At-Risk Dormant
+C13633,2,Loyal High-Value
+C13634,3,At-Risk Dormant
+C13635,1,Steady Low-Engagement
+C13636,2,Loyal High-Value
+C13637,4,Frustrated / Service-Impacted
+C13638,0,Stable / Monitor
+C13639,4,Frustrated / Service-Impacted
+C13640,1,Steady Low-Engagement
+C13641,0,Stable / Monitor
+C13642,3,At-Risk Dormant
+C13643,3,At-Risk Dormant
+C13644,0,Stable / Monitor
+C13645,1,Steady Low-Engagement
+C13646,1,Steady Low-Engagement
+C13647,3,At-Risk Dormant
+C13648,3,At-Risk Dormant
+C13649,3,At-Risk Dormant
+C13650,0,Stable / Monitor
+C13651,1,Steady Low-Engagement
+C13652,0,Stable / Monitor
+C13653,4,Frustrated / Service-Impacted
+C13654,2,Loyal High-Value
+C13655,1,Steady Low-Engagement
+C13656,3,At-Risk Dormant
+C13657,3,At-Risk Dormant
+C13658,3,At-Risk Dormant
+C13659,3,At-Risk Dormant
+C13660,3,At-Risk Dormant
+C13661,0,Stable / Monitor
+C13662,2,Loyal High-Value
+C13663,1,Steady Low-Engagement
+C13664,1,Steady Low-Engagement
+C13665,4,Frustrated / Service-Impacted
+C13666,3,At-Risk Dormant
+C13667,0,Stable / Monitor
+C13668,4,Frustrated / Service-Impacted
+C13669,1,Steady Low-Engagement
+C13670,3,At-Risk Dormant
+C13671,0,Stable / Monitor
+C13672,2,Loyal High-Value
+C13673,0,Stable / Monitor
+C13674,3,At-Risk Dormant
+C13675,2,Loyal High-Value
+C13676,1,Steady Low-Engagement
+C13677,1,Steady Low-Engagement
+C13678,1,Steady Low-Engagement
+C13679,1,Steady Low-Engagement
+C13680,0,Stable / Monitor
+C13681,3,At-Risk Dormant
+C13682,4,Frustrated / Service-Impacted
+C13683,4,Frustrated / Service-Impacted
+C13684,2,Loyal High-Value
+C13685,3,At-Risk Dormant
+C13686,3,At-Risk Dormant
+C13687,0,Stable / Monitor
+C13688,4,Frustrated / Service-Impacted
+C13689,3,At-Risk Dormant
+C13690,0,Stable / Monitor
+C13691,2,Loyal High-Value
+C13692,4,Frustrated / Service-Impacted
+C13693,4,Frustrated / Service-Impacted
+C13694,1,Steady Low-Engagement
+C13695,0,Stable / Monitor
+C13696,0,Stable / Monitor
+C13697,3,At-Risk Dormant
+C13698,4,Frustrated / Service-Impacted
+C13699,4,Frustrated / Service-Impacted
+C13700,0,Stable / Monitor
+C13701,1,Steady Low-Engagement
+C13702,4,Frustrated / Service-Impacted
+C13703,4,Frustrated / Service-Impacted
+C13704,2,Loyal High-Value
+C13705,0,Stable / Monitor
+C13706,3,At-Risk Dormant
+C13707,2,Loyal High-Value
+C13708,2,Loyal High-Value
+C13709,2,Loyal High-Value
+C13710,4,Frustrated / Service-Impacted
+C13711,3,At-Risk Dormant
+C13712,2,Loyal High-Value
+C13713,1,Steady Low-Engagement
+C13714,1,Steady Low-Engagement
+C13715,1,Steady Low-Engagement
+C13716,3,At-Risk Dormant
+C13717,0,Stable / Monitor
+C13718,3,At-Risk Dormant
+C13719,1,Steady Low-Engagement
+C13720,0,Stable / Monitor
+C13721,2,Loyal High-Value
+C13722,4,Frustrated / Service-Impacted
+C13723,2,Loyal High-Value
+C13724,3,At-Risk Dormant
+C13725,0,Stable / Monitor
+C13726,4,Frustrated / Service-Impacted
+C13727,4,Frustrated / Service-Impacted
+C13728,3,At-Risk Dormant
+C13729,1,Steady Low-Engagement
+C13730,1,Steady Low-Engagement
+C13731,3,At-Risk Dormant
+C13732,0,Stable / Monitor
+C13733,1,Steady Low-Engagement
+C13734,1,Steady Low-Engagement
+C13735,2,Loyal High-Value
+C13736,2,Loyal High-Value
+C13737,0,Stable / Monitor
+C13738,1,Steady Low-Engagement
+C13739,2,Loyal High-Value
+C13740,1,Steady Low-Engagement
+C13741,3,At-Risk Dormant
+C13742,4,Frustrated / Service-Impacted
+C13743,1,Steady Low-Engagement
+C13744,0,Stable / Monitor
+C13745,4,Frustrated / Service-Impacted
+C13746,2,Loyal High-Value
+C13747,0,Stable / Monitor
+C13748,1,Steady Low-Engagement
+C13749,0,Stable / Monitor
+C13750,3,At-Risk Dormant
+C13751,3,At-Risk Dormant
+C13752,3,At-Risk Dormant
+C13753,1,Steady Low-Engagement
+C13754,3,At-Risk Dormant
+C13755,3,At-Risk Dormant
+C13756,0,Stable / Monitor
+C13757,0,Stable / Monitor
+C13758,3,At-Risk Dormant
+C13759,0,Stable / Monitor
+C13760,1,Steady Low-Engagement
+C13761,2,Loyal High-Value
+C13762,1,Steady Low-Engagement
+C13763,0,Stable / Monitor
+C13764,0,Stable / Monitor
+C13765,1,Steady Low-Engagement
+C13766,2,Loyal High-Value
+C13767,3,At-Risk Dormant
+C13768,0,Stable / Monitor
+C13769,3,At-Risk Dormant
+C13770,2,Loyal High-Value
+C13771,3,At-Risk Dormant
+C13772,4,Frustrated / Service-Impacted
+C13773,2,Loyal High-Value
+C13774,2,Loyal High-Value
+C13775,4,Frustrated / Service-Impacted
+C13776,2,Loyal High-Value
+C13777,1,Steady Low-Engagement
+C13778,1,Steady Low-Engagement
+C13779,2,Loyal High-Value
+C13780,0,Stable / Monitor
+C13781,2,Loyal High-Value
+C13782,1,Steady Low-Engagement
+C13783,4,Frustrated / Service-Impacted
+C13784,2,Loyal High-Value
+C13785,0,Stable / Monitor
+C13786,1,Steady Low-Engagement
+C13787,2,Loyal High-Value
+C13788,0,Stable / Monitor
+C13789,0,Stable / Monitor
+C13790,1,Steady Low-Engagement
+C13791,4,Frustrated / Service-Impacted
+C13792,3,At-Risk Dormant
+C13793,3,At-Risk Dormant
+C13794,1,Steady Low-Engagement
+C13795,3,At-Risk Dormant
+C13796,2,Loyal High-Value
+C13797,3,At-Risk Dormant
+C13798,1,Steady Low-Engagement
+C13799,2,Loyal High-Value
+C13800,1,Steady Low-Engagement
+C13801,0,Stable / Monitor
+C13802,2,Loyal High-Value
+C13803,4,Frustrated / Service-Impacted
+C13804,2,Loyal High-Value
+C13805,4,Frustrated / Service-Impacted
+C13806,2,Loyal High-Value
+C13807,0,Stable / Monitor
+C13808,0,Stable / Monitor
+C13809,1,Steady Low-Engagement
+C13810,0,Stable / Monitor
+C13811,2,Loyal High-Value
+C13812,4,Frustrated / Service-Impacted
+C13813,0,Stable / Monitor
+C13814,3,At-Risk Dormant
+C13815,1,Steady Low-Engagement
+C13816,1,Steady Low-Engagement
+C13817,0,Stable / Monitor
+C13818,3,At-Risk Dormant
+C13819,3,At-Risk Dormant
+C13820,1,Steady Low-Engagement
+C13821,1,Steady Low-Engagement
+C13822,2,Loyal High-Value
+C13823,0,Stable / Monitor
+C13824,3,At-Risk Dormant
+C13825,4,Frustrated / Service-Impacted
+C13826,2,Loyal High-Value
+C13827,1,Steady Low-Engagement
+C13828,2,Loyal High-Value
+C13829,3,At-Risk Dormant
+C13830,0,Stable / Monitor
+C13831,4,Frustrated / Service-Impacted
+C13832,1,Steady Low-Engagement
+C13833,1,Steady Low-Engagement
+C13834,3,At-Risk Dormant
+C13835,2,Loyal High-Value
+C13836,0,Stable / Monitor
+C13837,1,Steady Low-Engagement
+C13838,0,Stable / Monitor
+C13839,0,Stable / Monitor
+C13840,2,Loyal High-Value
+C13841,3,At-Risk Dormant
+C13842,3,At-Risk Dormant
+C13843,1,Steady Low-Engagement
+C13844,3,At-Risk Dormant
+C13845,2,Loyal High-Value
+C13846,3,At-Risk Dormant
+C13847,4,Frustrated / Service-Impacted
+C13848,3,At-Risk Dormant
+C13849,3,At-Risk Dormant
+C13850,1,Steady Low-Engagement
+C13851,1,Steady Low-Engagement
+C13852,1,Steady Low-Engagement
+C13853,0,Stable / Monitor
+C13854,1,Steady Low-Engagement
+C13855,0,Stable / Monitor
+C13856,1,Steady Low-Engagement
+C13857,1,Steady Low-Engagement
+C13858,3,At-Risk Dormant
+C13859,3,At-Risk Dormant
+C13860,4,Frustrated / Service-Impacted
+C13861,2,Loyal High-Value
+C13862,1,Steady Low-Engagement
+C13863,2,Loyal High-Value
+C13864,1,Steady Low-Engagement
+C13865,4,Frustrated / Service-Impacted
+C13866,1,Steady Low-Engagement
+C13867,1,Steady Low-Engagement
+C13868,2,Loyal High-Value
+C13869,0,Stable / Monitor
+C13870,3,At-Risk Dormant
+C13871,3,At-Risk Dormant
+C13872,3,At-Risk Dormant
+C13873,0,Stable / Monitor
+C13874,0,Stable / Monitor
+C13875,1,Steady Low-Engagement
+C13876,0,Stable / Monitor
+C13877,4,Frustrated / Service-Impacted
+C13878,4,Frustrated / Service-Impacted
+C13879,3,At-Risk Dormant
+C13880,2,Loyal High-Value
+C13881,2,Loyal High-Value
+C13882,1,Steady Low-Engagement
+C13883,3,At-Risk Dormant
+C13884,0,Stable / Monitor
+C13885,3,At-Risk Dormant
+C13886,1,Steady Low-Engagement
+C13887,4,Frustrated / Service-Impacted
+C13888,0,Stable / Monitor
+C13889,0,Stable / Monitor
+C13890,1,Steady Low-Engagement
+C13891,3,At-Risk Dormant
+C13892,2,Loyal High-Value
+C13893,3,At-Risk Dormant
+C13894,1,Steady Low-Engagement
+C13895,2,Loyal High-Value
+C13896,0,Stable / Monitor
+C13897,4,Frustrated / Service-Impacted
+C13898,2,Loyal High-Value
+C13899,0,Stable / Monitor
+C13900,0,Stable / Monitor
+C13901,4,Frustrated / Service-Impacted
+C13902,0,Stable / Monitor
+C13903,4,Frustrated / Service-Impacted
+C13904,0,Stable / Monitor
+C13905,2,Loyal High-Value
+C13906,1,Steady Low-Engagement
+C13907,1,Steady Low-Engagement
+C13908,0,Stable / Monitor
+C13909,4,Frustrated / Service-Impacted
+C13910,3,At-Risk Dormant
+C13911,1,Steady Low-Engagement
+C13912,0,Stable / Monitor
+C13913,0,Stable / Monitor
+C13914,3,At-Risk Dormant
+C13915,3,At-Risk Dormant
+C13916,1,Steady Low-Engagement
+C13917,1,Steady Low-Engagement
+C13918,1,Steady Low-Engagement
+C13919,0,Stable / Monitor
+C13920,2,Loyal High-Value
+C13921,0,Stable / Monitor
+C13922,0,Stable / Monitor
+C13923,0,Stable / Monitor
+C13924,2,Loyal High-Value
+C13925,0,Stable / Monitor
+C13926,4,Frustrated / Service-Impacted
+C13927,1,Steady Low-Engagement
+C13928,0,Stable / Monitor
+C13929,0,Stable / Monitor
+C13930,4,Frustrated / Service-Impacted
+C13931,2,Loyal High-Value
+C13932,3,At-Risk Dormant
+C13933,0,Stable / Monitor
+C13934,0,Stable / Monitor
+C13935,0,Stable / Monitor
+C13936,3,At-Risk Dormant
+C13937,1,Steady Low-Engagement
+C13938,3,At-Risk Dormant
+C13939,4,Frustrated / Service-Impacted
+C13940,4,Frustrated / Service-Impacted
+C13941,0,Stable / Monitor
+C13942,0,Stable / Monitor
+C13943,2,Loyal High-Value
+C13944,2,Loyal High-Value
+C13945,2,Loyal High-Value
+C13946,1,Steady Low-Engagement
+C13947,2,Loyal High-Value
+C13948,4,Frustrated / Service-Impacted
+C13949,4,Frustrated / Service-Impacted
+C13950,2,Loyal High-Value
+C13951,3,At-Risk Dormant
+C13952,1,Steady Low-Engagement
+C13953,1,Steady Low-Engagement
+C13954,1,Steady Low-Engagement
+C13955,0,Stable / Monitor
+C13956,2,Loyal High-Value
+C13957,0,Stable / Monitor
+C13958,4,Frustrated / Service-Impacted
+C13959,3,At-Risk Dormant
+C13960,1,Steady Low-Engagement
+C13961,2,Loyal High-Value
+C13962,2,Loyal High-Value
+C13963,0,Stable / Monitor
+C13964,1,Steady Low-Engagement
+C13965,3,At-Risk Dormant
+C13966,0,Stable / Monitor
+C13967,4,Frustrated / Service-Impacted
+C13968,0,Stable / Monitor
+C13969,0,Stable / Monitor
+C13970,1,Steady Low-Engagement
+C13971,3,At-Risk Dormant
+C13972,4,Frustrated / Service-Impacted
+C13973,4,Frustrated / Service-Impacted
+C13974,4,Frustrated / Service-Impacted
+C13975,4,Frustrated / Service-Impacted
+C13976,1,Steady Low-Engagement
+C13977,0,Stable / Monitor
+C13978,2,Loyal High-Value
+C13979,3,At-Risk Dormant
+C13980,1,Steady Low-Engagement
+C13981,1,Steady Low-Engagement
+C13982,0,Stable / Monitor
+C13983,4,Frustrated / Service-Impacted
+C13984,0,Stable / Monitor
+C13985,3,At-Risk Dormant
+C13986,4,Frustrated / Service-Impacted
+C13987,4,Frustrated / Service-Impacted
+C13988,4,Frustrated / Service-Impacted
+C13989,0,Stable / Monitor
+C13990,3,At-Risk Dormant
+C13991,1,Steady Low-Engagement
+C13992,1,Steady Low-Engagement
+C13993,2,Loyal High-Value
+C13994,3,At-Risk Dormant
+C13995,3,At-Risk Dormant
+C13996,4,Frustrated / Service-Impacted
+C13997,1,Steady Low-Engagement
+C13998,0,Stable / Monitor
+C13999,1,Steady Low-Engagement
+C14000,3,At-Risk Dormant
+C14001,2,Loyal High-Value
+C14002,0,Stable / Monitor
+C14003,3,At-Risk Dormant
+C14004,3,At-Risk Dormant
+C14005,2,Loyal High-Value
+C14006,2,Loyal High-Value
+C14007,0,Stable / Monitor
+C14008,0,Stable / Monitor
+C14009,0,Stable / Monitor
+C14010,2,Loyal High-Value
+C14011,1,Steady Low-Engagement
+C14012,0,Stable / Monitor
+C14013,3,At-Risk Dormant
+C14014,2,Loyal High-Value
+C14015,4,Frustrated / Service-Impacted
+C14016,3,At-Risk Dormant
+C14017,1,Steady Low-Engagement
+C14018,1,Steady Low-Engagement
+C14019,2,Loyal High-Value
+C14020,4,Frustrated / Service-Impacted
+C14021,3,At-Risk Dormant
+C14022,2,Loyal High-Value
+C14023,4,Frustrated / Service-Impacted
+C14024,2,Loyal High-Value
+C14025,4,Frustrated / Service-Impacted
+C14026,4,Frustrated / Service-Impacted
+C14027,3,At-Risk Dormant
+C14028,3,At-Risk Dormant
+C14029,2,Loyal High-Value
+C14030,4,Frustrated / Service-Impacted
+C14031,3,At-Risk Dormant
+C14032,1,Steady Low-Engagement
+C14033,3,At-Risk Dormant
+C14034,2,Loyal High-Value
+C14035,0,Stable / Monitor
+C14036,1,Steady Low-Engagement
+C14037,3,At-Risk Dormant
+C14038,1,Steady Low-Engagement
+C14039,3,At-Risk Dormant
+C14040,2,Loyal High-Value
+C14041,2,Loyal High-Value
+C14042,0,Stable / Monitor
+C14043,0,Stable / Monitor
+C14044,1,Steady Low-Engagement
+C14045,4,Frustrated / Service-Impacted
+C14046,0,Stable / Monitor
+C14047,0,Stable / Monitor
+C14048,2,Loyal High-Value
+C14049,1,Steady Low-Engagement
+C14050,3,At-Risk Dormant
+C14051,0,Stable / Monitor
+C14052,3,At-Risk Dormant
+C14053,2,Loyal High-Value
+C14054,2,Loyal High-Value
+C14055,2,Loyal High-Value
+C14056,4,Frustrated / Service-Impacted
+C14057,0,Stable / Monitor
+C14058,1,Steady Low-Engagement
+C14059,3,At-Risk Dormant
+C14060,1,Steady Low-Engagement
+C14061,4,Frustrated / Service-Impacted
+C14062,1,Steady Low-Engagement
+C14063,3,At-Risk Dormant
+C14064,1,Steady Low-Engagement
+C14065,3,At-Risk Dormant
+C14066,0,Stable / Monitor
+C14067,4,Frustrated / Service-Impacted
+C14068,0,Stable / Monitor
+C14069,3,At-Risk Dormant
+C14070,3,At-Risk Dormant
+C14071,0,Stable / Monitor
+C14072,3,At-Risk Dormant
+C14073,0,Stable / Monitor
+C14074,3,At-Risk Dormant
+C14075,1,Steady Low-Engagement
+C14076,1,Steady Low-Engagement
+C14077,1,Steady Low-Engagement
+C14078,4,Frustrated / Service-Impacted
+C14079,0,Stable / Monitor
+C14080,2,Loyal High-Value
+C14081,3,At-Risk Dormant
+C14082,1,Steady Low-Engagement
+C14083,3,At-Risk Dormant
+C14084,0,Stable / Monitor
+C14085,0,Stable / Monitor
+C14086,2,Loyal High-Value
+C14087,2,Loyal High-Value
+C14088,1,Steady Low-Engagement
+C14089,1,Steady Low-Engagement
+C14090,0,Stable / Monitor
+C14091,0,Stable / Monitor
+C14092,3,At-Risk Dormant
+C14093,3,At-Risk Dormant
+C14094,0,Stable / Monitor
+C14095,2,Loyal High-Value
+C14096,3,At-Risk Dormant
+C14097,2,Loyal High-Value
+C14098,3,At-Risk Dormant
+C14099,0,Stable / Monitor
+C14100,2,Loyal High-Value
+C14101,1,Steady Low-Engagement
+C14102,1,Steady Low-Engagement
+C14103,0,Stable / Monitor
+C14104,3,At-Risk Dormant
+C14105,1,Steady Low-Engagement
+C14106,3,At-Risk Dormant
+C14107,2,Loyal High-Value
+C14108,1,Steady Low-Engagement
+C14109,2,Loyal High-Value
+C14110,3,At-Risk Dormant
+C14111,2,Loyal High-Value
+C14112,2,Loyal High-Value
+C14113,0,Stable / Monitor
+C14114,2,Loyal High-Value
+C14115,0,Stable / Monitor
+C14116,2,Loyal High-Value
+C14117,3,At-Risk Dormant
+C14118,1,Steady Low-Engagement
+C14119,2,Loyal High-Value
+C14120,2,Loyal High-Value
+C14121,0,Stable / Monitor
+C14122,2,Loyal High-Value
+C14123,3,At-Risk Dormant
+C14124,0,Stable / Monitor
+C14125,0,Stable / Monitor
+C14126,2,Loyal High-Value
+C14127,4,Frustrated / Service-Impacted
+C14128,2,Loyal High-Value
+C14129,2,Loyal High-Value
+C14130,0,Stable / Monitor
+C14131,1,Steady Low-Engagement
+C14132,3,At-Risk Dormant
+C14133,4,Frustrated / Service-Impacted
+C14134,4,Frustrated / Service-Impacted
+C14135,3,At-Risk Dormant
+C14136,3,At-Risk Dormant
+C14137,1,Steady Low-Engagement
+C14138,0,Stable / Monitor
+C14139,2,Loyal High-Value
+C14140,1,Steady Low-Engagement
+C14141,1,Steady Low-Engagement
+C14142,4,Frustrated / Service-Impacted
+C14143,1,Steady Low-Engagement
+C14144,0,Stable / Monitor
+C14145,2,Loyal High-Value
+C14146,0,Stable / Monitor
+C14147,0,Stable / Monitor
+C14148,0,Stable / Monitor
+C14149,0,Stable / Monitor
+C14150,1,Steady Low-Engagement
+C14151,2,Loyal High-Value
+C14152,0,Stable / Monitor
+C14153,3,At-Risk Dormant
+C14154,3,At-Risk Dormant
+C14155,4,Frustrated / Service-Impacted
+C14156,3,At-Risk Dormant
+C14157,1,Steady Low-Engagement
+C14158,1,Steady Low-Engagement
+C14159,1,Steady Low-Engagement
+C14160,3,At-Risk Dormant
+C14161,1,Steady Low-Engagement
+C14162,2,Loyal High-Value
+C14163,2,Loyal High-Value
+C14164,3,At-Risk Dormant
+C14165,1,Steady Low-Engagement
+C14166,3,At-Risk Dormant
+C14167,2,Loyal High-Value
+C14168,1,Steady Low-Engagement
+C14169,3,At-Risk Dormant
+C14170,3,At-Risk Dormant
+C14171,3,At-Risk Dormant
+C14172,0,Stable / Monitor
+C14173,3,At-Risk Dormant
+C14174,4,Frustrated / Service-Impacted
+C14175,0,Stable / Monitor
+C14176,4,Frustrated / Service-Impacted
+C14177,1,Steady Low-Engagement
+C14178,4,Frustrated / Service-Impacted
+C14179,3,At-Risk Dormant
+C14180,3,At-Risk Dormant
+C14181,1,Steady Low-Engagement
+C14182,0,Stable / Monitor
+C14183,3,At-Risk Dormant
+C14184,1,Steady Low-Engagement
+C14185,2,Loyal High-Value
+C14186,2,Loyal High-Value
+C14187,1,Steady Low-Engagement
+C14188,3,At-Risk Dormant
+C14189,3,At-Risk Dormant
+C14190,2,Loyal High-Value
+C14191,4,Frustrated / Service-Impacted
+C14192,3,At-Risk Dormant
+C14193,2,Loyal High-Value
+C14194,1,Steady Low-Engagement
+C14195,0,Stable / Monitor
+C14196,0,Stable / Monitor
+C14197,4,Frustrated / Service-Impacted
+C14198,3,At-Risk Dormant
+C14199,3,At-Risk Dormant
+C14200,0,Stable / Monitor
+C14201,0,Stable / Monitor
+C14202,2,Loyal High-Value
+C14203,0,Stable / Monitor
+C14204,4,Frustrated / Service-Impacted
+C14205,0,Stable / Monitor
+C14206,1,Steady Low-Engagement
+C14207,1,Steady Low-Engagement
+C14208,0,Stable / Monitor
+C14209,2,Loyal High-Value
+C14210,3,At-Risk Dormant
+C14211,1,Steady Low-Engagement
+C14212,2,Loyal High-Value
+C14213,0,Stable / Monitor
+C14214,0,Stable / Monitor
+C14215,3,At-Risk Dormant
+C14216,4,Frustrated / Service-Impacted
+C14217,1,Steady Low-Engagement
+C14218,3,At-Risk Dormant
+C14219,4,Frustrated / Service-Impacted
+C14220,3,At-Risk Dormant
+C14221,2,Loyal High-Value
+C14222,0,Stable / Monitor
+C14223,1,Steady Low-Engagement
+C14224,1,Steady Low-Engagement
+C14225,1,Steady Low-Engagement
+C14226,3,At-Risk Dormant
+C14227,2,Loyal High-Value
+C14228,0,Stable / Monitor
+C14229,2,Loyal High-Value
+C14230,0,Stable / Monitor
+C14231,3,At-Risk Dormant
+C14232,0,Stable / Monitor
+C14233,4,Frustrated / Service-Impacted
+C14234,1,Steady Low-Engagement
+C14235,1,Steady Low-Engagement
+C14236,3,At-Risk Dormant
+C14237,3,At-Risk Dormant
+C14238,2,Loyal High-Value
+C14239,1,Steady Low-Engagement
+C14240,2,Loyal High-Value
+C14241,4,Frustrated / Service-Impacted
+C14242,4,Frustrated / Service-Impacted
+C14243,0,Stable / Monitor
+C14244,0,Stable / Monitor
+C14245,4,Frustrated / Service-Impacted
+C14246,1,Steady Low-Engagement
+C14247,1,Steady Low-Engagement
+C14248,2,Loyal High-Value
+C14249,0,Stable / Monitor
+C14250,3,At-Risk Dormant
+C14251,2,Loyal High-Value
+C14252,3,At-Risk Dormant
+C14253,2,Loyal High-Value
+C14254,0,Stable / Monitor
+C14255,3,At-Risk Dormant
+C14256,0,Stable / Monitor
+C14257,4,Frustrated / Service-Impacted
+C14258,2,Loyal High-Value
+C14259,1,Steady Low-Engagement
+C14260,3,At-Risk Dormant
+C14261,2,Loyal High-Value
+C14262,1,Steady Low-Engagement
+C14263,3,At-Risk Dormant
+C14264,4,Frustrated / Service-Impacted
+C14265,4,Frustrated / Service-Impacted
+C14266,0,Stable / Monitor
+C14267,0,Stable / Monitor
+C14268,1,Steady Low-Engagement
+C14269,0,Stable / Monitor
+C14270,4,Frustrated / Service-Impacted
+C14271,2,Loyal High-Value
+C14272,3,At-Risk Dormant
+C14273,4,Frustrated / Service-Impacted
+C14274,0,Stable / Monitor
+C14275,0,Stable / Monitor
+C14276,0,Stable / Monitor
+C14277,4,Frustrated / Service-Impacted
+C14278,2,Loyal High-Value
+C14279,3,At-Risk Dormant
+C14280,3,At-Risk Dormant
+C14281,4,Frustrated / Service-Impacted
+C14282,2,Loyal High-Value
+C14283,3,At-Risk Dormant
+C14284,0,Stable / Monitor
+C14285,2,Loyal High-Value
+C14286,2,Loyal High-Value
+C14287,1,Steady Low-Engagement
+C14288,3,At-Risk Dormant
+C14289,1,Steady Low-Engagement
+C14290,3,At-Risk Dormant
+C14291,2,Loyal High-Value
+C14292,4,Frustrated / Service-Impacted
+C14293,2,Loyal High-Value
+C14294,1,Steady Low-Engagement
+C14295,3,At-Risk Dormant
+C14296,1,Steady Low-Engagement
+C14297,0,Stable / Monitor
+C14298,4,Frustrated / Service-Impacted
+C14299,3,At-Risk Dormant
+C14300,4,Frustrated / Service-Impacted
+C14301,3,At-Risk Dormant
+C14302,3,At-Risk Dormant
+C14303,2,Loyal High-Value
+C14304,0,Stable / Monitor
+C14305,0,Stable / Monitor
+C14306,1,Steady Low-Engagement
+C14307,2,Loyal High-Value
+C14308,3,At-Risk Dormant
+C14309,1,Steady Low-Engagement
+C14310,3,At-Risk Dormant
+C14311,1,Steady Low-Engagement
+C14312,1,Steady Low-Engagement
+C14313,1,Steady Low-Engagement
+C14314,0,Stable / Monitor
+C14315,3,At-Risk Dormant
+C14316,0,Stable / Monitor
+C14317,0,Stable / Monitor
+C14318,1,Steady Low-Engagement
+C14319,2,Loyal High-Value
+C14320,2,Loyal High-Value
+C14321,2,Loyal High-Value
+C14322,0,Stable / Monitor
+C14323,1,Steady Low-Engagement
+C14324,2,Loyal High-Value
+C14325,1,Steady Low-Engagement
+C14326,0,Stable / Monitor
+C14327,4,Frustrated / Service-Impacted
+C14328,0,Stable / Monitor
+C14329,3,At-Risk Dormant
+C14330,2,Loyal High-Value
+C14331,1,Steady Low-Engagement
+C14332,2,Loyal High-Value
+C14333,0,Stable / Monitor
+C14334,1,Steady Low-Engagement
+C14335,1,Steady Low-Engagement
+C14336,3,At-Risk Dormant
+C14337,2,Loyal High-Value
+C14338,4,Frustrated / Service-Impacted
+C14339,0,Stable / Monitor
+C14340,0,Stable / Monitor
+C14341,1,Steady Low-Engagement
+C14342,1,Steady Low-Engagement
+C14343,3,At-Risk Dormant
+C14344,1,Steady Low-Engagement
+C14345,2,Loyal High-Value
+C14346,2,Loyal High-Value
+C14347,1,Steady Low-Engagement
+C14348,0,Stable / Monitor
+C14349,1,Steady Low-Engagement
+C14350,1,Steady Low-Engagement
+C14351,3,At-Risk Dormant
+C14352,3,At-Risk Dormant
+C14353,0,Stable / Monitor
+C14354,0,Stable / Monitor
+C14355,2,Loyal High-Value
+C14356,2,Loyal High-Value
+C14357,0,Stable / Monitor
+C14358,3,At-Risk Dormant
+C14359,3,At-Risk Dormant
+C14360,0,Stable / Monitor
+C14361,0,Stable / Monitor
+C14362,3,At-Risk Dormant
+C14363,3,At-Risk Dormant
+C14364,4,Frustrated / Service-Impacted
+C14365,3,At-Risk Dormant
+C14366,3,At-Risk Dormant
+C14367,0,Stable / Monitor
+C14368,0,Stable / Monitor
+C14369,1,Steady Low-Engagement
+C14370,1,Steady Low-Engagement
+C14371,4,Frustrated / Service-Impacted
+C14372,0,Stable / Monitor
+C14373,2,Loyal High-Value
+C14374,4,Frustrated / Service-Impacted
+C14375,0,Stable / Monitor
+C14376,3,At-Risk Dormant
+C14377,0,Stable / Monitor
+C14378,1,Steady Low-Engagement
+C14379,1,Steady Low-Engagement
+C14380,3,At-Risk Dormant
+C14381,3,At-Risk Dormant
+C14382,3,At-Risk Dormant
+C14383,0,Stable / Monitor
+C14384,3,At-Risk Dormant
+C14385,1,Steady Low-Engagement
+C14386,3,At-Risk Dormant
+C14387,2,Loyal High-Value
+C14388,0,Stable / Monitor
+C14389,2,Loyal High-Value
+C14390,0,Stable / Monitor
+C14391,3,At-Risk Dormant
+C14392,0,Stable / Monitor
+C14393,3,At-Risk Dormant
+C14394,3,At-Risk Dormant
+C14395,0,Stable / Monitor
+C14396,1,Steady Low-Engagement
+C14397,0,Stable / Monitor
+C14398,1,Steady Low-Engagement
+C14399,3,At-Risk Dormant
+C14400,3,At-Risk Dormant
+C14401,4,Frustrated / Service-Impacted
+C14402,1,Steady Low-Engagement
+C14403,2,Loyal High-Value
+C14404,4,Frustrated / Service-Impacted
+C14405,4,Frustrated / Service-Impacted
+C14406,3,At-Risk Dormant
+C14407,2,Loyal High-Value
+C14408,3,At-Risk Dormant
+C14409,0,Stable / Monitor
+C14410,0,Stable / Monitor
+C14411,1,Steady Low-Engagement
+C14412,1,Steady Low-Engagement
+C14413,4,Frustrated / Service-Impacted
+C14414,1,Steady Low-Engagement
+C14415,0,Stable / Monitor
+C14416,0,Stable / Monitor
+C14417,1,Steady Low-Engagement
+C14418,1,Steady Low-Engagement
+C14419,4,Frustrated / Service-Impacted
+C14420,1,Steady Low-Engagement
+C14421,0,Stable / Monitor
+C14422,0,Stable / Monitor
+C14423,3,At-Risk Dormant
+C14424,4,Frustrated / Service-Impacted
+C14425,3,At-Risk Dormant
+C14426,2,Loyal High-Value
+C14427,4,Frustrated / Service-Impacted
+C14428,0,Stable / Monitor
+C14429,3,At-Risk Dormant
+C14430,2,Loyal High-Value
+C14431,2,Loyal High-Value
+C14432,1,Steady Low-Engagement
+C14433,3,At-Risk Dormant
+C14434,0,Stable / Monitor
+C14435,3,At-Risk Dormant
+C14436,2,Loyal High-Value
+C14437,1,Steady Low-Engagement
+C14438,0,Stable / Monitor
+C14439,0,Stable / Monitor
+C14440,1,Steady Low-Engagement
+C14441,3,At-Risk Dormant
+C14442,4,Frustrated / Service-Impacted
+C14443,0,Stable / Monitor
+C14444,0,Stable / Monitor
+C14445,0,Stable / Monitor
+C14446,0,Stable / Monitor
+C14447,1,Steady Low-Engagement
+C14448,0,Stable / Monitor
+C14449,1,Steady Low-Engagement
+C14450,3,At-Risk Dormant
+C14451,0,Stable / Monitor
+C14452,2,Loyal High-Value
+C14453,1,Steady Low-Engagement
+C14454,3,At-Risk Dormant
+C14455,4,Frustrated / Service-Impacted
+C14456,1,Steady Low-Engagement
+C14457,2,Loyal High-Value
+C14458,0,Stable / Monitor
+C14459,3,At-Risk Dormant
+C14460,0,Stable / Monitor
+C14461,3,At-Risk Dormant
+C14462,0,Stable / Monitor
+C14463,3,At-Risk Dormant
+C14464,0,Stable / Monitor
+C14465,2,Loyal High-Value
+C14466,1,Steady Low-Engagement
+C14467,1,Steady Low-Engagement
+C14468,0,Stable / Monitor
+C14469,0,Stable / Monitor
+C14470,1,Steady Low-Engagement
+C14471,0,Stable / Monitor
+C14472,3,At-Risk Dormant
+C14473,3,At-Risk Dormant
+C14474,0,Stable / Monitor
+C14475,2,Loyal High-Value
+C14476,1,Steady Low-Engagement
+C14477,3,At-Risk Dormant
+C14478,0,Stable / Monitor
+C14479,3,At-Risk Dormant
+C14480,1,Steady Low-Engagement
+C14481,1,Steady Low-Engagement
+C14482,0,Stable / Monitor
+C14483,1,Steady Low-Engagement
+C14484,1,Steady Low-Engagement
+C14485,3,At-Risk Dormant
+C14486,3,At-Risk Dormant
+C14487,3,At-Risk Dormant
+C14488,1,Steady Low-Engagement
+C14489,0,Stable / Monitor
+C14490,2,Loyal High-Value
+C14491,2,Loyal High-Value
+C14492,1,Steady Low-Engagement
+C14493,1,Steady Low-Engagement
+C14494,1,Steady Low-Engagement
+C14495,2,Loyal High-Value
+C14496,3,At-Risk Dormant
+C14497,1,Steady Low-Engagement
+C14498,3,At-Risk Dormant
+C14499,3,At-Risk Dormant
+C14500,0,Stable / Monitor
+C14501,1,Steady Low-Engagement
+C14502,1,Steady Low-Engagement
+C14503,0,Stable / Monitor
+C14504,4,Frustrated / Service-Impacted
+C14505,2,Loyal High-Value
+C14506,0,Stable / Monitor
+C14507,2,Loyal High-Value
+C14508,0,Stable / Monitor
+C14509,0,Stable / Monitor
+C14510,2,Loyal High-Value
+C14511,2,Loyal High-Value
+C14512,3,At-Risk Dormant
+C14513,1,Steady Low-Engagement
+C14514,4,Frustrated / Service-Impacted
+C14515,0,Stable / Monitor
+C14516,1,Steady Low-Engagement
+C14517,2,Loyal High-Value
+C14518,3,At-Risk Dormant
+C14519,3,At-Risk Dormant
+C14520,2,Loyal High-Value
+C14521,3,At-Risk Dormant
+C14522,0,Stable / Monitor
+C14523,2,Loyal High-Value
+C14524,3,At-Risk Dormant
+C14525,4,Frustrated / Service-Impacted
+C14526,2,Loyal High-Value
+C14527,0,Stable / Monitor
+C14528,4,Frustrated / Service-Impacted
+C14529,1,Steady Low-Engagement
+C14530,0,Stable / Monitor
+C14531,0,Stable / Monitor
+C14532,0,Stable / Monitor
+C14533,4,Frustrated / Service-Impacted
+C14534,3,At-Risk Dormant
+C14535,2,Loyal High-Value
+C14536,2,Loyal High-Value
+C14537,0,Stable / Monitor
+C14538,1,Steady Low-Engagement
+C14539,3,At-Risk Dormant
+C14540,4,Frustrated / Service-Impacted
+C14541,3,At-Risk Dormant
+C14542,3,At-Risk Dormant
+C14543,2,Loyal High-Value
+C14544,3,At-Risk Dormant
+C14545,1,Steady Low-Engagement
+C14546,2,Loyal High-Value
+C14547,0,Stable / Monitor
+C14548,0,Stable / Monitor
+C14549,1,Steady Low-Engagement
+C14550,3,At-Risk Dormant
+C14551,0,Stable / Monitor
+C14552,3,At-Risk Dormant
+C14553,0,Stable / Monitor
+C14554,1,Steady Low-Engagement
+C14555,2,Loyal High-Value
+C14556,1,Steady Low-Engagement
+C14557,0,Stable / Monitor
+C14558,2,Loyal High-Value
+C14559,0,Stable / Monitor
+C14560,0,Stable / Monitor
+C14561,4,Frustrated / Service-Impacted
+C14562,0,Stable / Monitor
+C14563,1,Steady Low-Engagement
+C14564,3,At-Risk Dormant
+C14565,1,Steady Low-Engagement
+C14566,0,Stable / Monitor
+C14567,3,At-Risk Dormant
+C14568,4,Frustrated / Service-Impacted
+C14569,4,Frustrated / Service-Impacted
+C14570,1,Steady Low-Engagement
+C14571,0,Stable / Monitor
+C14572,1,Steady Low-Engagement
+C14573,4,Frustrated / Service-Impacted
+C14574,3,At-Risk Dormant
+C14575,3,At-Risk Dormant
+C14576,1,Steady Low-Engagement
+C14577,0,Stable / Monitor
+C14578,1,Steady Low-Engagement
+C14579,4,Frustrated / Service-Impacted
+C14580,4,Frustrated / Service-Impacted
+C14581,2,Loyal High-Value
+C14582,3,At-Risk Dormant
+C14583,0,Stable / Monitor
+C14584,3,At-Risk Dormant
+C14585,3,At-Risk Dormant
+C14586,0,Stable / Monitor
+C14587,3,At-Risk Dormant
+C14588,0,Stable / Monitor
+C14589,2,Loyal High-Value
+C14590,0,Stable / Monitor
+C14591,0,Stable / Monitor
+C14592,0,Stable / Monitor
+C14593,4,Frustrated / Service-Impacted
+C14594,2,Loyal High-Value
+C14595,0,Stable / Monitor
+C14596,1,Steady Low-Engagement
+C14597,4,Frustrated / Service-Impacted
+C14598,3,At-Risk Dormant
+C14599,3,At-Risk Dormant
+C14600,2,Loyal High-Value
+C14601,2,Loyal High-Value
+C14602,3,At-Risk Dormant
+C14603,0,Stable / Monitor
+C14604,0,Stable / Monitor
+C14605,0,Stable / Monitor
+C14606,0,Stable / Monitor
+C14607,4,Frustrated / Service-Impacted
+C14608,4,Frustrated / Service-Impacted
+C14609,0,Stable / Monitor
+C14610,0,Stable / Monitor
+C14611,1,Steady Low-Engagement
+C14612,0,Stable / Monitor
+C14613,2,Loyal High-Value
+C14614,3,At-Risk Dormant
+C14615,2,Loyal High-Value
+C14616,3,At-Risk Dormant
+C14617,2,Loyal High-Value
+C14618,1,Steady Low-Engagement
+C14619,3,At-Risk Dormant
+C14620,4,Frustrated / Service-Impacted
+C14621,0,Stable / Monitor
+C14622,2,Loyal High-Value
+C14623,4,Frustrated / Service-Impacted
+C14624,4,Frustrated / Service-Impacted
+C14625,0,Stable / Monitor
+C14626,0,Stable / Monitor
+C14627,2,Loyal High-Value
+C14628,4,Frustrated / Service-Impacted
+C14629,0,Stable / Monitor
+C14630,0,Stable / Monitor
+C14631,3,At-Risk Dormant
+C14632,4,Frustrated / Service-Impacted
+C14633,0,Stable / Monitor
+C14634,0,Stable / Monitor
+C14635,2,Loyal High-Value
+C14636,0,Stable / Monitor
+C14637,3,At-Risk Dormant
+C14638,0,Stable / Monitor
+C14639,0,Stable / Monitor
+C14640,4,Frustrated / Service-Impacted
+C14641,0,Stable / Monitor
+C14642,3,At-Risk Dormant
+C14643,3,At-Risk Dormant
+C14644,4,Frustrated / Service-Impacted
+C14645,3,At-Risk Dormant
+C14646,2,Loyal High-Value
+C14647,3,At-Risk Dormant
+C14648,2,Loyal High-Value
+C14649,2,Loyal High-Value
+C14650,0,Stable / Monitor
+C14651,4,Frustrated / Service-Impacted
+C14652,3,At-Risk Dormant
+C14653,0,Stable / Monitor
+C14654,2,Loyal High-Value
+C14655,2,Loyal High-Value
+C14656,3,At-Risk Dormant
+C14657,1,Steady Low-Engagement
+C14658,0,Stable / Monitor
+C14659,3,At-Risk Dormant
+C14660,2,Loyal High-Value
+C14661,3,At-Risk Dormant
+C14662,3,At-Risk Dormant
+C14663,0,Stable / Monitor
+C14664,2,Loyal High-Value
+C14665,4,Frustrated / Service-Impacted
+C14666,1,Steady Low-Engagement
+C14667,1,Steady Low-Engagement
+C14668,2,Loyal High-Value
+C14669,3,At-Risk Dormant
+C14670,0,Stable / Monitor
+C14671,1,Steady Low-Engagement
+C14672,4,Frustrated / Service-Impacted
+C14673,0,Stable / Monitor
+C14674,3,At-Risk Dormant
+C14675,4,Frustrated / Service-Impacted
+C14676,0,Stable / Monitor
+C14677,4,Frustrated / Service-Impacted
+C14678,0,Stable / Monitor
+C14679,0,Stable / Monitor
+C14680,4,Frustrated / Service-Impacted
+C14681,2,Loyal High-Value
+C14682,2,Loyal High-Value
+C14683,3,At-Risk Dormant
+C14684,3,At-Risk Dormant
+C14685,1,Steady Low-Engagement
+C14686,1,Steady Low-Engagement
+C14687,3,At-Risk Dormant
+C14688,2,Loyal High-Value
+C14689,2,Loyal High-Value
+C14690,1,Steady Low-Engagement
+C14691,4,Frustrated / Service-Impacted
+C14692,2,Loyal High-Value
+C14693,0,Stable / Monitor
+C14694,0,Stable / Monitor
+C14695,2,Loyal High-Value
+C14696,3,At-Risk Dormant
+C14697,1,Steady Low-Engagement
+C14698,1,Steady Low-Engagement
+C14699,2,Loyal High-Value
+C14700,4,Frustrated / Service-Impacted
+C14701,0,Stable / Monitor
+C14702,0,Stable / Monitor
+C14703,0,Stable / Monitor
+C14704,1,Steady Low-Engagement
+C14705,0,Stable / Monitor
+C14706,3,At-Risk Dormant
+C14707,0,Stable / Monitor
+C14708,2,Loyal High-Value
+C14709,0,Stable / Monitor
+C14710,1,Steady Low-Engagement
+C14711,3,At-Risk Dormant
+C14712,0,Stable / Monitor
+C14713,1,Steady Low-Engagement
+C14714,2,Loyal High-Value
+C14715,1,Steady Low-Engagement
+C14716,1,Steady Low-Engagement
+C14717,2,Loyal High-Value
+C14718,4,Frustrated / Service-Impacted
+C14719,3,At-Risk Dormant
+C14720,1,Steady Low-Engagement
+C14721,4,Frustrated / Service-Impacted
+C14722,1,Steady Low-Engagement
+C14723,3,At-Risk Dormant
+C14724,2,Loyal High-Value
+C14725,2,Loyal High-Value
+C14726,3,At-Risk Dormant
+C14727,2,Loyal High-Value
+C14728,3,At-Risk Dormant
+C14729,4,Frustrated / Service-Impacted
+C14730,0,Stable / Monitor
+C14731,4,Frustrated / Service-Impacted
+C14732,2,Loyal High-Value
+C14733,3,At-Risk Dormant
+C14734,3,At-Risk Dormant
+C14735,1,Steady Low-Engagement
+C14736,2,Loyal High-Value
+C14737,1,Steady Low-Engagement
+C14738,0,Stable / Monitor
+C14739,2,Loyal High-Value
+C14740,0,Stable / Monitor
+C14741,1,Steady Low-Engagement
+C14742,0,Stable / Monitor
+C14743,2,Loyal High-Value
+C14744,4,Frustrated / Service-Impacted
+C14745,2,Loyal High-Value
+C14746,2,Loyal High-Value
+C14747,3,At-Risk Dormant
+C14748,4,Frustrated / Service-Impacted
+C14749,1,Steady Low-Engagement
+C14750,3,At-Risk Dormant
+C14751,1,Steady Low-Engagement
+C14752,2,Loyal High-Value
+C14753,1,Steady Low-Engagement
+C14754,4,Frustrated / Service-Impacted
+C14755,3,At-Risk Dormant
+C14756,3,At-Risk Dormant
+C14757,4,Frustrated / Service-Impacted
+C14758,0,Stable / Monitor
+C14759,4,Frustrated / Service-Impacted
+C14760,4,Frustrated / Service-Impacted
+C14761,0,Stable / Monitor
+C14762,2,Loyal High-Value
+C14763,4,Frustrated / Service-Impacted
+C14764,2,Loyal High-Value
+C14765,3,At-Risk Dormant
+C14766,3,At-Risk Dormant
+C14767,0,Stable / Monitor
+C14768,1,Steady Low-Engagement
+C14769,2,Loyal High-Value
+C14770,3,At-Risk Dormant
+C14771,0,Stable / Monitor
+C14772,2,Loyal High-Value
+C14773,0,Stable / Monitor
+C14774,0,Stable / Monitor
+C14775,1,Steady Low-Engagement
+C14776,0,Stable / Monitor
+C14777,1,Steady Low-Engagement
+C14778,3,At-Risk Dormant
+C14779,3,At-Risk Dormant
+C14780,4,Frustrated / Service-Impacted
+C14781,0,Stable / Monitor
+C14782,0,Stable / Monitor
+C14783,1,Steady Low-Engagement
+C14784,4,Frustrated / Service-Impacted
+C14785,1,Steady Low-Engagement
+C14786,2,Loyal High-Value
+C14787,4,Frustrated / Service-Impacted
+C14788,2,Loyal High-Value
+C14789,2,Loyal High-Value
+C14790,3,At-Risk Dormant
+C14791,0,Stable / Monitor
+C14792,1,Steady Low-Engagement
+C14793,0,Stable / Monitor
+C14794,0,Stable / Monitor
+C14795,4,Frustrated / Service-Impacted
+C14796,0,Stable / Monitor
+C14797,0,Stable / Monitor
+C14798,2,Loyal High-Value
+C14799,1,Steady Low-Engagement
+C14800,3,At-Risk Dormant
+C14801,2,Loyal High-Value
+C14802,2,Loyal High-Value
+C14803,0,Stable / Monitor
+C14804,3,At-Risk Dormant
+C14805,3,At-Risk Dormant
+C14806,0,Stable / Monitor
+C14807,3,At-Risk Dormant
+C14808,1,Steady Low-Engagement
+C14809,3,At-Risk Dormant
+C14810,1,Steady Low-Engagement
+C14811,0,Stable / Monitor
+C14812,1,Steady Low-Engagement
+C14813,0,Stable / Monitor
+C14814,2,Loyal High-Value
+C14815,1,Steady Low-Engagement
+C14816,2,Loyal High-Value
+C14817,1,Steady Low-Engagement
+C14818,0,Stable / Monitor
+C14819,1,Steady Low-Engagement
+C14820,3,At-Risk Dormant
+C14821,1,Steady Low-Engagement
+C14822,2,Loyal High-Value
+C14823,0,Stable / Monitor
+C14824,3,At-Risk Dormant
+C14825,2,Loyal High-Value
+C14826,0,Stable / Monitor
+C14827,2,Loyal High-Value
+C14828,2,Loyal High-Value
+C14829,0,Stable / Monitor
+C14830,0,Stable / Monitor
+C14831,1,Steady Low-Engagement
+C14832,1,Steady Low-Engagement
+C14833,0,Stable / Monitor
+C14834,1,Steady Low-Engagement
+C14835,4,Frustrated / Service-Impacted
+C14836,3,At-Risk Dormant
+C14837,1,Steady Low-Engagement
+C14838,2,Loyal High-Value
+C14839,4,Frustrated / Service-Impacted
+C14840,3,At-Risk Dormant
+C14841,0,Stable / Monitor
+C14842,2,Loyal High-Value
+C14843,3,At-Risk Dormant
+C14844,1,Steady Low-Engagement
+C14845,2,Loyal High-Value
+C14846,1,Steady Low-Engagement
+C14847,3,At-Risk Dormant
+C14848,3,At-Risk Dormant
+C14849,1,Steady Low-Engagement
+C14850,0,Stable / Monitor
+C14851,3,At-Risk Dormant
+C14852,2,Loyal High-Value
+C14853,2,Loyal High-Value
+C14854,0,Stable / Monitor
+C14855,2,Loyal High-Value
+C14856,2,Loyal High-Value
+C14857,0,Stable / Monitor
+C14858,4,Frustrated / Service-Impacted
+C14859,0,Stable / Monitor
+C14860,3,At-Risk Dormant
+C14861,1,Steady Low-Engagement
+C14862,2,Loyal High-Value
+C14863,3,At-Risk Dormant
+C14864,1,Steady Low-Engagement
+C14865,4,Frustrated / Service-Impacted
+C14866,1,Steady Low-Engagement
+C14867,2,Loyal High-Value
+C14868,1,Steady Low-Engagement
+C14869,0,Stable / Monitor
+C14870,4,Frustrated / Service-Impacted
+C14871,3,At-Risk Dormant
+C14872,0,Stable / Monitor
+C14873,4,Frustrated / Service-Impacted
+C14874,4,Frustrated / Service-Impacted
+C14875,4,Frustrated / Service-Impacted
+C14876,4,Frustrated / Service-Impacted
+C14877,1,Steady Low-Engagement
+C14878,0,Stable / Monitor
+C14879,3,At-Risk Dormant
+C14880,1,Steady Low-Engagement
+C14881,0,Stable / Monitor
+C14882,4,Frustrated / Service-Impacted
+C14883,1,Steady Low-Engagement
+C14884,2,Loyal High-Value
+C14885,1,Steady Low-Engagement
+C14886,4,Frustrated / Service-Impacted
+C14887,4,Frustrated / Service-Impacted
+C14888,4,Frustrated / Service-Impacted
+C14889,2,Loyal High-Value
+C14890,1,Steady Low-Engagement
+C14891,1,Steady Low-Engagement
+C14892,1,Steady Low-Engagement
+C14893,1,Steady Low-Engagement
+C14894,2,Loyal High-Value
+C14895,4,Frustrated / Service-Impacted
+C14896,1,Steady Low-Engagement
+C14897,1,Steady Low-Engagement
+C14898,3,At-Risk Dormant
+C14899,3,At-Risk Dormant
+C14900,4,Frustrated / Service-Impacted
+C14901,0,Stable / Monitor
+C14902,1,Steady Low-Engagement
+C14903,1,Steady Low-Engagement
+C14904,0,Stable / Monitor
+C14905,1,Steady Low-Engagement
+C14906,0,Stable / Monitor
+C14907,0,Stable / Monitor
+C14908,0,Stable / Monitor
+C14909,1,Steady Low-Engagement
+C14910,3,At-Risk Dormant
+C14911,3,At-Risk Dormant
+C14912,4,Frustrated / Service-Impacted
+C14913,4,Frustrated / Service-Impacted
+C14914,2,Loyal High-Value
+C14915,0,Stable / Monitor
+C14916,1,Steady Low-Engagement
+C14917,1,Steady Low-Engagement
+C14918,4,Frustrated / Service-Impacted
+C14919,0,Stable / Monitor
+C14920,2,Loyal High-Value
+C14921,0,Stable / Monitor
+C14922,1,Steady Low-Engagement
+C14923,1,Steady Low-Engagement
+C14924,1,Steady Low-Engagement
+C14925,4,Frustrated / Service-Impacted
+C14926,2,Loyal High-Value
+C14927,2,Loyal High-Value
+C14928,1,Steady Low-Engagement
+C14929,2,Loyal High-Value
+C14930,2,Loyal High-Value
+C14931,1,Steady Low-Engagement
+C14932,0,Stable / Monitor
+C14933,3,At-Risk Dormant
+C14934,2,Loyal High-Value
+C14935,2,Loyal High-Value
+C14936,2,Loyal High-Value
+C14937,2,Loyal High-Value
+C14938,1,Steady Low-Engagement
+C14939,3,At-Risk Dormant
+C14940,0,Stable / Monitor
+C14941,3,At-Risk Dormant
+C14942,0,Stable / Monitor
+C14943,3,At-Risk Dormant
+C14944,4,Frustrated / Service-Impacted
+C14945,3,At-Risk Dormant
+C14946,3,At-Risk Dormant
+C14947,0,Stable / Monitor
+C14948,1,Steady Low-Engagement
+C14949,1,Steady Low-Engagement
+C14950,2,Loyal High-Value
+C14951,4,Frustrated / Service-Impacted
+C14952,0,Stable / Monitor
+C14953,4,Frustrated / Service-Impacted
+C14954,3,At-Risk Dormant
+C14955,3,At-Risk Dormant
+C14956,4,Frustrated / Service-Impacted
+C14957,3,At-Risk Dormant
+C14958,2,Loyal High-Value
+C14959,1,Steady Low-Engagement
+C14960,1,Steady Low-Engagement
+C14961,2,Loyal High-Value
+C14962,0,Stable / Monitor
+C14963,2,Loyal High-Value
+C14964,3,At-Risk Dormant
+C14965,1,Steady Low-Engagement
+C14966,0,Stable / Monitor
+C14967,0,Stable / Monitor
+C14968,1,Steady Low-Engagement
+C14969,2,Loyal High-Value
+C14970,4,Frustrated / Service-Impacted
+C14971,2,Loyal High-Value
+C14972,3,At-Risk Dormant
+C14973,2,Loyal High-Value
+C14974,2,Loyal High-Value
+C14975,0,Stable / Monitor
+C14976,3,At-Risk Dormant
+C14977,3,At-Risk Dormant
+C14978,0,Stable / Monitor
+C14979,3,At-Risk Dormant
+C14980,2,Loyal High-Value
+C14981,3,At-Risk Dormant
+C14982,1,Steady Low-Engagement
+C14983,1,Steady Low-Engagement
+C14984,2,Loyal High-Value
+C14985,2,Loyal High-Value
+C14986,4,Frustrated / Service-Impacted
+C14987,3,At-Risk Dormant
+C14988,4,Frustrated / Service-Impacted
+C14989,0,Stable / Monitor
+C14990,1,Steady Low-Engagement
+C14991,4,Frustrated / Service-Impacted
+C14992,3,At-Risk Dormant
+C14993,3,At-Risk Dormant
+C14994,0,Stable / Monitor
+C14995,3,At-Risk Dormant
+C14996,3,At-Risk Dormant
+C14997,0,Stable / Monitor
+C14998,4,Frustrated / Service-Impacted
+C14999,4,Frustrated / Service-Impacted

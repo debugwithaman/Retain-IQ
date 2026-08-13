@@ -1,0 +1,25 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY ml/ ./ml/
+COPY genai/ ./genai/
+COPY rag/ ./rag/
+COPY data/ ./data/
+COPY backend/ ./backend/
+
+# Build the model + artifacts + RAG index inside the image so the container
+# is self-contained (no separate "training step" needed at deploy time)
+RUN python3 data/generate.py \
+ && python3 ml/train.py \
+ && python3 ml/shap_explain.py \
+ && python3 ml/segment.py \
+ && python3 rag/retrieve.py \
+ && cd backend && python3 seed.py
+
+WORKDIR /app/backend
+EXPOSE 8000
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]

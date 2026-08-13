@@ -1,0 +1,28 @@
+version: "3.9"
+
+# Local development parity only - see README for the recommended
+# production deployment (Vercel + Render/Railway), which does NOT use
+# this file. This exists so all 8 team members get an identical local
+# environment with one command: `docker compose -f docker/docker-compose.yml up --build`
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./retainiq.db
+      # - ANTHROPIC_API_KEY=your_key_here   # optional, enables live GenAI narrative
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "4173:4173"
+    depends_on:
+      - backend

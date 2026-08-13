@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+node_modules/
+dist/
+.env
+ml/artifacts/*.pkl
+ml/artifacts/*.json
+rag/index.pkl
+data/customers.csv
+.DS_Store
