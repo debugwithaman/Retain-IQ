@@ -52,17 +52,17 @@ def template_narrative(customer: dict, recommendation: dict, sources: list) -> d
 
 
 def llm_narrative(customer: dict, recommendation: dict, sources: list) -> dict:
-    """Attempts a real LLM call via the Anthropic API. Falls back on any
+    """Attempts a real LLM call via the Groq API. Falls back on any
     failure. The LLM is given ONLY the retrieved context + structured facts
     and a strict output schema - it cannot introduce new offers or numbers."""
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
+    api_key = os.environ.get("GROQ_API_KEY")
     if not api_key:
         return template_narrative(customer, recommendation, sources)
 
     try:
-        import anthropic
+        from groq import Groq
 
-        client = anthropic.Anthropic(api_key=api_key)
+        client = Groq(api_key=api_key)
         context_text = "\n\n".join(f"[{s['source']}] {s['text']}" for s in sources)
         prompt = f"""You are drafting a short retention-call briefing for a bank RM.
 
@@ -74,12 +74,12 @@ Retrieved policy context (ONLY use facts/offers from here, do not invent any off
 Return ONLY valid JSON with this exact schema, nothing else:
 {{"narrative": "2-3 sentence plain-English explanation", "talking_points": ["point1", "point2", "point3"]}}
 """
-        response = client.messages.create(
-            model="claude-sonnet-4-5",
+        response = client.chat.completions.create(
+            model="llama-3.3-70b-versatile",
             max_tokens=400,
             messages=[{"role": "user", "content": prompt}],
         )
-        text = response.content[0].text.strip()
+        text = response.choices[0].message.content.strip()
         text = text.strip("`").replace("json\n", "", 1) if text.startswith("```") else text
         parsed = json.loads(text)
 
