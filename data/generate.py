@@ -149,7 +149,7 @@ def main():
         / df["txn_count_prev_3m"].replace(0, 1)
     ).round(4) * 100
 
-    df.to_csv("/home/claude/retainiq/data/customers.csv", index=False)
+    df.to_csv("data/customers.csv", index=False)
     print(f"Generated {len(df)} customers -> data/customers.csv")
     print(f"Churn rate: {df['churned'].mean():.2%}")
     print(df.groupby("churned")[
