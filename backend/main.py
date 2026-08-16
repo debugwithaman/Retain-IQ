@@ -61,6 +61,20 @@ def _latest_segment(db: Session, customer_id: str):
 def root():
     return {"service": "RetainIQ API", "status": "ok"}
 
+from pydantic import BaseModel
+
+class LoginRequest(BaseModel):
+    username: str
+    password: str
+
+@app.post("/auth/login")
+def login(payload: LoginRequest):
+    correct_user = os.environ.get("APP_USERNAME")
+    correct_pass = os.environ.get("APP_PASSWORD")
+    if payload.username == correct_user and payload.password == correct_pass:
+        return {"success": True}
+    raise HTTPException(status_code=401, detail="Invalid credentials")
+
 
 @app.get("/dashboard/summary")
 def dashboard_summary(db: Session = Depends(get_db)):

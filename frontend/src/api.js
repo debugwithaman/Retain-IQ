@@ -35,6 +35,7 @@ export const api = {
   getCustomer: (id) => get(`/customers/${id}`),
   explainCustomer: (id) => get(`/customers/${id}/explain`),
   segmentCustomer: (id) => get(`/customers/${id}/segment`),
+  login: (username, password) => post('/auth/login', { username, password }),
   recommend: (id) => get(`/customers/${id}/recommend`),
   listInterventions: (customerId) => get(`/interventions?customer_id=${customerId}`),
   createIntervention: (payload) => post('/interventions', payload),

@@ -281,3 +281,59 @@ tr.row-link:hover { background: #FAFBFC; cursor: pointer; }
   font-size: 12px;
   font-weight: 500;
 }
+
+.login-shell {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #F5F6F8 0%, #E3E6EC 100%);
+}
+
+.login-bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+
+.login-bg-symbols {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.login-bg-symbols span {
+  position: absolute;
+  font-family: var(--font-mono);
+  color: rgba(15, 118, 110, 0.25);
+  font-weight: 500;
+  user-select: none;
+}
+
+.login-card-wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.login-card {
+  width: 360px;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 36px 32px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.55);
+}
+
+.login-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--slate);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
