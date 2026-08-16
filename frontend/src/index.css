@@ -341,7 +341,7 @@ tr.row-link:hover { background: #FAFBFC; cursor: pointer; }
   font-weight: 700;
   font-size: 48px;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: #030303;
   margin-bottom: 14px;
 }
 .landing-brand .dot { color: var(--risk-low); }
@@ -349,14 +349,14 @@ tr.row-link:hover { background: #FAFBFC; cursor: pointer; }
   font-family: var(--font-mono);
   font-size: 14px;
   letter-spacing: 0.04em;
-  color: #9FD9D2;
+  color: #000000;
   text-transform: uppercase;
   margin-bottom: 22px;
 }
 .landing-sub {
   font-size: 15px;
   line-height: 1.6;
-  color: #B7BCC9;
+  color: #2b0ae6;
   margin-bottom: 36px;
 }
 .landing-login-btn {
