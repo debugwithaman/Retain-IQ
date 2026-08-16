@@ -1,14 +1,113 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import {
+  PieChart, Pie, Cell, Tooltip, ResponsiveContainer,
+  BarChart, Bar, XAxis, YAxis, CartesianGrid,
+} from 'recharts'
 import { api } from '../api.js'
+
+const COLORS = {
+  high: '#C2410C',
+  med: '#B45309',
+  low: '#0F766E',
+  ink: '#12172B',
+  slate: '#64748B',
+  tier1: '#0F766E',
+  tier2: '#B45309',
+  tier3: '#C2410C',
+}
 
 function formatCurrency(v) {
   if (v == null) return '—'
   return '₹' + Number(v).toLocaleString('en-IN', { maximumFractionDigits: 0 })
 }
 
+function RiskDonut({ distribution }) {
+  const data = [
+    { name: 'High', value: distribution.HIGH, color: COLORS.high },
+    { name: 'Medium', value: distribution.MEDIUM, color: COLORS.med },
+    { name: 'Low', value: distribution.LOW, color: COLORS.low },
+  ]
+  const total = data.reduce((s, d) => s + d.value, 0)
+  return (
+    <div>
+      <ResponsiveContainer width="100%" height={220}>
+        <PieChart>
+          <Pie data={data} dataKey="value" nameKey="name" innerRadius={55} outerRadius={85} paddingAngle={2}>
+            {data.map((d, i) => <Cell key={i} fill={d.color} />)}
+          </Pie>
+          <Tooltip formatter={(v, n) => [`${v} customers (${((v / total) * 100).toFixed(1)}%)`, n]} />
+        </PieChart>
+      </ResponsiveContainer>
+      <div className="chart-legend">
+        {data.map((d) => (
+          <div className="chart-legend-item" key={d.name}>
+            <span className="chart-legend-dot" style={{ background: d.color }} />
+            {d.name} · {d.value}
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function SegmentBarChart({ profiles }) {
+  const data = Object.entries(profiles)
+    .map(([name, p]) => ({ name: name.length > 14 ? name.slice(0, 13) + '…' : name, churnRate: +(p.churn_rate * 100).toFixed(1), size: p.size }))
+    .sort((a, b) => b.churnRate - a.churnRate)
+  return (
+    <ResponsiveContainer width="100%" height={240}>
+      <BarChart data={data} layout="vertical" margin={{ left: 10, right: 20 }}>
+        <CartesianGrid strokeDasharray="3 3" stroke="#E3E6EC" horizontal={false} />
+        <XAxis type="number" tick={{ fontSize: 11 }} unit="%" />
+        <YAxis type="category" dataKey="name" width={110} tick={{ fontSize: 11 }} />
+        <Tooltip formatter={(v) => `${v}% churn rate`} />
+        <Bar dataKey="churnRate" radius={[0, 4, 4, 0]}>
+          {data.map((d, i) => <Cell key={i} fill={d.churnRate > 30 ? COLORS.high : d.churnRate > 15 ? COLORS.med : COLORS.low} />)}
+        </Bar>
+      </BarChart>
+    </ResponsiveContainer>
+  )
+}
+
+function AgeBarChart({ ageData }) {
+  const data = ageData.map((a) => ({ ...a, churnPct: +(a.churn_rate * 100).toFixed(1) }))
+  return (
+    <ResponsiveContainer width="100%" height={220}>
+      <BarChart data={data} margin={{ top: 10, right: 10, left: -10 }}>
+        <CartesianGrid strokeDasharray="3 3" stroke="#E3E6EC" vertical={false} />
+        <XAxis dataKey="age_group" tick={{ fontSize: 11 }} />
+        <YAxis tick={{ fontSize: 11 }} unit="%" />
+        <Tooltip formatter={(v, n) => n === 'churnPct' ? [`${v}%`, 'Churn rate'] : v} />
+        <Bar dataKey="churnPct" fill={COLORS.ink} radius={[4, 4, 0, 0]} />
+      </BarChart>
+    </ResponsiveContainer>
+  )
+}
+
+function TierBarChart({ tierData }) {
+  const data = tierData.map((t) => ({ name: t.city_tier, riskPct: t.high_risk_pct, total: t.total_customers }))
+  return (
+    <ResponsiveContainer width="100%" height={220}>
+      <BarChart data={data} margin={{ top: 10, right: 10, left: -10 }}>
+        <CartesianGrid strokeDasharray="3 3" stroke="#E3E6EC" vertical={false} />
+        <XAxis dataKey="name" tick={{ fontSize: 11 }} />
+        <YAxis tick={{ fontSize: 11 }} unit="%" />
+        <Tooltip formatter={(v, n) => n === 'riskPct' ? [`${v}% high-risk`, 'Risk share'] : v} />
+        <Bar dataKey="riskPct" radius={[4, 4, 0, 0]}>
+          {data.map((d, i) => (
+            <Cell key={i} fill={d.name === 'Tier1' ? COLORS.tier1 : d.name === 'Tier2' ? COLORS.tier2 : COLORS.tier3} />
+          ))}
+        </Bar>
+      </BarChart>
+    </ResponsiveContainer>
+  )
+}
+
 export default function Dashboard() {
   const [summary, setSummary] = useState(null)
+  const [ageData, setAgeData] = useState(null)
+  const [cityData, setCityData] = useState(null)
   const [customers, setCustomers] = useState([])
   const [riskFilter, setRiskFilter] = useState('')
   const [search, setSearch] = useState('')
@@ -17,6 +116,8 @@ export default function Dashboard() {
 
   useEffect(() => {
     api.dashboardSummary().then(setSummary).catch(console.error)
+    api.ageAnalysis().then(setAgeData).catch(console.error)
+    api.cityAnalysis().then(setCityData).catch(console.error)
   }, [])
 
   useEffect(() => {
@@ -53,25 +154,56 @@ export default function Dashboard() {
         </div>
       )}
 
-      {summary && (
+      <div className="chart-row">
+        {summary && (
+          <div className="card chart-card">
+            <div className="card-title">Risk Distribution</div>
+            <RiskDonut distribution={summary.risk_distribution} />
+          </div>
+        )}
+        {summary && (
+          <div className="card chart-card">
+            <div className="card-title">Churn Rate by Segment</div>
+            <SegmentBarChart profiles={summary.segment_profiles} />
+          </div>
+        )}
+      </div>
+
+      <div className="chart-row">
+        {ageData && (
+          <div className="card chart-card">
+            <div className="card-title">Churn Rate by Age Group</div>
+            <AgeBarChart ageData={ageData} />
+          </div>
+        )}
+        {cityData && (
+          <div className="card chart-card">
+            <div className="card-title">High-Risk Share by City Tier</div>
+            <div className="chart-title">
+              Tier1 = metros (Mumbai, Bengaluru, Delhi…) · Tier2 = large cities · Tier3 = smaller towns
+            </div>
+            <TierBarChart tierData={cityData.by_tier} />
+          </div>
+        )}
+      </div>
+
+      {cityData && (
         <div className="card">
-          <div className="card-title">Segments</div>
+          <div className="card-title">City-Level Risk Breakdown</div>
           <table>
             <thead>
-              <tr><th>Segment</th><th>Customers</th><th>Churn Rate</th><th>Balance Trend</th><th>Complaints (avg)</th></tr>
+              <tr><th>City</th><th>Tier</th><th>Customers</th><th>High Risk</th><th>High-Risk %</th></tr>
             </thead>
             <tbody>
-              {Object.entries(summary.segment_profiles)
-                .sort((a, b) => b[1].churn_rate - a[1].churn_rate)
-                .map(([name, p]) => (
-                <tr key={name}>
-                  <td><span className="segment-tag">{name}</span></td>
-                  <td className="mono">{p.size}</td>
-                  <td className="mono" style={{ color: p.churn_rate > 0.3 ? 'var(--risk-high)' : 'var(--ink)' }}>
-                    {(p.churn_rate * 100).toFixed(1)}%
+              {cityData.by_city.map((c) => (
+                <tr key={c.city}>
+                  <td>{c.city}</td>
+                  <td><span className="segment-tag">{c.city_tier}</span></td>
+                  <td className="mono">{c.total_customers}</td>
+                  <td className="mono">{c.high_risk_count}</td>
+                  <td className="mono" style={{ color: c.high_risk_pct > 22 ? 'var(--risk-high)' : 'var(--ink)' }}>
+                    {c.high_risk_pct}%
                   </td>
-                  <td className="mono">{p.balance_trend_pct > 0 ? '+' : ''}{p.balance_trend_pct}%</td>
-                  <td className="mono">{p.complaints_90d}</td>
                 </tr>
               ))}
             </tbody>
@@ -104,7 +236,7 @@ export default function Dashboard() {
         ) : (
           <table>
             <thead>
-              <tr><th>Customer</th><th>Segment</th><th>Products</th><th>City Tier</th><th>Risk</th><th>Probability</th></tr>
+              <tr><th>Customer</th><th>Segment</th><th>Products</th><th>City</th><th>Risk</th><th>Probability</th></tr>
             </thead>
             <tbody>
               {customers.map((c) => (
@@ -115,7 +247,7 @@ export default function Dashboard() {
                   </td>
                   <td><span className="segment-tag">{c.segment}</span></td>
                   <td className="mono">{c.products_held}</td>
-                  <td>{c.city_tier}</td>
+                  <td>{c.city} <span style={{ color: 'var(--slate)', fontSize: 11 }}>({c.city_tier})</span></td>
                   <td><span className={`badge badge-${c.risk_tier}`}>{c.risk_tier}</span></td>
                   <td className="mono">{(c.churn_probability * 100).toFixed(1)}%</td>
                 </tr>

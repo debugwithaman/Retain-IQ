@@ -33,6 +33,15 @@ CHURN_RATE = 0.22  # ~22% latent churners, realistic for a retail banking book
 
 CITY_TIERS = ["Tier1", "Tier2", "Tier3"]
 CITY_TIER_WEIGHTS = [0.45, 0.35, 0.20]
+
+# Real Indian city names per tier - Tier1 = major metros, Tier2 = large
+# established cities, Tier3 = smaller towns. Used for city-level dashboard
+# breakdowns; city_tier is still the model feature, city name is display-only.
+CITIES_BY_TIER = {
+    "Tier1": ["Mumbai", "Delhi", "Bengaluru", "Chennai", "Hyderabad", "Pune", "Kolkata"],
+    "Tier2": ["Jaipur", "Lucknow", "Coimbatore", "Indore", "Nagpur", "Ahmedabad", "Surat", "Bhopal"],
+    "Tier3": ["Ranchi", "Raipur", "Guwahati", "Jodhpur", "Mysuru", "Dehradun", "Amritsar"],
+}
 GENDERS = ["M", "F", "Other"]
 GENDER_WEIGHTS = [0.49, 0.49, 0.02]
 RM_IDS = [f"RM{str(i).zfill(2)}" for i in range(1, 13)]
@@ -46,6 +55,7 @@ def generate_customer(customer_id: str, is_churner: bool) -> dict:
     age = int(clip(np.random.normal(38, 12), 21, 75))
     tenure_months = int(clip(np.random.exponential(40) + 3, 3, 240))
     city_tier = np.random.choice(CITY_TIERS, p=CITY_TIER_WEIGHTS)
+    city = np.random.choice(CITIES_BY_TIER[city_tier])
     gender = np.random.choice(GENDERS, p=GENDER_WEIGHTS)
     products_held = int(clip(np.random.poisson(2.2), 1, 6))
     rm_id = np.random.choice(RM_IDS)
@@ -109,6 +119,7 @@ def generate_customer(customer_id: str, is_churner: bool) -> dict:
         "age": age,
         "gender": gender,
         "city_tier": city_tier,
+        "city": city,
         "tenure_months": tenure_months,
         "products_held": products_held,
         "avg_balance_3m": round(balance_now, 2),
@@ -149,7 +160,7 @@ def main():
         / df["txn_count_prev_3m"].replace(0, 1)
     ).round(4) * 100
 
-    df.to_csv("data/customers.csv", index=False)
+    df.to_csv("/home/claude/retainiq/data/customers.csv", index=False)
     print(f"Generated {len(df)} customers -> data/customers.csv")
     print(f"Churn rate: {df['churned'].mean():.2%}")
     print(df.groupby("churned")[

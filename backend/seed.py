@@ -36,7 +36,7 @@ def main():
     for i, row in df.iterrows():
         db.add(Customer(
             customer_id=row["customer_id"], name=row["name"], age=int(row["age"]),
-            gender=row["gender"], city_tier=row["city_tier"], tenure_months=int(row["tenure_months"]),
+            gender=row["gender"], city_tier=row["city_tier"], city=row["city"], tenure_months=int(row["tenure_months"]),
             products_held=int(row["products_held"]), avg_balance_3m=float(row["avg_balance_3m"]),
             avg_balance_prev_3m=float(row["avg_balance_prev_3m"]), balance_trend_pct=float(row["balance_trend_pct"]),
             txn_count_3m=int(row["txn_count_3m"]), txn_count_prev_3m=int(row["txn_count_prev_3m"]),

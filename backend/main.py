@@ -110,6 +110,73 @@ def _load_metrics():
     return {}
 
 
+@app.get("/dashboard/age-analysis")
+def age_analysis(db: Session = Depends(get_db)):
+    """Buckets customers into age groups and reports churn rate + counts per
+    bucket - used for the age-group bar chart on the dashboard."""
+    rows = (
+        db.query(Customer.age, Customer.churned)
+        .all()
+    )
+    buckets = [
+        ("18-25", 18, 25), ("26-35", 26, 35), ("36-45", 36, 45),
+        ("46-55", 46, 55), ("56-65", 56, 65), ("66+", 66, 200),
+    ]
+    result = []
+    for label, lo, hi in buckets:
+        in_bucket = [r for r in rows if lo <= r.age <= hi]
+        total = len(in_bucket)
+        churned = sum(1 for r in in_bucket if r.churned)
+        result.append({
+            "age_group": label,
+            "total_customers": total,
+            "churned_count": churned,
+            "churn_rate": round(churned / total, 4) if total else 0,
+        })
+    return result
+
+
+@app.get("/dashboard/city-analysis")
+def city_analysis(db: Session = Depends(get_db)):
+    """City-level and tier-level risk breakdown - which specific cities
+    within each tier have the highest concentration of at-risk customers."""
+    rows = (
+        db.query(Customer.city, Customer.city_tier, Prediction.risk_tier)
+        .join(Prediction, Customer.customer_id == Prediction.customer_id)
+        .all()
+    )
+    from collections import defaultdict
+    city_stats = defaultdict(lambda: {"total": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0, "city_tier": ""})
+    tier_stats = defaultdict(lambda: {"total": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0})
+
+    for city, tier, risk in rows:
+        city_stats[city]["total"] += 1
+        city_stats[city][risk] += 1
+        city_stats[city]["city_tier"] = tier
+        tier_stats[tier]["total"] += 1
+        tier_stats[tier][risk] += 1
+
+    cities = []
+    for city, s in city_stats.items():
+        cities.append({
+            "city": city, "city_tier": s["city_tier"], "total_customers": s["total"],
+            "high_risk_count": s["HIGH"],
+            "high_risk_pct": round(s["HIGH"] / s["total"] * 100, 1) if s["total"] else 0,
+        })
+    cities.sort(key=lambda c: -c["high_risk_pct"])
+
+    tiers = []
+    for tier, s in tier_stats.items():
+        tiers.append({
+            "city_tier": tier, "total_customers": s["total"],
+            "high_risk_count": s["HIGH"],
+            "high_risk_pct": round(s["HIGH"] / s["total"] * 100, 1) if s["total"] else 0,
+        })
+    tiers.sort(key=lambda t: t["city_tier"])
+
+    return {"by_city": cities, "by_tier": tiers}
+
+
 @app.get("/customers")
 def list_customers(
     db: Session = Depends(get_db),
@@ -136,7 +203,7 @@ def list_customers(
         results.append({
             "customer_id": c.customer_id, "name": c.name, "risk_tier": p.risk_tier,
             "churn_probability": round(p.churn_probability, 4), "segment": s.segment,
-            "products_held": c.products_held, "city_tier": c.city_tier,
+            "products_held": c.products_held, "city_tier": c.city_tier, "city": c.city,
         })
     return results
 
@@ -149,7 +216,7 @@ def get_customer(customer_id: str, db: Session = Depends(get_db)):
     p = _latest_prediction(db, customer_id)
     s = _latest_segment(db, customer_id)
     return {
-        "customer_id": c.customer_id, "name": c.name, "age": c.age, "city_tier": c.city_tier,
+        "customer_id": c.customer_id, "name": c.name, "age": c.age, "city_tier": c.city_tier, "city": c.city,
         "tenure_months": c.tenure_months, "products_held": c.products_held,
         "avg_balance_3m": c.avg_balance_3m, "balance_trend_pct": c.balance_trend_pct,
         "txn_count_3m": c.txn_count_3m, "txn_trend_pct": c.txn_trend_pct,

@@ -12,6 +12,7 @@ class Customer(Base):
     age = Column(Integer)
     gender = Column(String)
     city_tier = Column(String)
+    city = Column(String)
     tenure_months = Column(Integer)
     products_held = Column(Integer)
     avg_balance_3m = Column(Float)

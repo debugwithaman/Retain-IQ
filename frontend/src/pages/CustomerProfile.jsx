@@ -1,11 +1,64 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
+import {
+  RadialBarChart, RadialBar, PieChart, Pie, Cell, ResponsiveContainer, Tooltip,
+} from 'recharts'
 import { api } from '../api.js'
 
 function riskColor(tier) {
   if (tier === 'HIGH') return 'var(--risk-high)'
   if (tier === 'MEDIUM') return 'var(--risk-med)'
   return 'var(--risk-low)'
+}
+
+function riskHex(tier) {
+  if (tier === 'HIGH') return '#C2410C'
+  if (tier === 'MEDIUM') return '#B45309'
+  return '#0F766E'
+}
+
+function ProbabilityGauge({ probability, tier }) {
+  const pct = Math.round(probability * 100)
+  const data = [{ name: 'risk', value: pct, fill: riskHex(tier) }]
+  return (
+    <div className="gauge-wrap">
+      <ResponsiveContainer width={140} height={140}>
+        <RadialBarChart
+          innerRadius="70%" outerRadius="100%" data={data}
+          startAngle={90} endAngle={-270} barSize={14}
+        >
+          <RadialBar dataKey="value" cornerRadius={8} background={{ fill: '#E3E6EC' }} max={100} />
+        </RadialBarChart>
+      </ResponsiveContainer>
+      <div style={{ marginTop: -96, fontFamily: 'var(--font-mono)', fontSize: 24, fontWeight: 500, color: riskHex(tier) }}>
+        {pct}%
+      </div>
+      <div className="gauge-label" style={{ marginTop: 48 }}>churn probability</div>
+    </div>
+  )
+}
+
+function ShapSplitDonut({ reasons }) {
+  const up = reasons.filter((r) => r.direction === 'increases_risk').reduce((s, r) => s + Math.abs(r.shap_value), 0)
+  const down = reasons.filter((r) => r.direction === 'decreases_risk').reduce((s, r) => s + Math.abs(r.shap_value), 0)
+  const data = [
+    { name: 'Increases risk', value: up, color: '#C2410C' },
+    { name: 'Decreases risk', value: down, color: '#0F766E' },
+  ].filter((d) => d.value > 0)
+  if (data.length === 0) return null
+  return (
+    <div className="gauge-wrap">
+      <ResponsiveContainer width={110} height={110}>
+        <PieChart>
+          <Pie data={data} dataKey="value" innerRadius={32} outerRadius={50} paddingAngle={3}>
+            {data.map((d, i) => <Cell key={i} fill={d.color} />)}
+          </Pie>
+          <Tooltip formatter={(v, n) => [v.toFixed(2), n]} />
+        </PieChart>
+      </ResponsiveContainer>
+      <div className="gauge-label">SHAP contribution split</div>
+    </div>
+  )
 }
 
 export default function CustomerProfile() {
@@ -51,16 +104,11 @@ export default function CustomerProfile() {
       <div className="profile-header">
         <div>
           <h1 className="profile-name">{customer.name}</h1>
-          <div className="profile-id">{customer.customer_id} · {customer.city_tier} · RM {customer.relationship_manager_id} · {customer.tenure_months}mo tenure</div>
+          <div className="profile-id">{customer.customer_id} · {customer.city} ({customer.city_tier}) · RM {customer.relationship_manager_id} · {customer.tenure_months}mo tenure</div>
         </div>
-        <div style={{ textAlign: 'right' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <span className={`badge badge-${customer.risk_tier}`} style={{ fontSize: 13, padding: '5px 12px' }}>{customer.risk_tier} RISK</span>
-          <div className="prob-gauge" style={{ justifyContent: 'flex-end', marginTop: 6 }}>
-            <span className="prob-value" style={{ color: riskColor(customer.risk_tier) }}>
-              {(customer.churn_probability * 100).toFixed(0)}%
-            </span>
-            <span style={{ color: 'var(--slate)', fontSize: 13 }}>churn probability</span>
-          </div>
+          <ProbabilityGauge probability={customer.churn_probability} tier={customer.risk_tier} />
         </div>
       </div>
 
@@ -68,17 +116,24 @@ export default function CustomerProfile() {
         <div>
           <div className="card">
             <div className="card-title">Why this customer is at risk</div>
-            {reasons ? reasons.map((r) => (
-              <div className="reason-bar-row" key={r.feature}>
-                <div className="reason-label">{r.description}</div>
-                <div className="reason-track">
-                  <div
-                    className={`reason-fill ${r.direction === 'increases_risk' ? 'up' : 'down'}`}
-                    style={{ width: `${(Math.abs(r.shap_value) / maxAbsShap) * 100}%` }}
-                  />
+            {reasons ? (
+              <div style={{ display: 'flex', gap: 20 }}>
+                <div style={{ flex: 1 }}>
+                  {reasons.map((r) => (
+                    <div className="reason-bar-row" key={r.feature}>
+                      <div className="reason-label">{r.description}</div>
+                      <div className="reason-track">
+                        <div
+                          className={`reason-fill ${r.direction === 'increases_risk' ? 'up' : 'down'}`}
+                          style={{ width: `${(Math.abs(r.shap_value) / maxAbsShap) * 100}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
                 </div>
+                <ShapSplitDonut reasons={reasons} />
               </div>
-            )) : <div className="loading">Loading SHAP explanation…</div>}
+            ) : <div className="loading">Loading SHAP explanation…</div>}
           </div>
 
           <div className="card">

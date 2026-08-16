@@ -28,6 +28,8 @@ async function patch(path, body) {
 
 export const api = {
   dashboardSummary: () => get('/dashboard/summary'),
+  ageAnalysis: () => get('/dashboard/age-analysis'),
+  cityAnalysis: () => get('/dashboard/city-analysis'),
   listCustomers: (params = {}) => {
     const qs = new URLSearchParams(params).toString()
     return get(`/customers${qs ? '?' + qs : ''}`)
@@ -35,7 +37,6 @@ export const api = {
   getCustomer: (id) => get(`/customers/${id}`),
   explainCustomer: (id) => get(`/customers/${id}/explain`),
   segmentCustomer: (id) => get(`/customers/${id}/segment`),
-  login: (username, password) => post('/auth/login', { username, password }),
   recommend: (id) => get(`/customers/${id}/recommend`),
   listInterventions: (customerId) => get(`/interventions?customer_id=${customerId}`),
   createIntervention: (payload) => post('/interventions', payload),
