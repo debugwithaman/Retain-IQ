@@ -51,10 +51,12 @@ def template_narrative(customer: dict, recommendation: dict, sources: list) -> d
     }
 
 
+import os
+import json
+import re
+
 def llm_narrative(customer: dict, recommendation: dict, sources: list) -> dict:
-    """Attempts a real LLM call via the Groq API. Falls back on any
-    failure. The LLM is given ONLY the retrieved context + structured facts
-    and a strict output schema - it cannot introduce new offers or numbers."""
+    """Attempts a real LLM call via the Groq API. Falls back on any failure."""
     api_key = os.environ.get("GROQ_API_KEY")
     if not api_key:
         return template_narrative(customer, recommendation, sources)
@@ -64,30 +66,35 @@ def llm_narrative(customer: dict, recommendation: dict, sources: list) -> dict:
 
         client = Groq(api_key=api_key)
         context_text = "\n\n".join(f"[{s['source']}] {s['text']}" for s in sources)
-        prompt = f"""You are drafting a short retention-call briefing for a bank RM.
 
-Customer facts: {json.dumps(customer)}
-System-decided recommendation (DO NOT change this - only explain it): {json.dumps(recommendation)}
-Retrieved policy context (ONLY use facts/offers from here, do not invent any offer, number, or policy not present here):
-{context_text}
+        # Simplified prompt explicitly providing JSON structure
+        user_prompt = f"""Customer facts: {json.dumps(customer)}
+Recommendation: {json.dumps(recommendation)}
+Context: {context_text}
 
-Return ONLY valid JSON with this exact schema, nothing else:
-{{"narrative": "2-3 sentence plain-English explanation", "talking_points": ["point1", "point2", "point3"]}}
-"""
+Provide the response matching this schema:
+{{
+  "narrative": "2-3 sentence explanation",
+  "talking_points": ["point 1", "point 2", "point 3"]
+}}"""
+
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            # Using standard Groq model name
+            model="openai/gpt-oss-20b", 
+            temperature=0.1,
             max_tokens=400,
-            messages=[{"role": "user", "content": prompt}],
+            response_format={"type": "json_object"},
+            messages=[
+                {
+                    "role": "system",
+                    "content": "You are a helpful banking assistant. You must respond strictly with a valid json object."
+                },
+                {"role": "user", "content": user_prompt},
+            ],
         )
-        text = response.choices[0].message.content.strip()
-        text = text.strip("`").replace("json\n", "", 1) if text.startswith("```") else text
-        parsed = json.loads(text)
 
-        # Guardrail: reject and fall back if the model mentions an offer not
-        # in our catalog (cheap string check - the real safeguard is that we
-        # never render offer/action text the LLM invents, only its narration)
-        if recommendation["offer"].split()[0].lower() not in parsed["narrative"].lower() and len(sources) > 0:
-            pass  # narration doesn't have to repeat the offer verbatim; not a hard fail
+        raw_content = response.choices[0].message.content or ""
+        parsed = json.loads(raw_content)
 
         src = sources[0] if sources else None
         return {

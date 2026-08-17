@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useLocation } from 'react-router-dom'
 import {
   PieChart, Pie, Cell, Tooltip, ResponsiveContainer,
   BarChart, Bar, XAxis, YAxis, CartesianGrid,
@@ -15,6 +15,7 @@ const COLORS = {
   tier1: '#0F766E',
   tier2: '#B45309',
   tier3: '#C2410C',
+  age: '#1D4ED8',      // professional blue for the age chart
 }
 
 function formatCurrency(v) {
@@ -79,7 +80,7 @@ function AgeBarChart({ ageData }) {
         <XAxis dataKey="age_group" tick={{ fontSize: 11 }} />
         <YAxis tick={{ fontSize: 11 }} unit="%" />
         <Tooltip formatter={(v, n) => n === 'churnPct' ? [`${v}%`, 'Churn rate'] : v} />
-        <Bar dataKey="churnPct" fill={COLORS.ink} radius={[4, 4, 0, 0]} />
+        <Bar dataKey="churnPct" fill={COLORS.age} radius={[4, 4, 0, 0]} />
       </BarChart>
     </ResponsiveContainer>
   )
@@ -94,11 +95,7 @@ function TierBarChart({ tierData }) {
         <XAxis dataKey="name" tick={{ fontSize: 11 }} />
         <YAxis tick={{ fontSize: 11 }} unit="%" />
         <Tooltip formatter={(v, n) => n === 'riskPct' ? [`${v}% high-risk`, 'Risk share'] : v} />
-        <Bar dataKey="riskPct" radius={[4, 4, 0, 0]}>
-          {data.map((d, i) => (
-            <Cell key={i} fill={d.name === 'Tier1' ? COLORS.tier1 : d.name === 'Tier2' ? COLORS.tier2 : COLORS.tier3} />
-          ))}
-        </Bar>
+        <Bar dataKey="riskPct" fill={COLORS.low} radius={[4, 4, 0, 0]} />
       </BarChart>
     </ResponsiveContainer>
   )
@@ -111,8 +108,22 @@ export default function Dashboard() {
   const [customers, setCustomers] = useState([])
   const [riskFilter, setRiskFilter] = useState('')
   const [search, setSearch] = useState('')
+  const [cityFilter, setCityFilter] = useState('')
+  const [segmentFilter, setSegmentFilter] = useState('')
+  const [totalCount, setTotalCount] = useState(0)
   const [loading, setLoading] = useState(true)
   const navigate = useNavigate()
+  const location = useLocation()
+
+  useEffect(() => {
+    const hash = location.hash.replace('#', '')
+    if (!hash) return
+    const timer = setTimeout(() => {
+      const el = document.getElementById(hash)
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }, 80)
+    return () => clearTimeout(timer)
+  }, [location.hash])
 
   useEffect(() => {
     api.dashboardSummary().then(setSummary).catch(console.error)
@@ -125,11 +136,17 @@ export default function Dashboard() {
     const params = { limit: 25 }
     if (riskFilter) params.risk_tier = riskFilter
     if (search) params.search = search
-    api.listCustomers(params).then((data) => { setCustomers(data); setLoading(false) }).catch(console.error)
-  }, [riskFilter, search])
+    if (cityFilter) params.city = cityFilter
+    if (segmentFilter) params.segment = segmentFilter
+    api.listCustomers(params).then((data) => {
+      setCustomers(data.results)
+      setTotalCount(data.total)
+      setLoading(false)
+    }).catch(console.error)
+  }, [riskFilter, search, cityFilter, segmentFilter])
 
   return (
-    <div>
+    <div id="dashboard-top">
       <h1 className="page-title">Retention Overview</h1>
       <p className="page-sub">Portfolio-wide churn risk, updated from the latest model run.</p>
 
@@ -211,8 +228,10 @@ export default function Dashboard() {
         </div>
       )}
 
-      <div className="card">
-        <div className="card-title">Customer Search</div>
+      <div className="card" id="customer-list-section">
+        <div className="card-title">
+          Customer Search {totalCount > 0 && <span style={{ color: 'var(--slate)', fontWeight: 400 }}>· {totalCount} matching</span>}
+        </div>
         <div className="filter-row">
           <input
             className="search-input"
@@ -229,6 +248,18 @@ export default function Dashboard() {
               {r || 'All risk'}
             </button>
           ))}
+          <select className="search-input" value={cityFilter} onChange={(e) => setCityFilter(e.target.value)}>
+            <option value="">All Cities</option>
+            {cityData && [...new Set(cityData.by_city.map((c) => c.city))].sort().map((city) => (
+              <option key={city} value={city}>{city}</option>
+            ))}
+          </select>
+          <select className="search-input" value={segmentFilter} onChange={(e) => setSegmentFilter(e.target.value)}>
+            <option value="">All Segments</option>
+            {summary && Object.keys(summary.segment_profiles).map((seg) => (
+              <option key={seg} value={seg}>{seg}</option>
+            ))}
+          </select>
         </div>
 
         {loading ? (

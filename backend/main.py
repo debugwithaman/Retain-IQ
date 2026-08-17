@@ -182,6 +182,7 @@ def list_customers(
     db: Session = Depends(get_db),
     risk_tier: Optional[str] = None,
     segment: Optional[str] = None,
+    city: Optional[str] = None,
     search: Optional[str] = None,
     limit: int = 50,
 ):
@@ -194,9 +195,12 @@ def list_customers(
         q = q.filter(Prediction.risk_tier == risk_tier.upper())
     if segment:
         q = q.filter(SegmentAssignment.segment == segment)
+    if city:
+        q = q.filter(Customer.city == city)
     if search:
         q = q.filter((Customer.customer_id.ilike(f"%{search}%")) | (Customer.name.ilike(f"%{search}%")))
 
+    total = q.count()
     q = q.order_by(Prediction.churn_probability.desc()).limit(limit)
     results = []
     for c, p, s in q.all():
@@ -205,7 +209,7 @@ def list_customers(
             "churn_probability": round(p.churn_probability, 4), "segment": s.segment,
             "products_held": c.products_held, "city_tier": c.city_tier, "city": c.city,
         })
-    return results
+    return {"total": total, "results": results}
 
 
 @app.get("/customers/{customer_id}")
