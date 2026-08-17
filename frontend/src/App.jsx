@@ -51,25 +51,25 @@ function AppShell({ children }) {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <div className="topbar-brand-group">
-          <div className="brand topbar-brand">RetainIQ<span className="dot">.</span></div>
-          <div className="brand-tag topbar-tag">RETENTION DESK</div>
-        </div>
-        <button
-          className="hamburger-btn"
-          onClick={() => setMenuOpen((o) => !o)}
-          aria-label="Toggle navigation menu"
-          aria-expanded={menuOpen}
-        >
-          <span /><span /><span />
-        </button>
-        {menuOpen && (
-          <nav className="nav-dropdown">
-            <SidebarLink targetId="dashboard-top" label="Dashboard" onNavigate={() => setMenuOpen(false)} />
-            <SidebarLink targetId="customer-list-section" label="Customers" onNavigate={() => setMenuOpen(false)} />
-          </nav>
-        )}
-      </header>
+  <div className="topbar-brand-group">
+    <div className="brand topbar-brand">RetainIQ<span className="dot">.</span></div>
+  </div>
+  <div className="topbar-tagline">Know who will leave, know why, know what to do</div>
+  <button
+    className="hamburger-btn"
+    onClick={() => setMenuOpen((o) => !o)}
+    aria-label="Toggle navigation menu"
+    aria-expanded={menuOpen}
+  >
+    <span /><span /><span />
+  </button>
+  {menuOpen && (
+    <nav className="nav-dropdown">
+      <SidebarLink targetId="dashboard-top" label="Dashboard" onNavigate={() => setMenuOpen(false)} />
+      <SidebarLink targetId="customer-list-section" label="Customers" onNavigate={() => setMenuOpen(false)} />
+    </nav>
+  )}
+</header>
       <main className="main">{children}</main>
     </div>
   )
