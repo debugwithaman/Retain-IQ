@@ -17,6 +17,7 @@ different underlying behavioral distributions, then add noise. This makes
 the model's SHAP explanations meaningful in a demo instead of random.
 """
 
+from pathlib import Path
 import numpy as np
 import pandas as pd
 from faker import Faker
@@ -160,7 +161,14 @@ def main():
         / df["txn_count_prev_3m"].replace(0, 1)
     ).round(4) * 100
 
-    df.to_csv("/home/claude/retainiq/data/customers.csv", index=False)
+    PROJECT_ROOT = Path(__file__).resolve().parent.parent
+    DATA_PATH = PROJECT_ROOT / "data" / "customers.csv"
+
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+
+    df.to_csv(DATA_PATH, index=False)
+
+    print(f"Dataset saved successfully at: {DATA_PATH}")
     print(f"Generated {len(df)} customers -> data/customers.csv")
     print(f"Churn rate: {df['churned'].mean():.2%}")
     print(df.groupby("churned")[
